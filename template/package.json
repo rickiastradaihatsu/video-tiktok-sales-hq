@@ -1,0 +1,13 @@
+{
+  "name": "template-video-dimas",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@remotion/bundler": "4",
+    "@remotion/cli": "4",
+    "@remotion/renderer": "4",
+    "react": "18",
+    "react-dom": "18",
+    "remotion": "4"
+  }
+}

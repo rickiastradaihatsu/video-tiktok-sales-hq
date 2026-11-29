@@ -1,0 +1,11 @@
+import { bundle } from "@remotion/bundler";
+import { renderMedia, selectComposition } from "@remotion/renderer";
+import path from "path";
+const props = process.argv[2] ? JSON.parse(await (await import("fs")).promises.readFile(process.argv[2],"utf8")) : undefined;
+const out = process.argv[3] || "out/test.mp4";
+const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts") });
+const opts = { browserExecutable: "/usr/bin/google-chrome", chromiumOptions:{ gl:"swangle" } };
+const comp = await selectComposition({ serveUrl, id: "Edu", inputProps: props, ...opts });
+const t=Date.now();
+await renderMedia({ composition: comp, serveUrl, codec: "h264", outputLocation: out, inputProps: props, concurrency: 2, ...opts, onProgress:({progress})=>{ if(Math.round(progress*100)%25===0) process.stdout.write(Math.round(progress*100)+"% ") } });
+console.log("\nrendered", out, (Date.now()-t)/1000, "s");
