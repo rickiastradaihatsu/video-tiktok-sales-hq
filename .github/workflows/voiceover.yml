@@ -1,0 +1,71 @@
+# Simpan file ini di repo sebagai: .github/workflows/voiceover.yml
+# Cara kerja: Dimas mengunggah video (sudah berisi musik) + file job JSON ke folder jobs/.
+# Workflow ini mengunduh suara narasi (Google AI Studio), menggabungkannya dengan video
+# (musik dikecilkan saat ada narasi), lalu menyimpan hasil akhir ke repo.
+#
+# Contoh isi jobs/K20261210-1.json:
+# {"video":"videos/2026-12-10/v1.mp4","audio_url":"https://...","out":"videos/2026-12-10/v1_vo.mp4","delay":0.4}
+
+name: Voice over Dimas
+
+on:
+  push:
+    paths:
+      - "jobs/*.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voiceover
+  cancel-in-progress: false
+
+jobs:
+  mix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pasang ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg jq
+
+      - name: Gabungkan suara ke video
+        run: |
+          set -e
+          shopt -s nullglob
+          done_any=0
+          for job in jobs/*.json; do
+            out=$(jq -r '.out' "$job")
+            [ -f "$out" ] && { echo "Lewati $job (hasil sudah ada)"; continue; }
+            video=$(jq -r '.video' "$job")
+            url=$(jq -r '.audio_url' "$job")
+            delay=$(jq -r '.delay // 0.4' "$job")
+            ms=$(awk "BEGIN{printf \"%d\", $delay*1000}")
+            echo "Proses $job: $video"
+            curl -fsSL "$url" -o /tmp/vo.bin
+            ffmpeg -y -i /tmp/vo.bin -ar 48000 -ac 2 /tmp/vo.wav
+            mkdir -p "$(dirname "$out")"
+            if ffprobe -v error -select_streams a -show_entries stream=index -of csv=p=0 "$video" | grep -q .; then
+              # video punya musik: musik turun otomatis saat narasi berbicara (sidechain ducking)
+              ffmpeg -y -i "$video" -i /tmp/vo.wav -filter_complex \
+                "[1:a]adelay=${ms}|${ms},apad,volume=1.6,asplit=2[vo][sc];[0:a]volume=0.9[mu];[mu][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[duck];[duck][vo]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]" \
+                -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -shortest "$out"
+            else
+              ffmpeg -y -i "$video" -i /tmp/vo.wav -filter_complex "[1:a]adelay=${ms}|${ms},apad[a]" \
+                -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -shortest "$out"
+            fi
+            ls -la "$out"
+            done_any=1
+          done
+          echo "DONE_ANY=$done_any" >> "$GITHUB_ENV"
+
+      - name: Simpan hasil ke repo
+        if: env.DONE_ANY == '1'
+        run: |
+          git config user.name "dimas-bot"
+          git config user.email "dimas-bot@users.noreply.github.com"
+          git add videos
+          git commit -m "Voice over otomatis" || exit 0
+          git pull --rebase -q
+          git push
