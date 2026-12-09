@@ -1,8 +1,21 @@
 import React from "react";
-import { AbsoluteFill, Sequence, interpolate, spring, useCurrentFrame, useVideoConfig, staticFile, Easing, CalculateMetadataFunction } from "remotion";
+import { AbsoluteFill, Sequence, interpolate, spring, useCurrentFrame, useVideoConfig, staticFile, Easing, CalculateMetadataFunction, Img } from "remotion";
 
-export type Point = { icon: string; title: string; desc: string };
-export type EduProps = { topic: string; hookLines: string[]; hookAccent?: number; intro: string; points: Point[]; cta: string; ctaSub: string; handle: string };
+export type Point = { icon: string; title: string; desc: string; img?: string };
+export type EduProps = { topic: string; hookLines: string[]; hookAccent?: number; intro: string; points: Point[]; cta: string; ctaSub: string; handle: string; hookImg?: string; ctaImg?: string };
+
+/* foto: path relatif ke folder public/, mis. "ref/ban.jpg" */
+const src = (p: string) => (/^https?:/.test(p) ? p : staticFile(p));
+/* foto penuh layar dengan efek Ken Burns + gradasi gelap agar teks tetap terbaca */
+const PhotoBg: React.FC<{ img: string; dur: number; dim?: number; blur?: number }> = ({ img, dur, dim = 0.55, blur = 0 }) => {
+  const f = useCurrentFrame();
+  const z = interpolate(f, [0, dur], [1.08, 1.2]);
+  const x = interpolate(f, [0, dur], [-20, 20]);
+  return (<AbsoluteFill style={{ overflow: "hidden" }}>
+    <Img src={src(img)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${z}) translateX(${x}px)`, filter: blur ? `blur(${blur}px)` : undefined }} />
+    <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(7,9,13,${dim * 0.6}) 0%, rgba(7,9,13,${dim * 0.35}) 35%, rgba(7,9,13,${Math.min(dim + 0.35, 0.95)}) 72%, rgba(7,9,13,.96) 100%)` }} />
+  </AbsoluteFill>);
+};
 
 const FPS = 30, HOOK = 75, INTRO = 60, PT = 120, CTA = 105;
 export const calcMeta: CalculateMetadataFunction<EduProps> = ({ props }) => ({ durationInFrames: HOOK + INTRO + props.points.length * PT + CTA });
@@ -76,11 +89,12 @@ const Wipe: React.FC = () => {
   return <div style={{ position: "absolute", top: -400, bottom: -400, width: 700, left: `${x}%`, background: `linear-gradient(90deg, transparent, ${RED} 30%, ${RED2} 70%, transparent)`, transform: "skewX(-18deg)", opacity: 0.9 }} />;
 };
 
-const Hook: React.FC<{ lines: string[]; accent: number }> = ({ lines, accent }) => {
+const Hook: React.FC<{ lines: string[]; accent: number; img?: string }> = ({ lines, accent, img }) => {
   const f = useCurrentFrame();
   const shake = f > 20 && f < 30 ? Math.sin(f * 3) * 8 : 0;
-  return (
-    <AbsoluteFill style={{ justifyContent: "center", padding: "0 80px", transform: `translateX(${shake}px)` }}>
+  return (<>
+    {img && <PhotoBg img={img} dur={HOOK} dim={0.6} />}
+    <AbsoluteFill style={{ justifyContent: img ? "flex-end" : "center", padding: img ? "0 80px 420px" : "0 80px", transform: `translateX(${shake}px)` }}>
       {lines.map((l, i) => {
         const s = useSpr(i * 7, 11);
         const isA = i === accent;
@@ -91,7 +105,7 @@ const Hook: React.FC<{ lines: string[]; accent: number }> = ({ lines, accent }) 
         );
       })}
     </AbsoluteFill>
-  );
+  </>);
 };
 
 const Intro: React.FC<{ text: string; count: number }> = ({ text, count }) => {
@@ -108,6 +122,30 @@ const PointScene: React.FC<{ p: Point; i: number; n: number }> = ({ p, i, n }) =
   const f = useCurrentFrame();
   const s1 = useSpr(4, 13), s2 = useSpr(14, 14), s3 = useSpr(26, 16);
   const exit = interpolate(f, [PT - 12, PT], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const dots = (<div style={{ position: "absolute", bottom: 170, left: 80, display: "flex", gap: 14 }}>
+    {Array.from({ length: n }).map((_, k) => <div key={k} style={{ width: k === i ? 90 : 30, height: 14, borderRadius: 7, background: k <= i ? RED : "rgba(255,255,255,.25)" }} />)}
+  </div>);
+  if (p.img) {
+    const z = interpolate(f, [0, PT], [1.04, 1.16]);
+    return (
+      <AbsoluteFill style={{ opacity: 1 - exit, transform: `translateY(${-exit * 80}px)` }}>
+        <div style={{ position: "absolute", top: 170, left: 60, right: 60, height: 820, borderRadius: 48, overflow: "hidden", boxShadow: "0 40px 100px rgba(0,0,0,.6)", border: "3px solid rgba(255,255,255,.14)", opacity: s1, transform: `translateY(${(1 - s1) * 120}px) scale(${0.94 + s1 * 0.06})` }}>
+          <Img src={src(p.img)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${z})` }} />
+          <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, transparent 55%, rgba(7,9,13,.75) 100%)" }} />
+          <div style={{ position: "absolute", left: 40, bottom: 34, fontFamily: "IDB", fontSize: 130, lineHeight: 1, color: "rgba(255,255,255,.9)" }}>{String(i + 1).padStart(2, "0")}</div>
+        </div>
+        <div style={{ position: "absolute", top: 900, right: 100, width: 190, height: 190, borderRadius: 44, background: `linear-gradient(145deg, ${RED}, #8a0019)`, display: "grid", placeItems: "center", boxShadow: "0 24px 60px rgba(228,0,43,.55)", opacity: s2, transform: `scale(${s2}) rotate(${(1 - s2) * -25}deg)` }}><Icon name={p.icon} size={140} /></div>
+        <div style={{ position: "absolute", top: 1110, left: 80, right: 80 }}>
+          <div style={{ fontFamily: "IDB", fontSize: 92, lineHeight: 1.05, letterSpacing: -2, color: WHITE, opacity: s2, transform: `translateY(${(1 - s2) * 70}px)` }}>{p.title}</div>
+          <div style={{ marginTop: 30, display: "flex", gap: 24, opacity: s3, transform: `translateY(${(1 - s3) * 50}px)` }}>
+            <div style={{ width: 10, borderRadius: 5, background: RED, height: interpolate(s3, [0, 1], [0, 1]) * 100 + "%" }} />
+            <div style={{ fontFamily: "IDM", fontSize: 50, lineHeight: 1.32, color: "rgba(255,255,255,.88)" }}>{p.desc}</div>
+          </div>
+        </div>
+        {dots}
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{ padding: "0 80px", justifyContent: "center", opacity: 1 - exit, transform: `translateY(${-exit * 80}px)` }}>
       <div style={{ display: "flex", alignItems: "center", gap: 40, opacity: s1, transform: `translateX(${(1 - s1) * -200}px)` }}>
@@ -119,25 +157,24 @@ const PointScene: React.FC<{ p: Point; i: number; n: number }> = ({ p, i, n }) =
         <div style={{ width: 12, borderRadius: 6, background: RED, height: interpolate(s3, [0, 1], [0, 1]) * 100 + "%" }} />
         <div style={{ fontFamily: "IDM", fontSize: 54, lineHeight: 1.35, color: "rgba(255,255,255,.85)" }}>{p.desc}</div>
       </div>
-      <div style={{ position: "absolute", bottom: 170, left: 80, display: "flex", gap: 14 }}>
-        {Array.from({ length: n }).map((_, k) => <div key={k} style={{ width: k === i ? 90 : 30, height: 14, borderRadius: 7, background: k <= i ? RED : "rgba(255,255,255,.25)" }} />)}
-      </div>
+      {dots}
     </AbsoluteFill>
   );
 };
 
-const Cta: React.FC<{ cta: string; sub: string; handle: string }> = ({ cta, sub, handle }) => {
+const Cta: React.FC<{ cta: string; sub: string; handle: string; img?: string }> = ({ cta, sub, handle, img }) => {
   const f = useCurrentFrame();
   const s = useSpr(0, 12), s2 = useSpr(14, 12), s3 = useSpr(26, 10);
   const pulse = 1 + Math.sin(f / 6) * 0.04;
-  return (
+  return (<>
+    {img && <PhotoBg img={img} dur={CTA} dim={0.75} blur={6} />}
     <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", padding: 80, textAlign: "center" }}>
       <div style={{ transform: `scale(${s})` }}><Icon name="car" size={300} /></div>
       <div style={{ fontFamily: "IDB", fontSize: 100, lineHeight: 1.05, color: WHITE, marginTop: 20, opacity: s2, transform: `translateY(${(1 - s2) * 60}px)` }}>{cta}</div>
       <div style={{ fontFamily: "IDX", fontSize: 58, color: WHITE, marginTop: 50, background: RED, padding: "26px 56px", borderRadius: 999, transform: `scale(${s3 * pulse})`, boxShadow: `0 20px 70px rgba(228,0,43,.6)` }}>{sub}</div>
       <div style={{ fontFamily: "IDX", fontSize: 46, color: "rgba(255,255,255,.8)", marginTop: 50, opacity: s3 }}>Follow {handle} untuk tips harian</div>
     </AbsoluteFill>
-  );
+  </>);
 };
 
 export const Edu: React.FC<EduProps> = (props) => {
@@ -149,10 +186,10 @@ export const Edu: React.FC<EduProps> = (props) => {
     <AbsoluteFill style={{ fontFamily: "IDX" }}>
       <style>{fontCss}</style>
       <Background />
-      <Sequence durationInFrames={HOOK}><Hook lines={props.hookLines} accent={props.hookAccent ?? 1} /></Sequence>
+      <Sequence durationInFrames={HOOK}><Hook lines={props.hookLines} accent={props.hookAccent ?? 1} img={props.hookImg} /></Sequence>
       <Sequence from={HOOK} durationInFrames={INTRO}><Intro text={props.intro} count={n} /></Sequence>
       {props.points.map((p, i) => <Sequence key={i} from={ptStart + i * PT} durationInFrames={PT}><PointScene p={p} i={i} n={n} /></Sequence>)}
-      <Sequence from={ptStart + n * PT}><Cta cta={props.cta} sub={props.ctaSub} handle={props.handle} /></Sequence>
+      <Sequence from={ptStart + n * PT}><Cta cta={props.cta} sub={props.ctaSub} handle={props.handle} img={props.ctaImg} /></Sequence>
       {cuts.map((c, i) => <Sequence key={"w" + i} from={c - 7} durationInFrames={16}><Wipe /></Sequence>)}
       <TopBar topic={props.topic} total={durationInFrames} />
     </AbsoluteFill>
