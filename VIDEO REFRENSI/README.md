@@ -1,10 +1,15 @@
 # VIDEO REFRENSI
 
-Taruh video contoh motion graphic di folder ini (format .mp4 / .mov / .webm).
+Taruh di folder ini:
+- VIDEO contoh motion graphic (.mp4 / .mov / .webm) sebagai acuan gaya.
+- FOTO (.jpg / .png / .webp) yang mau dipakai di dalam video (mobil, showroom, bagian mesin, dll.).
 Setiap kali membuat video, Dimas akan membaca video di sini dan meniru gayanya:
 tata letak, warna, tempo potongan, gaya teks & animasi, dan cara membuka (hook).
 
-Dimas hanya meniru GAYA. Logo, musik, footage, atau karakter dari video
+Dimas memadukan gaya dari beberapa video, lalu merapikannya supaya lebih profesional.
+Foto di folder ini dipakai langsung di video: layar pembuka, kartu foto di tiap poin, dan latar penutup.
+
+Dari video referensi Dimas hanya meniru GAYA. Logo, musik, footage, atau karakter dari video
 referensi tidak disalin ke video Daihatsu.
 
 Cara unggah lewat browser:
