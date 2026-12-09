@@ -50,10 +50,10 @@ const Background: React.FC = () => {
 };
 
 /* ---------- icons (original simple line icons) ---------- */
-const Icon: React.FC<{ name: string; size?: number }> = ({ name, size = 220 }) => {
+export const Icon: React.FC<{ name: string; size?: number; color?: string }> = ({ name, size = 220, color = WHITE }) => {
   const f = useCurrentFrame();
   const draw = interpolate(f, [0, 30], [1, 0], { extrapolateRight: "clamp", easing: ease });
-  const common = { fill: "none", stroke: WHITE, strokeWidth: 9, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, pathLength: 1, strokeDasharray: 1, strokeDashoffset: draw };
+  const common = { fill: "none", stroke: color, strokeWidth: 9, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, pathLength: 1, strokeDasharray: 1, strokeDashoffset: draw };
   const paths: Record<string, React.ReactNode> = {
     wrench: <path {...common} d="M70 150 L140 80 A40 40 0 1 1 170 50 L150 70 L160 90 L180 80 A40 40 0 0 1 150 130 Z M70 150 L50 170 A14 14 0 0 1 30 150 L50 130" />,
     oil: <><path {...common} d="M40 140 L40 90 L150 90 L180 70 L195 85 L170 110 L170 140 Z" /><path {...common} d="M60 90 L60 70 L90 70 L90 90" /><path {...common} d="M195 110 Q205 130 195 140 Q185 130 195 110" /></>,

@@ -5,7 +5,8 @@ const props = process.argv[2] ? JSON.parse(await (await import("fs")).promises.r
 const out = process.argv[3] || "out/test.mp4";
 const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts") });
 const opts = { browserExecutable: "/usr/bin/google-chrome", chromiumOptions:{ gl:"swangle" } };
-const comp = await selectComposition({ serveUrl, id: "Edu", inputProps: props, ...opts });
+const compId = (props && props.comp) || process.env.COMP || "Edu";
+const comp = await selectComposition({ serveUrl, id: compId, inputProps: props, ...opts });
 const t=Date.now();
 await renderMedia({ composition: comp, serveUrl, codec: "h264", outputLocation: out, inputProps: props, concurrency: 2, ...opts, onProgress:({progress})=>{ if(Math.round(progress*100)%25===0) process.stdout.write(Math.round(progress*100)+"% ") } });
 console.log("\nrendered", out, (Date.now()-t)/1000, "s");
