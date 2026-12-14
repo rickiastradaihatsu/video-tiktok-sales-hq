@@ -1,0 +1,53 @@
+{
+ "comp": "EduLight",
+ "topic": "MITOS MATIC",
+ "hookLines": [
+  "Matic wajib N",
+  "tiap lampu merah?",
+  "MITOS!"
+ ],
+ "hookAccent": 2,
+ "intro": "Yang keempat justru paling berbahaya.",
+ "points": [
+  {
+   "icon": "gauge",
+   "title": "Berhenti sebentar? Tetap D",
+   "desc": "Injak rem penuh. Tidak perlu bolak-balik ke N tiap berhenti."
+  },
+  {
+   "icon": "key",
+   "title": "Rem tangan dulu, baru P",
+   "desc": "Tarik rem tangan sebelum pindah ke P saat parkir."
+  },
+  {
+   "icon": "oil",
+   "title": "Oli transmisi juga diganti",
+   "desc": "Matic tetap punya jadwal ganti oli. Ikuti buku servis."
+  },
+  {
+   "icon": "shield",
+   "title": "Turunan pakai N? Bahaya",
+   "desc": "Engine brake hilang, rem bekerja sendiri dan bisa panas."
+  }
+ ],
+ "cta": "Besok: mitos air radiator",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "people": [
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-2.png"
+ ],
+ "ctaPerson": "ref/presenter-jempol.png",
+ "timing": {
+  "hook": 116,
+  "intro": 87,
+  "points": [
+   162,
+   134,
+   186,
+   160
+  ],
+  "cta": 124
+ }
+}

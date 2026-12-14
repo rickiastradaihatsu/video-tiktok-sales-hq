@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 32.3,
+ "timing": {
+  "hook": 116,
+  "intro": 87,
+  "points": [
+   162,
+   134,
+   186,
+   160
+  ],
+  "cta": 124
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Matic wajib N tiap lampu merah? Itu mitos.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.41,
+   "kataPerDetik": 2.35,
+   "frame": 116,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang keempat justru paling berbahaya.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.36,
+   "kataPerDetik": 2.12,
+   "frame": 87,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, berhenti sebentar di lampu merah, tetap di D sambil injak rem.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.87,
+   "kataPerDetik": 2.47,
+   "frame": 162,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, saat parkir, tarik rem tangan dulu, baru pindah ke P.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.95,
+   "kataPerDetik": 2.79,
+   "frame": 134,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, oli transmisi matic tetap harus diganti, ikuti jadwal buku servis.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.66,
+   "kataPerDetik": 1.94,
+   "frame": 186,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, turunan panjang pakai N itu bahaya, engine brake hilang.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.81,
+   "kataPerDetik": 2.5,
+   "frame": 160,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar mitos air radiator.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.9,
+   "kataPerDetik": 2.76,
+   "frame": 124,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     3.87
+    ],
+    "narasi": [
+     0.15,
+     3.56
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     3.87,
+     6.77
+    ],
+    "narasi": [
+     4.09,
+     6.45
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     6.77,
+     12.17
+    ],
+    "narasi": [
+     6.99,
+     11.85
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     12.17,
+     16.63
+    ],
+    "narasi": [
+     12.39,
+     16.33
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     16.63,
+     22.83
+    ],
+    "narasi": [
+     16.85,
+     22.51
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     22.83,
+     28.17
+    ],
+    "narasi": [
+     23.05,
+     27.86
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     28.17,
+     32.3
+    ],
+    "narasi": [
+     28.39,
+     31.29
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-15/v1_cek.png",
+  "videoDetik": 32.3,
+  "audioDetik": 32.3
+ },
+ "perluDiulang": []
+}
