@@ -15,3 +15,16 @@ Gaya aktif: komposisi **EduLight** (props `"comp":"EduLight"`), dibuat 9 Des 202
 - `people`: daftar foto presenter (path `ref/....png`) yang dipakai bergantian di pembuka, intro, dan tiap poin.
 - `ctaPerson`: foto presenter untuk penutup (default `ref/presenter-jempol.png`).
 - Di judul poin/CTA, kata terakhir otomatis merah; beri tanda `*` di depan kata lain untuk memilih kata aksen.
+
+## Voice over SINKRON (sejak 15 Des 2026)
+Masalah lama: video dirender 24 dtk dengan adegan berdurasi tetap, lalu SATU file narasi ditempel dan dipercepat
+sampai 1,2x → narasi bergeser dari gambar; kalimat instruksi gaya di prompt TTS ikut terbaca di awal.
+Cara baru (template/sinkron.py):
+1. Narasi dipecah per adegan: hook, intro, p1..p4, cta. Tiap bagian dibuat audionya sendiri; prompt TTS = HANYA teks naskah.
+2. Audio tiap bagian diambil lewat workflow "Voice over Dimas" (video wadah videos/_sil/blank20.mp4, hasil videos/<tgl>/vo/v<N>_<key>.mp4).
+3. sinkron.py memotong sunyi, (bila faster-whisper ada) membuang kata di luar naskah, mengukur durasi,
+   lalu mengisi props.timing → tiap adegan EduLight sepanjang narasinya. Narasi mulai ±0,2 dtk setelah adegan berganti.
+4. Durasi video BEBAS (boleh di atas 24 detik): video mengikuti narasi, bukan sebaliknya.
+5. Cek akhir pada file jadi (cekAkhir di laporan): durasi gambar = suara, tiap narasi mulai & selesai di dalam adegannya,
+   (bila whisper ada) kata yang terdengar per adegan = naskahnya, dan lembar cek videos/<tgl>/v<N>_cek.png (1 frame per adegan).
+6. Laporan videos/<tgl>/v<N>.json: ok, timing, segmen, cekAkhir, perluDiulang. ok=false → buat ulang audio bagian itu, jangan posting.

@@ -2,15 +2,24 @@
    latar putih hangat, judul huruf tebal ramping (Anton) dengan kata aksen merah,
    kartu putih melayang, label kecil "// langkah", badge nomor hitam,
    dan presenter (foto potongan) di bawah yang menunjuk ke konten di atasnya.
-   Durasi adegan sama dengan Edu (HOOK/INTRO/PT/CTA) supaya rumus durasi & voice over tetap cocok. */
+   Durasi adegan default = HOOK/INTRO/PT/CTA. Bila props.timing ada (diisi otomatis oleh sinkron.py dari
+   durasi voice over tiap bagian), tiap adegan mengikuti panjang narasinya sendiri → suara & gambar selalu sinkron. */
 import React from "react";
 import { AbsoluteFill, Sequence, interpolate, spring, useCurrentFrame, useVideoConfig, staticFile, Easing, CalculateMetadataFunction, Img } from "remotion";
 import { Icon, EduProps } from "./Edu";
 
-export type EduLightProps = EduProps & { people?: string[]; ctaPerson?: string };
+export type Timing = { hook: number; intro: number; points: number[]; cta: number };
+export type EduLightProps = EduProps & { people?: string[]; ctaPerson?: string; timing?: Timing };
 
 const HOOK = 75, INTRO = 60, PT = 120, CTA = 105;
-export const calcMetaLight: CalculateMetadataFunction<EduLightProps> = ({ props }) => ({ durationInFrames: HOOK + INTRO + props.points.length * PT + CTA });
+const timingOf = (p: EduLightProps): Timing => {
+  const t = p.timing;
+  return { hook: t?.hook ?? HOOK, intro: t?.intro ?? INTRO, points: p.points.map((_, i) => t?.points?.[i] ?? PT), cta: t?.cta ?? CTA };
+};
+export const calcMetaLight: CalculateMetadataFunction<EduLightProps> = ({ props }) => {
+  const t = timingOf(props);
+  return { durationInFrames: t.hook + t.intro + t.points.reduce((a, b) => a + b, 0) + t.cta };
+};
 
 const RED = "#E4002B", INK = "#141414", GREY = "#6B6B6B", BG = "#EEEDE9", CARD = "#FFFFFF";
 const DEFAULT_PEOPLE = ["ref/presenter-tunjuk-1.png", "ref/presenter-tunjuk-3.png", "ref/presenter-tunjuk-2.png"];
@@ -91,13 +100,13 @@ const Card: React.FC<{ children: React.ReactNode; delay?: number; rot?: number }
 };
 
 /* ---------- adegan ---------- */
-const Hook: React.FC<{ lines: string[]; accent: number; person: string }> = ({ lines, accent, person }) => {
+const Hook: React.FC<{ lines: string[]; accent: number; person: string; len: number }> = ({ lines, accent, person, len }) => {
   const f = useCurrentFrame();
-  const ex = exitOf(f, HOOK);
+  const ex = exitOf(f, len);
   const stamp = useSpr(lines.length * 5 + 6, 9, 0.7);
   return (
     <AbsoluteFill>
-      <Person img={person} len={HOOK} height={900} x={-60} />
+      <Person img={person} len={len} height={900} x={-60} />
       <div style={{ position: "absolute", top: 260, left: 80, right: 120, opacity: 1 - ex }}>
         <Label text="cek dulu" />
         <div style={{ marginTop: 18 }}>
@@ -114,13 +123,13 @@ const Hook: React.FC<{ lines: string[]; accent: number; person: string }> = ({ l
   );
 };
 
-const Intro: React.FC<{ text: string; count: number; person: string }> = ({ text, count, person }) => {
+const Intro: React.FC<{ text: string; count: number; person: string; len: number }> = ({ text, count, person, len }) => {
   const f = useCurrentFrame();
-  const ex = exitOf(f, INTRO);
+  const ex = exitOf(f, len);
   const s = useSpr(0, 12);
   return (
     <AbsoluteFill>
-      <Person img={person} len={INTRO} height={880} x={40} />
+      <Person img={person} len={len} height={880} x={40} />
       <div style={{ position: "absolute", top: 260, left: 80, right: 120, opacity: 1 - ex }}>
         <Label text="yang perlu kamu tahu" />
         <div style={{ display: "flex", alignItems: "flex-end", gap: 30, marginTop: 10 }}>
@@ -133,14 +142,14 @@ const Intro: React.FC<{ text: string; count: number; person: string }> = ({ text
   );
 };
 
-const PointScene: React.FC<{ p: EduProps["points"][number]; i: number; n: number; person: string }> = ({ p, i, n, person }) => {
+const PointScene: React.FC<{ p: EduProps["points"][number]; i: number; n: number; person: string; len: number }> = ({ p, i, n, person, len }) => {
   const f = useCurrentFrame();
-  const ex = exitOf(f, PT);
+  const ex = exitOf(f, len);
   const b = useSpr(8, 10, 0.7);
   const size = p.title.length > 24 ? 100 : p.title.length > 16 ? 116 : 130;
   return (
     <AbsoluteFill>
-      <Person img={person} len={PT} height={940} x={i % 2 ? 70 : -70} />
+      <Person img={person} len={len} height={940} x={i % 2 ? 70 : -70} />
       <div style={{ position: "absolute", top: 260, left: 80, right: 150, opacity: 1 - ex, transform: `translateY(${-ex * 40}px)` }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <Label text={`poin ${i + 1} dari ${n}`} />
@@ -160,13 +169,13 @@ const PointScene: React.FC<{ p: EduProps["points"][number]; i: number; n: number
   );
 };
 
-const Cta: React.FC<{ cta: string; sub: string; handle: string; person: string }> = ({ cta, sub, handle, person }) => {
+const Cta: React.FC<{ cta: string; sub: string; handle: string; person: string; len: number }> = ({ cta, sub, handle, person, len }) => {
   const f = useCurrentFrame();
   const s2 = useSpr(16, 11);
   const pulse = 1 + Math.sin(f / 6) * 0.03;
   return (
     <AbsoluteFill>
-      <Person img={person} len={CTA + 30} height={980} />
+      <Person img={person} len={len + 30} height={980} />
       <div style={{ position: "absolute", top: 260, left: 80, right: 120 }}>
         <Label text="simpan & share" />
         <div style={{ marginTop: 14 }}><Headline text={cta} size={cta.length > 26 ? 104 : 124} /></div>
@@ -187,18 +196,21 @@ const Sweep: React.FC = () => {
 export const EduLight: React.FC<EduLightProps> = (props) => {
   const { durationInFrames } = useVideoConfig();
   const n = props.points.length;
-  const ptStart = HOOK + INTRO;
+  const t = timingOf(props);
   const people = props.people && props.people.length ? props.people : DEFAULT_PEOPLE;
   const pick = (k: number) => people[k % people.length];
-  const cuts = [HOOK, ptStart, ...props.points.map((_, i) => ptStart + (i + 1) * PT)];
+  const ptStart = t.hook + t.intro;
+  const ptFrom = t.points.map((_, i) => ptStart + t.points.slice(0, i).reduce((a, b) => a + b, 0));
+  const ctaFrom = ptStart + t.points.reduce((a, b) => a + b, 0);
+  const cuts = [t.hook, ptStart, ...ptFrom.slice(1), ctaFrom];
   return (
     <AbsoluteFill style={{ fontFamily: "Pop" }}>
       <style>{fontCss}</style>
       <Background />
-      <Sequence durationInFrames={HOOK}><Hook lines={props.hookLines} accent={props.hookAccent ?? 1} person={pick(0)} /></Sequence>
-      <Sequence from={HOOK} durationInFrames={INTRO}><Intro text={props.intro} count={n} person={pick(1)} /></Sequence>
-      {props.points.map((p, i) => <Sequence key={i} from={ptStart + i * PT} durationInFrames={PT}><PointScene p={p} i={i} n={n} person={pick(i + 2)} /></Sequence>)}
-      <Sequence from={ptStart + n * PT}><Cta cta={props.cta} sub={props.ctaSub} handle={props.handle} person={props.ctaPerson || DEFAULT_CTA} /></Sequence>
+      <Sequence durationInFrames={t.hook}><Hook lines={props.hookLines} accent={props.hookAccent ?? 1} person={pick(0)} len={t.hook} /></Sequence>
+      <Sequence from={t.hook} durationInFrames={t.intro}><Intro text={props.intro} count={n} person={pick(1)} len={t.intro} /></Sequence>
+      {props.points.map((p, i) => <Sequence key={i} from={ptFrom[i]} durationInFrames={t.points[i]}><PointScene p={p} i={i} n={n} person={pick(i + 2)} len={t.points[i]} /></Sequence>)}
+      <Sequence from={ctaFrom}><Cta cta={props.cta} sub={props.ctaSub} handle={props.handle} person={props.ctaPerson || DEFAULT_CTA} len={t.cta} /></Sequence>
       {cuts.map((c, i) => <Sequence key={"s" + i} from={c - 6} durationInFrames={13}><Sweep /></Sequence>)}
       <TopBar topic={props.topic} total={durationInFrames} />
     </AbsoluteFill>
