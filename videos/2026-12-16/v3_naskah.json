@@ -1,0 +1,84 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "MOBIL KELUARGA",
+  "hookLines": [
+   "Rahasia dealer:",
+   "mobil keluarga",
+   "sering",
+   "SALAH PILIH"
+  ],
+  "hookAccent": 3,
+  "intro": "Nomor empat jarang dicoba sebelum beli.",
+  "points": [
+   {
+    "icon": "car",
+    "title": "Hitung penumpang harian",
+    "desc": "Bukan cuma saat mudik setahun sekali."
+   },
+   {
+    "icon": "key",
+    "title": "Sering bertujuh? Tiga baris",
+    "desc": "Pilih yang tiga baris, seperti Sigra atau Xenia."
+   },
+   {
+    "icon": "check",
+    "title": "Cek bagasi kursi terpakai",
+    "desc": "Jangan cuma lihat bagasi saat kursi dilipat."
+   },
+   {
+    "icon": "gauge",
+    "title": "Coba duduk baris ketiga",
+    "desc": "Ajak keluarga test drive, rasakan langsung."
+   }
+  ],
+  "cta": "Besok: biaya selain DP & cicilan",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "people": [
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-2.png"
+  ],
+  "ctaPerson": "ref/presenter-jempol.png"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Rahasia dealer, mobil keluarga sering salah pilih.",
+   "audio_url": "videos/2026-12-16/vo/v3_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Nomor empat jarang dicoba sebelum beli.",
+   "audio_url": "videos/2026-12-16/vo/v3_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, hitung penumpang harian, bukan cuma saat mudik setahun sekali.",
+   "audio_url": "videos/2026-12-16/vo/v3_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, sering bertujuh, pilih tiga baris seperti Sigra atau Xenia.",
+   "audio_url": "videos/2026-12-16/vo/v3_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, cek bagasi saat semua kursi terpakai, bukan saat dilipat.",
+   "audio_url": "videos/2026-12-16/vo/v3_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, ajak keluarga test drive, coba duduk di baris ketiga.",
+   "audio_url": "videos/2026-12-16/vo/v3_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar biaya selain DP dan cicilan.",
+   "audio_url": "videos/2026-12-16/vo/v3_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-16/v3.mp4",
+ "seed": 877
+}

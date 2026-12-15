@@ -1,0 +1,83 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "MITOS RADIATOR",
+  "hookLines": [
+   "Radiator cukup",
+   "isi air keran?",
+   "MITOS!"
+  ],
+  "hookAccent": 2,
+  "intro": "Yang keempat paling sering disepelekan.",
+  "points": [
+   {
+    "icon": "car",
+    "title": "Air keran bikin kerak",
+    "desc": "Mineralnya mengendap, lama-lama jadi kerak dan karat."
+   },
+   {
+    "icon": "shield",
+    "title": "Coolant itu pelindung",
+    "desc": "Melindungi dari karat dan menaikkan titik didih air."
+   },
+   {
+    "icon": "check",
+    "title": "Coolant juga ada umurnya",
+    "desc": "Ganti sesuai jadwal di buku servis mobilmu."
+   },
+   {
+    "icon": "gauge",
+    "title": "Sering berkurang? Cek bocor",
+    "desc": "Jangan cuma ditambah. Cari dulu sumber bocornya."
+   }
+  ],
+  "cta": "Besok: mitos aki bebas perawatan",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "people": [
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-3.png"
+  ],
+  "ctaPerson": "ref/presenter-jempol.png"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Radiator cukup isi air keran? Itu mitos.",
+   "audio_url": "videos/2026-12-16/vo/v1_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang keempat paling sering disepelekan.",
+   "audio_url": "videos/2026-12-16/vo/v1_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, air keran mengandung mineral, lama-lama jadi kerak dan karat.",
+   "audio_url": "videos/2026-12-16/vo/v1_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, coolant itu pelindung, mencegah karat dan menaikkan titik didih air.",
+   "audio_url": "videos/2026-12-16/vo/v1_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, coolant juga ada umurnya, ganti sesuai jadwal buku servis.",
+   "audio_url": "videos/2026-12-16/vo/v1_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, air radiator sering berkurang, bisa jadi tanda bocor.",
+   "audio_url": "videos/2026-12-16/vo/v1_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar mitos aki bebas perawatan.",
+   "audio_url": "videos/2026-12-16/vo/v1_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-16/v1.mp4",
+ "seed": 211
+}
