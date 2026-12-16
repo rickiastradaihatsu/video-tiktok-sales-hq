@@ -1,0 +1,53 @@
+{
+ "comp": "EduLight",
+ "topic": "MITOS AKI KERING",
+ "hookLines": [
+  "Aki kering",
+  "tanpa dicek?",
+  "SALAH BESAR"
+ ],
+ "hookAccent": 2,
+ "intro": "Yang keempat bisa bikin kamu mogok.",
+ "points": [
+  {
+   "icon": "battery",
+   "title": "Cuma bebas isi air",
+   "desc": "Bebas perawatan bukan berarti bebas dicek."
+  },
+  {
+   "icon": "wrench",
+   "title": "Terminal bisa berkerak",
+   "desc": "Kerak bikin arus terhambat, mobil susah distarter."
+  },
+  {
+   "icon": "car",
+   "title": "Jarang dipakai, tetap tekor",
+   "desc": "Aki pelan-pelan berkurang walau mobil diam di garasi."
+  },
+  {
+   "icon": "gauge",
+   "title": "Aki tua mati mendadak",
+   "desc": "Minta cek tegangan aki saat servis."
+  }
+ ],
+ "cta": "Besok: mitos ban saat hujan",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "people": [
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-2.png"
+ ],
+ "ctaPerson": "ref/presenter-jempol.png",
+ "timing": {
+  "hook": 89,
+  "intro": 88,
+  "points": [
+   178,
+   162,
+   148,
+   154
+  ],
+  "cta": 143
+ }
+}

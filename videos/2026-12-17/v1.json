@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 32.07,
+ "timing": {
+  "hook": 89,
+  "intro": 88,
+  "points": [
+   178,
+   162,
+   148,
+   154
+  ],
+  "cta": 143
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Aki kering tanpa dicek? Salah besar!",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.49,
+   "kataPerDetik": 2.41,
+   "frame": 89,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang keempat bisa bikin kamu mogok.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.39,
+   "kataPerDetik": 2.51,
+   "frame": 88,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, bebas perawatan artinya cuma bebas isi air, bukan bebas dicek.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.41,
+   "kataPerDetik": 2.03,
+   "frame": 178,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, terminal aki tetap bisa berkerak, bikin mobil susah distarter.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.85,
+   "kataPerDetik": 2.06,
+   "frame": 162,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, mobil jarang dipakai, aki tetap tekor pelan-pelan di garasi.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.4,
+   "kataPerDetik": 2.5,
+   "frame": 148,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, aki tua bisa mati mendadak, minta cek tegangan saat servis.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.58,
+   "kataPerDetik": 2.84,
+   "frame": 154,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar mitos ban saat hujan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.54,
+   "kataPerDetik": 2.54,
+   "frame": 143,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     2.97
+    ],
+    "narasi": [
+     0.15,
+     2.64
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     2.97,
+     5.9
+    ],
+    "narasi": [
+     3.19,
+     5.58
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     5.9,
+     11.83
+    ],
+    "narasi": [
+     6.12,
+     11.53
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     11.83,
+     17.23
+    ],
+    "narasi": [
+     12.05,
+     16.9
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     17.23,
+     22.17
+    ],
+    "narasi": [
+     17.45,
+     21.85
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     22.17,
+     27.3
+    ],
+    "narasi": [
+     22.39,
+     26.97
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     27.3,
+     32.07
+    ],
+    "narasi": [
+     27.52,
+     31.06
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-17/v1_cek.png",
+  "videoDetik": 32.06666666666667,
+  "audioDetik": 32.067
+ },
+ "perluDiulang": []
+}
