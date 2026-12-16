@@ -1,0 +1,83 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "BIAYA KREDIT MOBIL",
+  "hookLines": [
+   "Biaya kredit ini",
+   "jarang dijelasin",
+   "DI AWAL"
+  ],
+  "hookAccent": 2,
+  "intro": "Yang keempat bikin banyak orang kaget.",
+  "points": [
+   {
+    "icon": "money",
+    "title": "Administrasi dan provisi",
+    "desc": "Sering masuk ke total pembayaran pertama."
+   },
+   {
+    "icon": "shield",
+    "title": "Premi asuransi mobil",
+    "desc": "Tanya jenisnya, dan sudah termasuk cicilan atau belum."
+   },
+   {
+    "icon": "key",
+    "title": "Angsuran pertama di depan",
+    "desc": "Ada paket yang minta dibayar di awal. Tanyakan."
+   },
+   {
+    "icon": "check",
+    "title": "Lunas cepat bisa penalti",
+    "desc": "Baca aturan pelunasan dipercepat di perjanjian kredit."
+   }
+  ],
+  "cta": "Besok: kesalahan memilih SUV",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "people": [
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-3.png"
+  ],
+  "ctaPerson": "ref/presenter-jempol.png"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Biaya kredit ini jarang dijelasin di awal!",
+   "audio_url": "videos/2026-12-17/vo/v3_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang keempat bikin banyak orang kaget.",
+   "audio_url": "videos/2026-12-17/vo/v3_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, biaya administrasi dan provisi, sering masuk ke total pembayaran pertama.",
+   "audio_url": "videos/2026-12-17/vo/v3_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, premi asuransi mobil, tanya jenisnya, sudah termasuk cicilan atau belum.",
+   "audio_url": "videos/2026-12-17/vo/v3_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, angsuran pertama, ada paket yang minta dibayar langsung di depan.",
+   "audio_url": "videos/2026-12-17/vo/v3_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, lunas lebih cepat pun bisa kena penalti, baca perjanjiannya.",
+   "audio_url": "videos/2026-12-17/vo/v3_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar kesalahan memilih mobil SUV.",
+   "audio_url": "videos/2026-12-17/vo/v3_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-17/v3.mp4",
+ "seed": 85
+}

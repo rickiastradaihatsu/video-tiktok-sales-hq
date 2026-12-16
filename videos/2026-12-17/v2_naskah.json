@@ -1,0 +1,84 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "SALAH LAMPU JAUH",
+  "hookLines": [
+   "Lampu jauh",
+   "salah pakai,",
+   "bisa bikin",
+   "CELAKA"
+  ],
+  "hookAccent": 3,
+  "intro": "Yang terakhir justru menyilaukan kamu sendiri.",
+  "points": [
+   {
+    "icon": "car",
+    "title": "Lupa pindah lampu dekat",
+    "desc": "Saat berpapasan, pengemudi lawan arah jadi silau."
+   },
+   {
+    "icon": "gauge",
+    "title": "Lampu jauh dari belakang",
+    "desc": "Cahayanya memantul di spion mobil depan."
+   },
+   {
+    "icon": "shield",
+    "title": "Balas silau pakai lampu jauh",
+    "desc": "Dua-duanya jadi susah melihat jalan. Pelankan saja."
+   },
+   {
+    "icon": "check",
+    "title": "Lampu jauh saat hujan deras",
+    "desc": "Cahaya dipantulkan air hujan, kembali ke matamu."
+   }
+  ],
+  "cta": "Besok: kesalahan saat ban pecah",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "people": [
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-1.png"
+  ],
+  "ctaPerson": "ref/presenter-jempol.png"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Lampu jauh salah pakai, bisa bikin celaka!",
+   "audio_url": "videos/2026-12-17/vo/v2_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang terakhir justru menyilaukan kamu sendiri.",
+   "audio_url": "videos/2026-12-17/vo/v2_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, lupa pindah ke lampu dekat saat berpapasan, lawan arah jadi silau.",
+   "audio_url": "videos/2026-12-17/vo/v2_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, lampu jauh dari belakang memantul di spion, pengemudi depan ikut silau.",
+   "audio_url": "videos/2026-12-17/vo/v2_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, balas silau pakai lampu jauh, dua-duanya jadi susah melihat jalan.",
+   "audio_url": "videos/2026-12-17/vo/v2_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, lampu jauh saat hujan deras, cahayanya memantul ke matamu.",
+   "audio_url": "videos/2026-12-17/vo/v2_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar kesalahan saat ban pecah.",
+   "audio_url": "videos/2026-12-17/vo/v2_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-17/v2.mp4",
+ "seed": 642
+}
