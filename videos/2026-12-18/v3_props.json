@@ -1,0 +1,53 @@
+{
+ "comp": "EduLight",
+ "topic": "BIAYA KREDIT MOBIL",
+ "hookLines": [
+  "Biaya kredit ini",
+  "jarang dijelasin",
+  "DI AWAL"
+ ],
+ "hookAccent": 2,
+ "intro": "Yang keempat bikin banyak orang kaget.",
+ "points": [
+  {
+   "icon": "money",
+   "title": "Administrasi dan provisi",
+   "desc": "Sering masuk ke total pembayaran pertama."
+  },
+  {
+   "icon": "shield",
+   "title": "Premi asuransi mobil",
+   "desc": "Tanya jenisnya, dan sudah termasuk cicilan atau belum."
+  },
+  {
+   "icon": "key",
+   "title": "Angsuran pertama di depan",
+   "desc": "Ada paket yang minta dibayar di awal. Tanyakan."
+  },
+  {
+   "icon": "check",
+   "title": "Lunas cepat bisa penalti",
+   "desc": "Baca aturan pelunasan dipercepat di perjanjian kredit."
+  }
+ ],
+ "cta": "Besok: kesalahan memilih SUV",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "people": [
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-3.png"
+ ],
+ "ctaPerson": "ref/presenter-jempol.png",
+ "timing": {
+  "hook": 88,
+  "intro": 73,
+  "points": [
+   185,
+   183,
+   132,
+   166
+  ],
+  "cta": 170
+ }
+}

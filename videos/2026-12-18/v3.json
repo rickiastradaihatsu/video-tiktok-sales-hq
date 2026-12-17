@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 33.23,
+ "timing": {
+  "hook": 88,
+  "intro": 73,
+  "points": [
+   185,
+   183,
+   132,
+   166
+  ],
+  "cta": 170
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Biaya kredit ini jarang dijelasin di awal!",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.48,
+   "kataPerDetik": 2.83,
+   "frame": 88,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang keempat bikin banyak orang kaget.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 1.88,
+   "kataPerDetik": 3.18,
+   "frame": 73,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, biaya administrasi dan provisi, sering masuk ke total pembayaran pertama.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.63,
+   "kataPerDetik": 1.95,
+   "frame": 185,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, premi asuransi mobil, tanya jenisnya, sudah termasuk cicilan atau belum.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.56,
+   "kataPerDetik": 1.98,
+   "frame": 183,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, angsuran pertama, ada paket yang minta dibayar langsung di depan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.87,
+   "kataPerDetik": 2.84,
+   "frame": 132,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, lunas lebih cepat pun bisa kena penalti, baca perjanjiannya.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.98,
+   "kataPerDetik": 2.41,
+   "frame": 166,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar kesalahan memilih mobil SUV.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.44,
+   "kataPerDetik": 2.03,
+   "frame": 170,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     2.93
+    ],
+    "narasi": [
+     0.15,
+     2.63
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     2.93,
+     5.37
+    ],
+    "narasi": [
+     3.15,
+     5.04
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     5.37,
+     11.53
+    ],
+    "narasi": [
+     5.59,
+     11.22
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     11.53,
+     17.63
+    ],
+    "narasi": [
+     11.75,
+     17.31
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     17.63,
+     22.03
+    ],
+    "narasi": [
+     17.85,
+     21.72
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     22.03,
+     27.57
+    ],
+    "narasi": [
+     22.25,
+     27.24
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     27.57,
+     33.23
+    ],
+    "narasi": [
+     27.79,
+     32.23
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-18/v3_cek.png",
+  "videoDetik": 33.233333333333334,
+  "audioDetik": 33.233
+ },
+ "perluDiulang": []
+}
