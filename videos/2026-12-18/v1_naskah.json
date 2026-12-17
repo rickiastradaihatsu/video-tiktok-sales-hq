@@ -1,0 +1,83 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "MITOS BAN HUJAN",
+  "hookLines": [
+   "Musim hujan,",
+   "ban dikempiskan?",
+   "MITOS!"
+  ],
+  "hookAccent": 2,
+  "intro": "Yang keempat bikin ban serasa melayang.",
+  "points": [
+   {
+    "icon": "tire",
+    "title": "Ikuti stiker tekanan ban",
+    "desc": "Biasanya di pintu pengemudi. Hujan atau kemarau sama saja."
+   },
+   {
+    "icon": "fuel",
+    "title": "Ban kempis cepat aus",
+    "desc": "Bagian tepinya habis duluan, bensin juga lebih boros."
+   },
+   {
+    "icon": "check",
+    "title": "Alur ban yang buang air",
+    "desc": "Bukan ban kempis. Kalau alurnya tipis, waktunya ganti."
+   },
+   {
+    "icon": "gauge",
+    "title": "Ban kempis gampang melayang",
+    "desc": "Di genangan, ban kehilangan kontak dengan aspal."
+   }
+  ],
+  "cta": "Besok: mitos kaca berembun",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "people": [
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-1.png"
+  ],
+  "ctaPerson": "ref/presenter-jempol.png"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Musim hujan, ban dikempiskan? Itu mitos!",
+   "audio_url": "videos/2026-12-18/vo/v1_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang keempat bikin ban serasa melayang.",
+   "audio_url": "videos/2026-12-18/vo/v1_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, ikuti stiker tekanan ban di pintu, hujan atau kemarau sama saja.",
+   "audio_url": "videos/2026-12-18/vo/v1_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, ban kempis bikin tepinya cepat aus, bensin juga lebih boros.",
+   "audio_url": "videos/2026-12-18/vo/v1_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, yang membuang air itu alur ban, jadi cek ketebalannya.",
+   "audio_url": "videos/2026-12-18/vo/v1_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, ban kempis di genangan lebih gampang melayang, mobil susah dikendalikan.",
+   "audio_url": "videos/2026-12-18/vo/v1_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar mitos kaca mobil berembun.",
+   "audio_url": "videos/2026-12-18/vo/v1_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-18/v1.mp4",
+ "seed": 318
+}

@@ -1,0 +1,84 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "KESALAHAN BAN PECAH",
+  "hookLines": [
+   "Ban pecah,",
+   "rem mendadak,",
+   "mobil bisa",
+   "MELINTIR"
+  ],
+  "hookAccent": 3,
+  "intro": "Kesalahan keempat sering terjadi setelah berhenti.",
+  "points": [
+   {
+    "icon": "car",
+    "title": "Langsung injak rem keras",
+    "desc": "Mobil bisa tertarik ke satu sisi. Lepas gas pelan-pelan."
+   },
+   {
+    "icon": "gauge",
+    "title": "Banting setir karena panik",
+    "desc": "Pegang kuat dengan dua tangan, jaga tetap lurus."
+   },
+   {
+    "icon": "tire",
+    "title": "Paksa jalan, velg rusak",
+    "desc": "Pelan-pelan menepi ke tempat aman terdekat."
+   },
+   {
+    "icon": "shield",
+    "title": "Ganti ban di bahu tol",
+    "desc": "Pasang segitiga, menjauh dari lajur, hubungi petugas tol."
+   }
+  ],
+  "cta": "Besok: salah rem di turunan",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "people": [
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-2.png"
+  ],
+  "ctaPerson": "ref/presenter-jempol.png"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Ban pecah, rem mendadak, mobil bisa melintir!",
+   "audio_url": "videos/2026-12-18/vo/v2_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Kesalahan keempat sering terjadi setelah berhenti.",
+   "audio_url": "videos/2026-12-18/vo/v2_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, langsung injak rem keras, mobil bisa tertarik ke satu sisi.",
+   "audio_url": "videos/2026-12-18/vo/v2_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, banting setir karena panik, padahal setir harus dipegang lurus dan kuat.",
+   "audio_url": "videos/2026-12-18/vo/v2_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, paksa jalan jauh dengan ban pecah, velg bisa ikut rusak.",
+   "audio_url": "videos/2026-12-18/vo/v2_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, ganti ban di bahu jalan tol, kamu bisa tertabrak.",
+   "audio_url": "videos/2026-12-18/vo/v2_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar kesalahan rem di jalan turunan.",
+   "audio_url": "videos/2026-12-18/vo/v2_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-18/v2.mp4",
+ "seed": 752
+}
