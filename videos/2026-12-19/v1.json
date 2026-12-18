@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 30.37,
+ "timing": {
+  "hook": 114,
+  "intro": 74,
+  "points": [
+   142,
+   154,
+   161,
+   138
+  ],
+  "cta": 128
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Kaca berembun, AC dimatikan? Itu salah besar!",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.33,
+   "kataPerDetik": 2.1,
+   "frame": 114,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang keempat paling sering dilakukan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 1.94,
+   "kataPerDetik": 2.58,
+   "frame": 74,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, AC justru keringkan udara, embun di kaca cepat hilang.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.18,
+   "kataPerDetik": 2.39,
+   "frame": 142,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, arahkan hembusan ke kaca, pakai mode defroster di panel AC.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.58,
+   "kataPerDetik": 2.4,
+   "frame": 154,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, pakai mode udara luar, uap napas penumpang tidak terkurung.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.81,
+   "kataPerDetik": 2.08,
+   "frame": 161,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, lap kaca pakai tangan, bekasnya bikin pandangan makin buram.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.07,
+   "kataPerDetik": 2.95,
+   "frame": 138,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar mitos hazard saat hujan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.03,
+   "kataPerDetik": 2.97,
+   "frame": 128,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     3.8
+    ],
+    "narasi": [
+     0.15,
+     3.48
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     3.8,
+     6.27
+    ],
+    "narasi": [
+     4.02,
+     5.96
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     6.27,
+     11.0
+    ],
+    "narasi": [
+     6.49,
+     10.67
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     11.0,
+     16.13
+    ],
+    "narasi": [
+     11.22,
+     15.8
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     16.13,
+     21.5
+    ],
+    "narasi": [
+     16.35,
+     21.17
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     21.5,
+     26.1
+    ],
+    "narasi": [
+     21.72,
+     25.79
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     26.1,
+     30.37
+    ],
+    "narasi": [
+     26.32,
+     29.35
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-19/v1_cek.png",
+  "videoDetik": 30.366666666666667,
+  "audioDetik": 30.367
+ },
+ "perluDiulang": []
+}

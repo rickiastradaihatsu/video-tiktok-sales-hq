@@ -1,0 +1,53 @@
+{
+ "comp": "EduLight",
+ "topic": "MITOS KACA BEREMBUN",
+ "hookLines": [
+  "Kaca berembun,",
+  "AC dimatikan?",
+  "SALAH BESAR"
+ ],
+ "hookAccent": 2,
+ "intro": "Yang keempat paling sering dilakukan.",
+ "points": [
+  {
+   "icon": "ac",
+   "title": "AC justru keringkan udara",
+   "desc": "AC mengurangi lembap di kabin, embun di kaca cepat hilang."
+  },
+  {
+   "icon": "gauge",
+   "title": "Arahkan hembusan ke kaca",
+   "desc": "Pakai mode defroster di panel AC, angin menyapu kaca depan."
+  },
+  {
+   "icon": "car",
+   "title": "Pakai mode udara luar",
+   "desc": "Sirkulasi dalam bikin uap napas penumpang terkurung di kabin."
+  },
+  {
+   "icon": "shield",
+   "title": "Lap kaca pakai *tangan",
+   "desc": "Bekas minyak kulit bikin pandangan malam makin buram dan silau."
+  }
+ ],
+ "cta": "Besok: mitos hazard saat hujan",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "people": [
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-2.png"
+ ],
+ "timing": {
+  "hook": 114,
+  "intro": 74,
+  "points": [
+   142,
+   154,
+   161,
+   138
+  ],
+  "cta": 128
+ }
+}
