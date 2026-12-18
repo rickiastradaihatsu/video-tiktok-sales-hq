@@ -1,0 +1,83 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "MITOS KACA BEREMBUN",
+  "hookLines": [
+   "Kaca berembun,",
+   "AC dimatikan?",
+   "SALAH BESAR"
+  ],
+  "hookAccent": 2,
+  "intro": "Yang keempat paling sering dilakukan.",
+  "points": [
+   {
+    "icon": "ac",
+    "title": "AC justru keringkan udara",
+    "desc": "AC mengurangi lembap di kabin, embun di kaca cepat hilang."
+   },
+   {
+    "icon": "gauge",
+    "title": "Arahkan hembusan ke kaca",
+    "desc": "Pakai mode defroster di panel AC, angin menyapu kaca depan."
+   },
+   {
+    "icon": "car",
+    "title": "Pakai mode udara luar",
+    "desc": "Sirkulasi dalam bikin uap napas penumpang terkurung di kabin."
+   },
+   {
+    "icon": "shield",
+    "title": "Lap kaca pakai *tangan",
+    "desc": "Bekas minyak kulit bikin pandangan malam makin buram dan silau."
+   }
+  ],
+  "cta": "Besok: mitos hazard saat hujan",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "people": [
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-2.png"
+  ]
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Kaca berembun, AC dimatikan? Itu salah besar!",
+   "audio_url": "videos/2026-12-19/vo/v1_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang keempat paling sering dilakukan.",
+   "audio_url": "videos/2026-12-19/vo/v1_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, AC justru keringkan udara, embun di kaca cepat hilang.",
+   "audio_url": "videos/2026-12-19/vo/v1_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, arahkan hembusan ke kaca, pakai mode defroster di panel AC.",
+   "audio_url": "videos/2026-12-19/vo/v1_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, pakai mode udara luar, uap napas penumpang tidak terkurung.",
+   "audio_url": "videos/2026-12-19/vo/v1_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, lap kaca pakai tangan, bekasnya bikin pandangan makin buram.",
+   "audio_url": "videos/2026-12-19/vo/v1_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar mitos hazard saat hujan.",
+   "audio_url": "videos/2026-12-19/vo/v1_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-19/v1.mp4",
+ "seed": 704
+}
