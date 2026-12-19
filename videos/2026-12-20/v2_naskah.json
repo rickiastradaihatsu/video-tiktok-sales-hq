@@ -1,0 +1,84 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "KESALAHAN REM DI TURUNAN",
+  "hookLines": [
+   "Turunan panjang,",
+   "rem diinjak terus,",
+   "bisa",
+   "HILANG PAKEM"
+  ],
+  "hookAccent": 3,
+  "intro": "Yang keempat sering terjadi di matic.",
+  "points": [
+   {
+    "icon": "gauge",
+    "title": "Turun pakai gigi tinggi",
+    "desc": "Pindah ke gigi rendah supaya mesin ikut menahan laju."
+   },
+   {
+    "icon": "wrench",
+    "title": "Rem diinjak tanpa jeda",
+    "desc": "Kampas dan cakram panas, daya pengereman bisa turun."
+   },
+   {
+    "icon": "key",
+    "title": "Mesin dimatikan biar irit",
+    "desc": "Bantuan rem dan setir berkurang, mobil makin berat dikendalikan."
+   },
+   {
+    "icon": "car",
+    "title": "Matic cuma di *posisi D",
+    "desc": "Pakai posisi gigi rendah atau mode manual supaya mesin ikut mengerem."
+   }
+  ],
+  "cta": "Besok: salah posisi duduk anak",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "people": [
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-2.png"
+  ]
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Turunan panjang, rem diinjak terus, bisa hilang pakem!",
+   "audio_url": "videos/2026-12-19/vo/v2_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang keempat sering terjadi di matic.",
+   "audio_url": "videos/2026-12-20/vo/v2_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, turun pakai gigi tinggi, padahal gigi rendah bantu menahan laju.",
+   "audio_url": "videos/2026-12-20/vo/v2_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, rem diinjak tanpa jeda, kampas panas dan daya pengereman turun.",
+   "audio_url": "videos/2026-12-20/vo/v2_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, mesin dimatikan biar irit, bantuan rem dan setir jadi berkurang.",
+   "audio_url": "videos/2026-12-20/vo/v2_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, matic cuma di posisi D, padahal gigi rendah bantu mengerem.",
+   "audio_url": "videos/2026-12-20/vo/v2_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar salah posisi duduk anak.",
+   "audio_url": "videos/2026-12-20/vo/v2_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-20/v2.mp4",
+ "seed": 20
+}

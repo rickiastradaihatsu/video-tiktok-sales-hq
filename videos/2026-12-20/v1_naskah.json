@@ -1,0 +1,83 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "MITOS HAZARD SAAT HUJAN",
+  "hookLines": [
+   "Hazard pas hujan?",
+   "Justru",
+   "BAHAYA"
+  ],
+  "hookAccent": 2,
+  "intro": "Yang keempat jarang orang tahu.",
+  "points": [
+   {
+    "icon": "car",
+    "title": "Lampu sein jadi tak terbaca",
+    "desc": "Hazard berkedip dua sisi, orang lain tak tahu kamu mau belok."
+   },
+   {
+    "icon": "gauge",
+    "title": "Dikira mobil sedang berhenti",
+    "desc": "Pengemudi di belakang bisa salah baca, lalu menyalip mendadak."
+   },
+   {
+    "icon": "shield",
+    "title": "Hazard untuk keadaan darurat",
+    "desc": "Fungsinya saat mobil berhenti darurat atau mogok di pinggir jalan."
+   },
+   {
+    "icon": "check",
+    "title": "Nyalakan lampu utama dekat",
+    "desc": "Saat hujan deras, pakai lampu utama dekat dan jaga jarak aman."
+   }
+  ],
+  "cta": "Besok: mitos kaca film gelap",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "people": [
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-2.png"
+  ]
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Hazard pas hujan? Justru bahaya!",
+   "audio_url": "videos/2026-12-20/vo/v1_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang keempat jarang orang tahu.",
+   "audio_url": "videos/2026-12-20/vo/v1_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, lampu sein jadi tak terbaca, orang lain bingung kamu mau belok.",
+   "audio_url": "videos/2026-12-20/vo/v1_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, mobil dikira sedang berhenti, pengemudi belakang bisa menyalip mendadak.",
+   "audio_url": "videos/2026-12-20/vo/v1_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, hazard itu untuk keadaan darurat, misalnya mobil mogok di pinggir jalan.",
+   "audio_url": "videos/2026-12-20/vo/v1_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, saat hujan deras nyalakan lampu utama dekat dan jaga jarak.",
+   "audio_url": "videos/2026-12-20/vo/v1_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar mitos kaca film gelap.",
+   "audio_url": "videos/2026-12-20/vo/v1_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-20/v1.mp4",
+ "seed": 527
+}
