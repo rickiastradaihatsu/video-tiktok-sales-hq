@@ -1,0 +1,54 @@
+{
+ "comp": "EduLight",
+ "topic": "KESALAHAN REM DI TURUNAN",
+ "hookLines": [
+  "Turunan panjang,",
+  "rem diinjak terus,",
+  "bisa",
+  "HILANG PAKEM"
+ ],
+ "hookAccent": 3,
+ "intro": "Yang keempat sering terjadi di matic.",
+ "points": [
+  {
+   "icon": "gauge",
+   "title": "Turun pakai gigi tinggi",
+   "desc": "Pindah ke gigi rendah supaya mesin ikut menahan laju."
+  },
+  {
+   "icon": "wrench",
+   "title": "Rem diinjak tanpa jeda",
+   "desc": "Kampas dan cakram panas, daya pengereman bisa turun."
+  },
+  {
+   "icon": "key",
+   "title": "Mesin dimatikan biar irit",
+   "desc": "Bantuan rem dan setir berkurang, mobil makin berat dikendalikan."
+  },
+  {
+   "icon": "car",
+   "title": "Matic cuma di *posisi D",
+   "desc": "Pakai posisi gigi rendah atau mode manual supaya mesin ikut mengerem."
+  }
+ ],
+ "cta": "Besok: salah posisi duduk anak",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "people": [
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-2.png"
+ ],
+ "timing": {
+  "hook": 125,
+  "intro": 78,
+  "points": [
+   172,
+   155,
+   154,
+   149
+  ],
+  "cta": 127
+ }
+}

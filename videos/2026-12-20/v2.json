@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 32.0,
+ "timing": {
+  "hook": 125,
+  "intro": 78,
+  "points": [
+   172,
+   155,
+   154,
+   149
+  ],
+  "cta": 127
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Turunan panjang, rem diinjak terus, bisa hilang pakem!",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.69,
+   "kataPerDetik": 2.17,
+   "frame": 125,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang keempat sering terjadi di matic.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.07,
+   "kataPerDetik": 2.9,
+   "frame": 78,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, turun pakai gigi tinggi, padahal gigi rendah bantu menahan laju.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.19,
+   "kataPerDetik": 2.12,
+   "frame": 172,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, rem diinjak tanpa jeda, kampas panas dan daya pengereman turun.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.62,
+   "kataPerDetik": 2.38,
+   "frame": 155,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, mesin dimatikan biar irit, bantuan rem dan setir jadi berkurang.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.61,
+   "kataPerDetik": 2.39,
+   "frame": 154,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, matic cuma di posisi D, padahal gigi rendah bantu mengerem.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.43,
+   "kataPerDetik": 2.93,
+   "frame": 149,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar salah posisi duduk anak.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.0,
+   "kataPerDetik": 3.0,
+   "frame": 127,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     4.17
+    ],
+    "narasi": [
+     0.15,
+     3.84
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     4.17,
+     6.77
+    ],
+    "narasi": [
+     4.39,
+     6.46
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     6.77,
+     12.5
+    ],
+    "narasi": [
+     6.99,
+     12.17
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     12.5,
+     17.67
+    ],
+    "narasi": [
+     12.72,
+     17.34
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     17.67,
+     22.8
+    ],
+    "narasi": [
+     17.89,
+     22.5
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     22.8,
+     27.77
+    ],
+    "narasi": [
+     23.02,
+     27.45
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     27.77,
+     32.0
+    ],
+    "narasi": [
+     27.99,
+     30.99
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-20/v2_cek.png",
+  "videoDetik": 32.0,
+  "audioDetik": 32.0
+ },
+ "perluDiulang": []
+}
