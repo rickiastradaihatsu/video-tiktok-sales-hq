@@ -1,0 +1,84 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "KESALAHAN DI SPBU",
+  "hookLines": [
+   "Di SPBU,",
+   "kebiasaan ini",
+   "bikin rugi &",
+   "BAHAYA"
+  ],
+  "hookAccent": 3,
+  "intro": "Yang terakhir paling sering diremehkan.",
+  "points": [
+   {
+    "icon": "key",
+    "title": "Isi bensin, mesin menyala",
+    "desc": "Matikan mesin dulu. Uap bensin mudah sekali terbakar."
+   },
+   {
+    "icon": "shield",
+    "title": "Rokok dan korek dekat pompa",
+    "desc": "Jauhkan api. Percikan kecil saja sudah berbahaya."
+   },
+   {
+    "icon": "fuel",
+    "title": "Tutup tangki longgar",
+    "desc": "Putar sampai bunyi klik. Kalau longgar, bensin menguap."
+   },
+   {
+    "icon": "gauge",
+    "title": "Oktan di bawah anjuran",
+    "desc": "Mesin bisa ngelitik. Cek oktan anjuran di buku manual."
+   }
+  ],
+  "cta": "Besok: salah saat overheat",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "people": [
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-2.png"
+  ],
+  "ctaPerson": "ref/presenter-jempol.png"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Di SPBU, kebiasaan ini bikin rugi dan bahaya.",
+   "audio_url": "videos/2026-12-15/vo/v2_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang terakhir paling sering diremehkan.",
+   "audio_url": "videos/2026-12-15/vo/v2_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, matikan mesin sebelum mengisi, uap bensin mudah sekali terbakar.",
+   "audio_url": "videos/2026-12-15/vo/v2_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, jauhkan rokok dan korek api, percikan kecil saja sudah berbahaya.",
+   "audio_url": "videos/2026-12-15/vo/v2_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, putar tutup tangki sampai bunyi klik, kalau longgar bensin menguap.",
+   "audio_url": "videos/2026-12-15/vo/v2_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, oktan di bawah anjuran pabrik bikin mesin ngelitik. Cek buku manual.",
+   "audio_url": "videos/2026-12-15/vo/v2_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar kesalahan saat mesin overheat.",
+   "audio_url": "videos/2026-12-15/vo/v2_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-21/v2.mp4",
+ "seed": 162
+}

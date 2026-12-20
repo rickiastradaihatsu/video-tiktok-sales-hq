@@ -1,0 +1,53 @@
+{
+ "comp": "EduLight",
+ "topic": "MITOS HAZARD SAAT HUJAN",
+ "hookLines": [
+  "Hazard pas hujan?",
+  "Justru",
+  "BAHAYA"
+ ],
+ "hookAccent": 2,
+ "intro": "Yang keempat jarang orang tahu.",
+ "points": [
+  {
+   "icon": "car",
+   "title": "Lampu sein jadi tak terbaca",
+   "desc": "Hazard berkedip dua sisi, orang lain tak tahu kamu mau belok."
+  },
+  {
+   "icon": "gauge",
+   "title": "Dikira mobil sedang berhenti",
+   "desc": "Pengemudi di belakang bisa salah baca, lalu menyalip mendadak."
+  },
+  {
+   "icon": "shield",
+   "title": "Hazard untuk keadaan darurat",
+   "desc": "Fungsinya saat mobil berhenti darurat atau mogok di pinggir jalan."
+  },
+  {
+   "icon": "check",
+   "title": "Nyalakan lampu utama dekat",
+   "desc": "Saat hujan deras, pakai lampu utama dekat dan jaga jarak aman."
+  }
+ ],
+ "cta": "Besok: mitos kaca film gelap",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "people": [
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-2.png"
+ ],
+ "timing": {
+  "hook": 93,
+  "intro": 66,
+  "points": [
+   157,
+   168,
+   154,
+   163
+  ],
+  "cta": 131
+ }
+}

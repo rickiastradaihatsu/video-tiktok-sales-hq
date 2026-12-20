@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 34.13,
+ "timing": {
+  "hook": 117,
+  "intro": 86,
+  "points": [
+   170,
+   159,
+   177,
+   164
+  ],
+  "cta": 151
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Di SPBU, kebiasaan ini bikin rugi dan bahaya.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.44,
+   "kataPerDetik": 2.33,
+   "frame": 117,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang terakhir paling sering diremehkan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.33,
+   "kataPerDetik": 2.14,
+   "frame": 86,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, matikan mesin sebelum mengisi, uap bensin mudah sekali terbakar.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.11,
+   "kataPerDetik": 1.96,
+   "frame": 170,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, jauhkan rokok dan korek api, percikan kecil saja sudah berbahaya.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.76,
+   "kataPerDetik": 2.31,
+   "frame": 159,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, putar tutup tangki sampai bunyi klik, kalau longgar bensin menguap.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.36,
+   "kataPerDetik": 2.05,
+   "frame": 177,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, oktan di bawah anjuran pabrik bikin mesin ngelitik. Cek buku manual.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.93,
+   "kataPerDetik": 2.84,
+   "frame": 164,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar kesalahan saat mesin overheat.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.8,
+   "kataPerDetik": 2.37,
+   "frame": 151,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     3.9
+    ],
+    "narasi": [
+     0.15,
+     3.59
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     3.9,
+     6.77
+    ],
+    "narasi": [
+     4.12,
+     6.45
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     6.77,
+     12.43
+    ],
+    "narasi": [
+     6.99,
+     12.1
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     12.43,
+     17.73
+    ],
+    "narasi": [
+     12.65,
+     17.42
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     17.73,
+     23.63
+    ],
+    "narasi": [
+     17.95,
+     23.32
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     23.63,
+     29.1
+    ],
+    "narasi": [
+     23.85,
+     28.79
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     29.1,
+     34.13
+    ],
+    "narasi": [
+     29.32,
+     33.12
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-21/v2_cek.png",
+  "videoDetik": 34.13333333333333,
+  "audioDetik": 34.133
+ },
+ "perluDiulang": []
+}

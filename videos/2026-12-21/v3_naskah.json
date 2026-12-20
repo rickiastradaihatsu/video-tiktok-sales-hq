@@ -1,0 +1,84 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "SALAH PILIH SUV",
+  "hookLines": [
+   "Sales jarang",
+   "kasih tahu",
+   "INI",
+   "soal SUV"
+  ],
+  "hookAccent": 2,
+  "intro": "Yang keempat paling sering disesali.",
+  "points": [
+   {
+    "icon": "car",
+    "title": "Keluarga besar ambil Rocky",
+    "desc": "Rocky lima kursi. Butuh tujuh kursi, lirik Terios."
+   },
+   {
+    "icon": "key",
+    "title": "Lupa ukur garasi rumah",
+    "desc": "Ukur dulu garasi dan lebar gang, jangan sampai susah parkir."
+   },
+   {
+    "icon": "gauge",
+    "title": "Test drive di jalan mulus",
+    "desc": "Coba juga jalan rusak dan tanjakan, sesuai rute harianmu."
+   },
+   {
+    "icon": "check",
+    "title": "Lupa cek bagasi saat penuh",
+    "desc": "Saat semua kursi terisi, bagasi menyempit. Bawa koper, coba langsung."
+   }
+  ],
+  "cta": "Besok: rahasia tukar tambah",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "people": [
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-1.png"
+  ]
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Sales jarang kasih tahu ini soal SUV.",
+   "audio_url": "videos/2026-12-21/vo/v3_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang keempat paling sering disesali.",
+   "audio_url": "videos/2026-12-21/vo/v3_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, keluarga besar ambil Rocky, padahal Rocky cuma lima kursi.",
+   "audio_url": "videos/2026-12-21/vo/v3_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, lupa ukur garasi rumah, ujungnya mobil susah masuk.",
+   "audio_url": "videos/2026-12-21/vo/v3_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, test drive di jalan mulus saja, coba juga rute harianmu.",
+   "audio_url": "videos/2026-12-21/vo/v3_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, lupa cek bagasi saat semua kursi terisi, padahal sering mudik.",
+   "audio_url": "videos/2026-12-21/vo/v3_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar rahasia tukar tambah mobil.",
+   "audio_url": "videos/2026-12-21/vo/v3_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-21/v3.mp4",
+ "seed": 143
+}

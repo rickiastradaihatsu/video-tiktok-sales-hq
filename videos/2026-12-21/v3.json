@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 30.53,
+ "timing": {
+  "hook": 87,
+  "intro": 85,
+  "points": [
+   129,
+   154,
+   144,
+   164
+  ],
+  "cta": 153
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Sales jarang kasih tahu ini soal SUV.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.43,
+   "kataPerDetik": 2.88,
+   "frame": 87,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang keempat paling sering disesali.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.31,
+   "kataPerDetik": 2.17,
+   "frame": 85,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, keluarga besar ambil Rocky, padahal Rocky cuma lima kursi.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.76,
+   "kataPerDetik": 2.66,
+   "frame": 129,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, lupa ukur garasi rumah, ujungnya mobil susah masuk.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.61,
+   "kataPerDetik": 1.95,
+   "frame": 154,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, test drive di jalan mulus saja, coba juga rute harianmu.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.27,
+   "kataPerDetik": 2.58,
+   "frame": 144,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, lupa cek bagasi saat semua kursi terisi, padahal sering mudik.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.93,
+   "kataPerDetik": 2.64,
+   "frame": 164,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar rahasia tukar tambah mobil.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.86,
+   "kataPerDetik": 2.33,
+   "frame": 153,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     2.9
+    ],
+    "narasi": [
+     0.15,
+     2.58
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     2.9,
+     5.73
+    ],
+    "narasi": [
+     3.12,
+     5.43
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     5.73,
+     10.03
+    ],
+    "narasi": [
+     5.95,
+     9.71
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     10.03,
+     15.17
+    ],
+    "narasi": [
+     10.25,
+     14.86
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     15.17,
+     19.97
+    ],
+    "narasi": [
+     15.39,
+     19.65
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     19.97,
+     25.43
+    ],
+    "narasi": [
+     20.19,
+     25.12
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     25.43,
+     30.53
+    ],
+    "narasi": [
+     25.65,
+     29.51
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-21/v3_cek.png",
+  "videoDetik": 30.533333333333335,
+  "audioDetik": 30.533
+ },
+ "perluDiulang": []
+}

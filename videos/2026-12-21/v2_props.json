@@ -1,0 +1,54 @@
+{
+ "comp": "EduLight",
+ "topic": "KESALAHAN DI SPBU",
+ "hookLines": [
+  "Di SPBU,",
+  "kebiasaan ini",
+  "bikin rugi &",
+  "BAHAYA"
+ ],
+ "hookAccent": 3,
+ "intro": "Yang terakhir paling sering diremehkan.",
+ "points": [
+  {
+   "icon": "key",
+   "title": "Isi bensin, mesin menyala",
+   "desc": "Matikan mesin dulu. Uap bensin mudah sekali terbakar."
+  },
+  {
+   "icon": "shield",
+   "title": "Rokok dan korek dekat pompa",
+   "desc": "Jauhkan api. Percikan kecil saja sudah berbahaya."
+  },
+  {
+   "icon": "fuel",
+   "title": "Tutup tangki longgar",
+   "desc": "Putar sampai bunyi klik. Kalau longgar, bensin menguap."
+  },
+  {
+   "icon": "gauge",
+   "title": "Oktan di bawah anjuran",
+   "desc": "Mesin bisa ngelitik. Cek oktan anjuran di buku manual."
+  }
+ ],
+ "cta": "Besok: salah saat overheat",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "people": [
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-2.png"
+ ],
+ "ctaPerson": "ref/presenter-jempol.png",
+ "timing": {
+  "hook": 117,
+  "intro": 86,
+  "points": [
+   170,
+   159,
+   177,
+   164
+  ],
+  "cta": 151
+ }
+}
