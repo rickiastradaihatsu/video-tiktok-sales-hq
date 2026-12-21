@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 32.17,
+ "timing": {
+  "hook": 141,
+  "intro": 86,
+  "points": [
+   165,
+   136,
+   140,
+   151
+  ],
+  "cta": 146
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Makin gelap kaca film, makin adem? Mitos!",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.22,
+   "kataPerDetik": 1.66,
+   "frame": 141,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang keempat jarang orang tahu.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.34,
+   "kataPerDetik": 2.14,
+   "frame": 86,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, gelap belum tentu adem, yang menahan panas itu bahan filmnya.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.95,
+   "kataPerDetik": 2.22,
+   "frame": 165,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, kaca terlalu gelap bikin pandangan malam hari makin susah.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.0,
+   "kataPerDetik": 2.5,
+   "frame": 136,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, kaca samping terlalu gelap, spion samping jadi susah dilihat.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.13,
+   "kataPerDetik": 2.42,
+   "frame": 140,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, film bening berkualitas bisa lebih adem dari film gelap biasa.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.49,
+   "kataPerDetik": 2.9,
+   "frame": 151,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar mitos geber mesin sebelum parkir.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.62,
+   "kataPerDetik": 2.77,
+   "frame": 146,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     4.7
+    ],
+    "narasi": [
+     0.15,
+     4.37
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     4.7,
+     7.57
+    ],
+    "narasi": [
+     4.92,
+     7.26
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     7.57,
+     13.07
+    ],
+    "narasi": [
+     7.79,
+     12.74
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     13.07,
+     17.6
+    ],
+    "narasi": [
+     13.29,
+     17.28
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     17.6,
+     22.27
+    ],
+    "narasi": [
+     17.82,
+     21.95
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     22.27,
+     27.3
+    ],
+    "narasi": [
+     22.49,
+     26.97
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     27.3,
+     32.17
+    ],
+    "narasi": [
+     27.52,
+     31.14
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-22/v1_cek.png",
+  "videoDetik": 32.166666666666664,
+  "audioDetik": 32.167
+ },
+ "perluDiulang": []
+}

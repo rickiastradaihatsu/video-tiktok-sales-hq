@@ -1,0 +1,84 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "MESIN OVERHEAT",
+  "hookLines": [
+   "Overheat?",
+   "Air mendidih",
+   "bisa nyembur",
+   "KE WAJAH!"
+  ],
+  "hookAccent": 3,
+  "intro": "Kesalahan terakhir paling bahaya.",
+  "points": [
+   {
+    "icon": "gauge",
+    "title": "Suhu naik, tetap jalan",
+    "desc": "Mesin bisa rusak parah. Segera menepi di tempat aman."
+   },
+   {
+    "icon": "ac",
+    "title": "AC tetap menyala",
+    "desc": "Beban mesin makin berat. Matikan AC dulu."
+   },
+   {
+    "icon": "wrench",
+    "title": "Siram mesin pakai air dingin",
+    "desc": "Logam panas kena air dingin bisa retak."
+   },
+   {
+    "icon": "shield",
+    "title": "Buka tutup radiator panas",
+    "desc": "Air mendidih bisa menyembur. Tunggu sampai dingin."
+   }
+  ],
+  "cta": "Besok: salah posisi duduk anak",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "people": [
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-1.png"
+  ],
+  "ctaPerson": "ref/presenter-jempol.png"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Overheat? Air mendidih bisa nyembur ke wajah!",
+   "audio_url": "videos/2026-12-22/vo/v2_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Kesalahan terakhir paling bahaya.",
+   "audio_url": "videos/2026-12-22/vo/v2_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, suhu naik tapi tetap jalan, mesin bisa rusak parah.",
+   "audio_url": "videos/2026-12-22/vo/v2_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, AC tetap menyala, padahal beban mesin jadi makin berat.",
+   "audio_url": "videos/2026-12-22/vo/v2_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, siram mesin panas pakai air dingin, logamnya bisa retak.",
+   "audio_url": "videos/2026-12-22/vo/v2_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, buka tutup radiator saat panas, air mendidih bisa menyembur.",
+   "audio_url": "videos/2026-12-22/vo/v2_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar salah posisi duduk anak.",
+   "audio_url": "videos/2026-12-22/vo/v2_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-22/v2.mp4",
+ "seed": 232
+}

@@ -1,0 +1,84 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "MITOS KACA FILM",
+  "hookLines": [
+   "Makin gelap",
+   "kaca film,",
+   "makin adem?",
+   "MITOS!"
+  ],
+  "hookAccent": 3,
+  "intro": "Yang keempat jarang orang tahu.",
+  "points": [
+   {
+    "icon": "shield",
+    "title": "Gelap belum tentu adem",
+    "desc": "Yang menahan panas itu bahan filmnya, bukan tingkat gelapnya."
+   },
+   {
+    "icon": "car",
+    "title": "Malam hari makin susah",
+    "desc": "Kaca terlalu gelap bikin pandangan malam dan saat hujan berkurang."
+   },
+   {
+    "icon": "check",
+    "title": "Spion samping susah dilihat",
+    "desc": "Kaca samping terlalu gelap, spion ikut samar, apalagi malam."
+   },
+   {
+    "icon": "ac",
+    "title": "Film bening bisa lebih adem",
+    "desc": "Tanyakan daya tolak panasnya, bukan seberapa gelap filmnya."
+   }
+  ],
+  "cta": "Besok: mitos geber sebelum parkir",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "people": [
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-3.png"
+  ]
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Makin gelap kaca film, makin adem? Mitos!",
+   "audio_url": "videos/2026-12-22/vo/v1_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang keempat jarang orang tahu.",
+   "audio_url": "videos/2026-12-22/vo/v1_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, gelap belum tentu adem, yang menahan panas itu bahan filmnya.",
+   "audio_url": "videos/2026-12-22/vo/v1_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, kaca terlalu gelap bikin pandangan malam hari makin susah.",
+   "audio_url": "videos/2026-12-22/vo/v1_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, kaca samping terlalu gelap, spion samping jadi susah dilihat.",
+   "audio_url": "videos/2026-12-22/vo/v1_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, film bening berkualitas bisa lebih adem dari film gelap biasa.",
+   "audio_url": "videos/2026-12-22/vo/v1_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar mitos geber mesin sebelum parkir.",
+   "audio_url": "videos/2026-12-22/vo/v1_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-22/v1.mp4",
+ "seed": 944
+}

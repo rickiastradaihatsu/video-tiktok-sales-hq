@@ -1,0 +1,84 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "RAHASIA TUKAR TAMBAH",
+  "hookLines": [
+   "JANGAN!",
+   "serahkan mobil",
+   "lama sebelum",
+   "cek ini"
+  ],
+  "hookAccent": 0,
+  "intro": "Yang terakhir paling sering bikin rugi.",
+  "points": [
+   {
+    "icon": "key",
+    "title": "Pajak mobil lama mati",
+    "desc": "Tunggakan pajak biasanya dipotong dari nilai tukar tambah."
+   },
+   {
+    "icon": "money",
+    "title": "Cuma minta satu taksiran",
+    "desc": "Bandingkan taksiran di beberapa tempat, biar tahu harga wajarnya."
+   },
+   {
+    "icon": "check",
+    "title": "Serah terima tanpa bukti",
+    "desc": "Minta berita acara: tanggal, kondisi, dan kilometer mobil."
+   },
+   {
+    "icon": "car",
+    "title": "Minta rincian *terpisah",
+    "desc": "Nilai mobil lama dan diskon mobil baru harus jelas masing-masing."
+   }
+  ],
+  "cta": "Besok: salah pilih mobil 7 kursi",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "people": [
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-1.png"
+  ],
+  "ctaPerson": "ref/presenter-jempol.png"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Jangan serahkan mobil lama sebelum cek ini!",
+   "audio_url": "videos/2026-12-22/vo/v3_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang terakhir paling sering bikin rugi.",
+   "audio_url": "videos/2026-12-22/vo/v3_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, pajak mobil lama mati, tunggakannya biasanya dipotong dari nilai tukar.",
+   "audio_url": "videos/2026-12-22/vo/v3_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, cuma minta satu taksiran, padahal harga wajar baru ketahuan kalau dibandingkan.",
+   "audio_url": "videos/2026-12-22/vo/v3_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, serah terima tanpa bukti tertulis, kalau ada masalah susah dibuktikan.",
+   "audio_url": "videos/2026-12-22/vo/v3_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, minta nilai mobil lama dan diskon mobil baru dirinci terpisah.",
+   "audio_url": "videos/2026-12-22/vo/v3_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar salah pilih mobil tujuh kursi.",
+   "audio_url": "videos/2026-12-22/vo/v3_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-22/v3.mp4",
+ "seed": 813
+}

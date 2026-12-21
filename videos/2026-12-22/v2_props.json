@@ -1,0 +1,54 @@
+{
+ "comp": "EduLight",
+ "topic": "MESIN OVERHEAT",
+ "hookLines": [
+  "Overheat?",
+  "Air mendidih",
+  "bisa nyembur",
+  "KE WAJAH!"
+ ],
+ "hookAccent": 3,
+ "intro": "Kesalahan terakhir paling bahaya.",
+ "points": [
+  {
+   "icon": "gauge",
+   "title": "Suhu naik, tetap jalan",
+   "desc": "Mesin bisa rusak parah. Segera menepi di tempat aman."
+  },
+  {
+   "icon": "ac",
+   "title": "AC tetap menyala",
+   "desc": "Beban mesin makin berat. Matikan AC dulu."
+  },
+  {
+   "icon": "wrench",
+   "title": "Siram mesin pakai air dingin",
+   "desc": "Logam panas kena air dingin bisa retak."
+  },
+  {
+   "icon": "shield",
+   "title": "Buka tutup radiator panas",
+   "desc": "Air mendidih bisa menyembur. Tunggu sampai dingin."
+  }
+ ],
+ "cta": "Besok: salah posisi duduk anak",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "people": [
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-1.png"
+ ],
+ "ctaPerson": "ref/presenter-jempol.png",
+ "timing": {
+  "hook": 93,
+  "intro": 69,
+  "points": [
+   138,
+   140,
+   128,
+   170
+  ],
+  "cta": 127
+ }
+}

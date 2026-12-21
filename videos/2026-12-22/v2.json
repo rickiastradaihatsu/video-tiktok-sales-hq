@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 28.83,
+ "timing": {
+  "hook": 93,
+  "intro": 69,
+  "points": [
+   138,
+   140,
+   128,
+   170
+  ],
+  "cta": 127
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Overheat? Air mendidih bisa nyembur ke wajah!",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.64,
+   "kataPerDetik": 2.65,
+   "frame": 93,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Kesalahan terakhir paling bahaya.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 1.76,
+   "kataPerDetik": 2.28,
+   "frame": 69,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, suhu naik tapi tetap jalan, mesin bisa rusak parah.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.07,
+   "kataPerDetik": 2.46,
+   "frame": 138,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, AC tetap menyala, padahal beban mesin jadi makin berat.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.14,
+   "kataPerDetik": 2.41,
+   "frame": 140,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, siram mesin panas pakai air dingin, logamnya bisa retak.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.74,
+   "kataPerDetik": 2.68,
+   "frame": 128,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, buka tutup radiator saat panas, air mendidih bisa menyembur.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.12,
+   "kataPerDetik": 2.35,
+   "frame": 170,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar salah posisi duduk anak.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.0,
+   "kataPerDetik": 3.0,
+   "frame": 127,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     3.1
+    ],
+    "narasi": [
+     0.15,
+     2.79
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     3.1,
+     5.4
+    ],
+    "narasi": [
+     3.32,
+     5.08
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     5.4,
+     10.0
+    ],
+    "narasi": [
+     5.62,
+     9.69
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     10.0,
+     14.67
+    ],
+    "narasi": [
+     10.22,
+     14.37
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     14.67,
+     18.93
+    ],
+    "narasi": [
+     14.89,
+     18.62
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     18.93,
+     24.6
+    ],
+    "narasi": [
+     19.15,
+     24.27
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     24.6,
+     28.83
+    ],
+    "narasi": [
+     24.82,
+     27.82
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-22/v2_cek.png",
+  "videoDetik": 28.833333333333332,
+  "audioDetik": 28.833
+ },
+ "perluDiulang": []
+}
