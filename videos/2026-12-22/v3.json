@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 33.43,
+ "timing": {
+  "hook": 84,
+  "intro": 83,
+  "points": [
+   166,
+   192,
+   177,
+   162
+  ],
+  "cta": 139
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Jangan serahkan mobil lama sebelum cek ini!",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.32,
+   "kataPerDetik": 3.01,
+   "frame": 84,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang terakhir paling sering bikin rugi.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.23,
+   "kataPerDetik": 2.69,
+   "frame": 83,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, pajak mobil lama mati, tunggakannya biasanya dipotong dari nilai tukar.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.99,
+   "kataPerDetik": 2.2,
+   "frame": 166,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, cuma minta satu taksiran, padahal harga wajar baru ketahuan kalau dibandingkan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.86,
+   "kataPerDetik": 2.05,
+   "frame": 192,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, serah terima tanpa bukti tertulis, kalau ada masalah susah dibuktikan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.36,
+   "kataPerDetik": 2.05,
+   "frame": 177,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, minta nilai mobil lama dan diskon mobil baru dirinci terpisah.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.85,
+   "kataPerDetik": 2.68,
+   "frame": 162,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar salah pilih mobil tujuh kursi.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.39,
+   "kataPerDetik": 2.95,
+   "frame": 139,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     2.8
+    ],
+    "narasi": [
+     0.15,
+     2.47
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     2.8,
+     5.57
+    ],
+    "narasi": [
+     3.02,
+     5.25
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     5.57,
+     11.1
+    ],
+    "narasi": [
+     5.79,
+     10.78
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     11.1,
+     17.5
+    ],
+    "narasi": [
+     11.32,
+     17.18
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     17.5,
+     23.4
+    ],
+    "narasi": [
+     17.72,
+     23.08
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     23.4,
+     28.8
+    ],
+    "narasi": [
+     23.62,
+     28.47
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     28.8,
+     33.43
+    ],
+    "narasi": [
+     29.02,
+     32.41
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-22/v3_cek.png",
+  "videoDetik": 33.43333333333333,
+  "audioDetik": 33.433
+ },
+ "perluDiulang": []
+}

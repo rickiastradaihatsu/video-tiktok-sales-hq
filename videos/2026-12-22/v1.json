@@ -1,8 +1,8 @@
 {
  "ok": true,
- "durasi": 32.17,
+ "durasi": 31.23,
  "timing": {
-  "hook": 141,
+  "hook": 113,
   "intro": 86,
   "points": [
    165,
@@ -19,9 +19,9 @@
    "transkrip": null,
    "kemiripan": null,
    "dipotongDepan": 0.0,
-   "detik": 4.22,
-   "kataPerDetik": 1.66,
-   "frame": 141,
+   "detik": 3.32,
+   "kataPerDetik": 2.11,
+   "frame": 113,
    "ok": true
   },
   {
@@ -100,91 +100,91 @@
     "key": "hook",
     "adegan": [
      0.0,
-     4.7
+     3.77
     ],
     "narasi": [
      0.15,
-     4.37
+     3.47
     ],
     "ok": true
    },
    {
     "key": "intro",
     "adegan": [
-     4.7,
-     7.57
+     3.77,
+     6.63
     ],
     "narasi": [
-     4.92,
-     7.26
+     3.99,
+     6.32
     ],
     "ok": true
    },
    {
     "key": "p1",
     "adegan": [
-     7.57,
-     13.07
+     6.63,
+     12.13
     ],
     "narasi": [
-     7.79,
-     12.74
+     6.85,
+     11.81
     ],
     "ok": true
    },
    {
     "key": "p2",
     "adegan": [
-     13.07,
-     17.6
+     12.13,
+     16.67
     ],
     "narasi": [
-     13.29,
-     17.28
+     12.35,
+     16.35
     ],
     "ok": true
    },
    {
     "key": "p3",
     "adegan": [
-     17.6,
-     22.27
+     16.67,
+     21.33
     ],
     "narasi": [
-     17.82,
-     21.95
+     16.89,
+     21.02
     ],
     "ok": true
    },
    {
     "key": "p4",
     "adegan": [
-     22.27,
-     27.3
+     21.33,
+     26.37
     ],
     "narasi": [
-     22.49,
-     26.97
+     21.55,
+     26.04
     ],
     "ok": true
    },
    {
     "key": "cta",
     "adegan": [
-     27.3,
-     32.17
+     26.37,
+     31.23
     ],
     "narasi": [
-     27.52,
-     31.14
+     26.59,
+     30.2
     ],
     "ok": true
    }
   ],
   "terdengarPerAdegan": null,
   "lembarCek": "videos/2026-12-22/v1_cek.png",
-  "videoDetik": 32.166666666666664,
-  "audioDetik": 32.167
+  "videoDetik": 31.233333333333334,
+  "audioDetik": 31.233
  },
  "perluDiulang": []
 }

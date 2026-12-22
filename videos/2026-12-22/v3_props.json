@@ -1,0 +1,54 @@
+{
+ "comp": "EduLight",
+ "topic": "RAHASIA TUKAR TAMBAH",
+ "hookLines": [
+  "JANGAN!",
+  "serahkan mobil",
+  "lama sebelum",
+  "cek ini"
+ ],
+ "hookAccent": 0,
+ "intro": "Yang terakhir paling sering bikin rugi.",
+ "points": [
+  {
+   "icon": "key",
+   "title": "Pajak mobil lama mati",
+   "desc": "Tunggakan pajak biasanya dipotong dari nilai tukar tambah."
+  },
+  {
+   "icon": "money",
+   "title": "Cuma minta satu taksiran",
+   "desc": "Bandingkan taksiran di beberapa tempat, biar tahu harga wajarnya."
+  },
+  {
+   "icon": "check",
+   "title": "Serah terima tanpa bukti",
+   "desc": "Minta berita acara: tanggal, kondisi, dan kilometer mobil."
+  },
+  {
+   "icon": "car",
+   "title": "Minta rincian *terpisah",
+   "desc": "Nilai mobil lama dan diskon mobil baru harus jelas masing-masing."
+  }
+ ],
+ "cta": "Besok: salah pilih mobil 7 kursi",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "people": [
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-1.png"
+ ],
+ "ctaPerson": "ref/presenter-jempol.png",
+ "timing": {
+  "hook": 84,
+  "intro": 83,
+  "points": [
+   166,
+   192,
+   177,
+   162
+  ],
+  "cta": 139
+ }
+}
