@@ -1,0 +1,84 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "SALAH PILIH 7 KURSI",
+  "hookLines": [
+   "Mobil 7 kursi?",
+   "Sales jarang",
+   "bilang",
+   "INI"
+  ],
+  "hookAccent": 3,
+  "intro": "Nomor empat paling sering bikin menyesal.",
+  "points": [
+   {
+    "icon": "money",
+    "title": "Cuma bandingkan *harga",
+    "desc": "Sigra pas untuk keluarga di kota. Sering ke luar kota, lirik Xenia."
+   },
+   {
+    "icon": "gauge",
+    "title": "Jalan rusak? Lirik Terios",
+    "desc": "Sering lewat jalan rusak atau genangan, pilih yang lebih tinggi."
+   },
+   {
+    "icon": "car",
+    "title": "Usaha plus keluarga: Luxio",
+    "desc": "Kabin model van, lega untuk penumpang sekaligus barang dagangan."
+   },
+   {
+    "icon": "check",
+    "title": "Lupa cek bagasi",
+    "desc": "Tujuh kursi terisi, ruang bagasi tinggal sedikit. Cek sebelum beli."
+   }
+  ],
+  "cta": "Besok: rahasia cek tahun unit",
+  "people": [
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-2.png"
+  ],
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Mobil tujuh kursi? Sales jarang bilang ini.",
+   "audio_url": "videos/2026-12-23/vo/v3_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Nomor empat paling sering bikin menyesal.",
+   "audio_url": "videos/2026-12-23/vo/v3_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, cuma bandingkan harga, Sigra pas di kota, sering luar kota lirik Xenia.",
+   "audio_url": "videos/2026-12-23/vo/v3_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, sering lewat jalan rusak atau genangan, Terios yang badannya tinggi lebih cocok.",
+   "audio_url": "videos/2026-12-23/vo/v3_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, buat keluarga sekaligus usaha, Luxio dengan kabin lega lebih masuk akal.",
+   "audio_url": "videos/2026-12-23/vo/v3_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, lupa cek bagasi, saat tujuh kursi terisi ruang barang tinggal sedikit.",
+   "audio_url": "videos/2026-12-23/vo/v3_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar cara cek tahun pembuatan unit.",
+   "audio_url": "videos/2026-12-23/vo/v3_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-23/v3.mp4",
+ "seed": 739
+}

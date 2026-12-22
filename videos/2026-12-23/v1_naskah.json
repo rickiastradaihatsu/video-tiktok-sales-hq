@@ -1,0 +1,83 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "MITOS VS FAKTA",
+  "hookLines": [
+   "Geber mesin",
+   "sebelum mati?",
+   "MITOS!"
+  ],
+  "hookAccent": 2,
+  "intro": "Yang keempat paling sering diabaikan.",
+  "points": [
+   {
+    "icon": "fuel",
+    "title": "Cuma buang *bensin",
+    "desc": "Mesin mau dimatikan, tarikan gas tadi tidak dipakai untuk apa-apa."
+   },
+   {
+    "icon": "oil",
+    "title": "Pelumasan *tidak bertambah",
+    "desc": "Begitu mesin mati, pompa oli ikut berhenti. Geberan tadi percuma."
+   },
+   {
+    "icon": "gauge",
+    "title": "Mesin dipaksa kerja *keras",
+    "desc": "Putaran tinggi tanpa beban tetap menambah panas dan gesekan."
+   },
+   {
+    "icon": "key",
+    "title": "Stasioner dulu, baru matikan",
+    "desc": "Apalagi habis jalan jauh atau mesin turbo, biar panasnya turun dulu."
+   }
+  ],
+  "cta": "Besok: mitos tekanan ban",
+  "people": [
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-3.png"
+  ],
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Geber mesin sebelum dimatikan? Itu mitos!",
+   "audio_url": "videos/2026-12-23/vo/v1_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang keempat paling sering diabaikan.",
+   "audio_url": "videos/2026-12-23/vo/v1_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, geber sebelum mati cuma buang bensin, tenaganya tidak dipakai sama sekali.",
+   "audio_url": "videos/2026-12-23/vo/v1_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, pelumasan tidak bertambah, begitu mesin mati pompa oli ikut berhenti.",
+   "audio_url": "videos/2026-12-23/vo/v1_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, mesin dipaksa kerja keras tanpa alasan, panas dan gesekan malah bertambah.",
+   "audio_url": "videos/2026-12-23/vo/v1_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, yang benar biarkan stasioner sebentar, baru mesin dimatikan.",
+   "audio_url": "videos/2026-12-23/vo/v1_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar mitos tekanan angin ban.",
+   "audio_url": "videos/2026-12-23/vo/v1_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-23/v1.mp4",
+ "seed": 417
+}
