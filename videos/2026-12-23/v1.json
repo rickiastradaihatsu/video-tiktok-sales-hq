@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 34.33,
+ "timing": {
+  "hook": 102,
+  "intro": 89,
+  "points": [
+   208,
+   165,
+   167,
+   171
+  ],
+  "cta": 128
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Geber mesin sebelum dimatikan? Itu mitos!",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.95,
+   "kataPerDetik": 2.04,
+   "frame": 102,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang keempat paling sering diabaikan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.43,
+   "kataPerDetik": 2.06,
+   "frame": 89,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, geber sebelum mati cuma buang bensin, tenaganya tidak dipakai sama sekali.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 6.39,
+   "kataPerDetik": 1.88,
+   "frame": 208,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, pelumasan tidak bertambah, begitu mesin mati pompa oli ikut berhenti.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.96,
+   "kataPerDetik": 2.22,
+   "frame": 165,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, mesin dipaksa kerja keras tanpa alasan, panas dan gesekan malah bertambah.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.04,
+   "kataPerDetik": 2.38,
+   "frame": 167,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, yang benar biarkan stasioner sebentar, baru mesin dimatikan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.18,
+   "kataPerDetik": 2.12,
+   "frame": 171,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar mitos tekanan angin ban.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.03,
+   "kataPerDetik": 2.97,
+   "frame": 128,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     3.4
+    ],
+    "narasi": [
+     0.15,
+     3.1
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     3.4,
+     6.37
+    ],
+    "narasi": [
+     3.62,
+     6.05
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     6.37,
+     13.3
+    ],
+    "narasi": [
+     6.59,
+     12.98
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     13.3,
+     18.8
+    ],
+    "narasi": [
+     13.52,
+     18.48
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     18.8,
+     24.37
+    ],
+    "narasi": [
+     19.02,
+     24.06
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     24.37,
+     30.07
+    ],
+    "narasi": [
+     24.59,
+     29.76
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     30.07,
+     34.33
+    ],
+    "narasi": [
+     30.29,
+     33.32
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-23/v1_cek.png",
+  "videoDetik": 34.333333333333336,
+  "audioDetik": 34.333
+ },
+ "perluDiulang": []
+}

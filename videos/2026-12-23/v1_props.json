@@ -1,0 +1,53 @@
+{
+ "comp": "EduLight",
+ "topic": "MITOS VS FAKTA",
+ "hookLines": [
+  "Geber mesin",
+  "sebelum mati?",
+  "MITOS!"
+ ],
+ "hookAccent": 2,
+ "intro": "Yang keempat paling sering diabaikan.",
+ "points": [
+  {
+   "icon": "fuel",
+   "title": "Cuma buang *bensin",
+   "desc": "Mesin mau dimatikan, tarikan gas tadi tidak dipakai untuk apa-apa."
+  },
+  {
+   "icon": "oil",
+   "title": "Pelumasan *tidak bertambah",
+   "desc": "Begitu mesin mati, pompa oli ikut berhenti. Geberan tadi percuma."
+  },
+  {
+   "icon": "gauge",
+   "title": "Mesin dipaksa kerja *keras",
+   "desc": "Putaran tinggi tanpa beban tetap menambah panas dan gesekan."
+  },
+  {
+   "icon": "key",
+   "title": "Stasioner dulu, baru matikan",
+   "desc": "Apalagi habis jalan jauh atau mesin turbo, biar panasnya turun dulu."
+  }
+ ],
+ "cta": "Besok: mitos tekanan ban",
+ "people": [
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-3.png"
+ ],
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "timing": {
+  "hook": 102,
+  "intro": 89,
+  "points": [
+   208,
+   165,
+   167,
+   171
+  ],
+  "cta": 128
+ }
+}

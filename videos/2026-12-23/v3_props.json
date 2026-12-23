@@ -1,0 +1,54 @@
+{
+ "comp": "EduLight",
+ "topic": "SALAH PILIH 7 KURSI",
+ "hookLines": [
+  "Mobil 7 kursi?",
+  "Sales jarang",
+  "bilang",
+  "INI"
+ ],
+ "hookAccent": 3,
+ "intro": "Nomor empat paling sering bikin menyesal.",
+ "points": [
+  {
+   "icon": "money",
+   "title": "Cuma bandingkan *harga",
+   "desc": "Sigra pas untuk keluarga di kota. Sering ke luar kota, lirik Xenia."
+  },
+  {
+   "icon": "gauge",
+   "title": "Jalan rusak? Lirik Terios",
+   "desc": "Sering lewat jalan rusak atau genangan, pilih yang lebih tinggi."
+  },
+  {
+   "icon": "car",
+   "title": "Usaha plus keluarga: Luxio",
+   "desc": "Kabin model van, lega untuk penumpang sekaligus barang dagangan."
+  },
+  {
+   "icon": "check",
+   "title": "Lupa cek bagasi",
+   "desc": "Tujuh kursi terisi, ruang bagasi tinggal sedikit. Cek sebelum beli."
+  }
+ ],
+ "cta": "Besok: rahasia cek tahun unit",
+ "people": [
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-2.png"
+ ],
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "timing": {
+  "hook": 90,
+  "intro": 90,
+  "points": [
+   172,
+   173,
+   166,
+   184
+  ],
+  "cta": 150
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 34.17,
+ "timing": {
+  "hook": 90,
+  "intro": 90,
+  "points": [
+   172,
+   173,
+   166,
+   184
+  ],
+  "cta": 150
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Mobil tujuh kursi? Sales jarang bilang ini.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.55,
+   "kataPerDetik": 2.75,
+   "frame": 90,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Nomor empat paling sering bikin menyesal.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.46,
+   "kataPerDetik": 2.44,
+   "frame": 90,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, cuma bandingkan harga, Sigra pas di kota, sering luar kota lirik Xenia.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.18,
+   "kataPerDetik": 2.51,
+   "frame": 172,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, sering lewat jalan rusak atau genangan, Terios yang badannya tinggi lebih cocok.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.24,
+   "kataPerDetik": 2.48,
+   "frame": 173,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, buat keluarga sekaligus usaha, Luxio dengan kabin lega lebih masuk akal.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.98,
+   "kataPerDetik": 2.41,
+   "frame": 166,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, lupa cek bagasi, saat tujuh kursi terisi ruang barang tinggal sedikit.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.61,
+   "kataPerDetik": 2.5,
+   "frame": 184,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar cara cek tahun pembuatan unit.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.76,
+   "kataPerDetik": 2.66,
+   "frame": 150,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     3.0
+    ],
+    "narasi": [
+     0.15,
+     2.7
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     3.0,
+     6.0
+    ],
+    "narasi": [
+     3.22,
+     5.68
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     6.0,
+     11.73
+    ],
+    "narasi": [
+     6.22,
+     11.4
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     11.73,
+     17.5
+    ],
+    "narasi": [
+     11.95,
+     17.2
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     17.5,
+     23.03
+    ],
+    "narasi": [
+     17.72,
+     22.7
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     23.03,
+     29.17
+    ],
+    "narasi": [
+     23.25,
+     28.86
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     29.17,
+     34.17
+    ],
+    "narasi": [
+     29.39,
+     33.14
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-23/v3_cek.png",
+  "videoDetik": 34.166666666666664,
+  "audioDetik": 34.167
+ },
+ "perluDiulang": []
+}
