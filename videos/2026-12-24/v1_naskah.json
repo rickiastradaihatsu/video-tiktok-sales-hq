@@ -1,0 +1,84 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "MITOS TEKANAN BAN",
+  "hookLines": [
+   "Angka di",
+   "dinding ban?",
+   "BUKAN ANJURAN"
+  ],
+  "hookAccent": 2,
+  "intro": "Nomor empat paling sering diabaikan.",
+  "points": [
+   {
+    "icon": "gauge",
+    "title": "Itu tekanan *maksimal",
+    "desc": "Angka di dinding ban adalah batas tertinggi, bukan tekanan harian."
+   },
+   {
+    "icon": "car",
+    "title": "Lihat stiker di *pintu",
+    "desc": "Tekanan anjuran pabrik ada di stiker pilar pintu atau buku manual."
+   },
+   {
+    "icon": "tire",
+    "title": "Cek saat ban *dingin",
+    "desc": "Ukur sebelum jalan jauh. Ban panas terbaca lebih tinggi."
+   },
+   {
+    "icon": "shield",
+    "title": "Ban keras, *cengkeram turun",
+    "desc": "Tapak ban yang menempel jalan mengecil. Tengah ban cepat aus."
+   }
+  ],
+  "cta": "Besok: mitos AC bikin boros",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "people": [
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-1.png"
+  ]
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Angka di dinding ban? Itu bukan anjuran!",
+   "audio_url": "videos/2026-12-24/vo/v1_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Nomor empat paling sering diabaikan.",
+   "audio_url": "videos/2026-12-24/vo/v1_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, angka di dinding ban itu tekanan maksimal, bukan tekanan untuk sehari-hari.",
+   "audio_url": "videos/2026-12-24/vo/v1_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, tekanan anjuran pabrik ada di stiker pintu pengemudi atau buku manual.",
+   "audio_url": "videos/2026-12-24/vo/v1_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, cek tekanan saat ban masih dingin, ban panas terbaca lebih tinggi.",
+   "audio_url": "videos/2026-12-24/vo/v1_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, ban terlalu keras bikin daya cengkeram turun, tengah ban cepat aus.",
+   "audio_url": "videos/2026-12-24/vo/v1_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar mitos AC bikin boros.",
+   "audio_url": "videos/2026-12-24/vo/v1_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-24/v1.mp4",
+ "seed": 990,
+ "caption": "Angka di dinding ban itu tekanan MAKSIMAL, bukan anjuran ⚠️\nTekanan yang benar ada di stiker pintu pengemudi atau buku manual mobilmu.\nKetik 1 kalau baru tahu\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #tekananban #mitosmobil #medan #infomedan"
+}

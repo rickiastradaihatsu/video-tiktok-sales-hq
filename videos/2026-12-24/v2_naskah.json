@@ -1,0 +1,84 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "KESALAHAN BAWA ANAK",
+  "hookLines": [
+   "Anak dipangku",
+   "di kursi depan?",
+   "BAHAYA"
+  ],
+  "hookAccent": 2,
+  "intro": "Yang terakhir paling sering disepelekan.",
+  "points": [
+   {
+    "icon": "shield",
+    "title": "Dipangku saat *mobil jalan",
+    "desc": "Saat rem mendadak, pelukan tangan tidak cukup menahan anak."
+   },
+   {
+    "icon": "car",
+    "title": "Duduk di kursi depan",
+    "desc": "Kantong udara depan dirancang untuk orang dewasa, bukan anak kecil."
+   },
+   {
+    "icon": "check",
+    "title": "Sabuk melintang di *leher",
+    "desc": "Sabuk dewasa kena leher anak. Pakai kursi anak sesuai ukurannya."
+   },
+   {
+    "icon": "key",
+    "title": "Kepala keluar jendela",
+    "desc": "Ranting, tiang, atau kendaraan lain bisa menyambar dalam sekejap."
+   }
+  ],
+  "cta": "Besok: salah parkir di tanjakan",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "people": [
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-1.png"
+  ]
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Anak dipangku di kursi depan? Itu bahaya!",
+   "audio_url": "videos/2026-12-23/vo/v2_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang terakhir paling sering disepelekan.",
+   "audio_url": "videos/2026-12-23/vo/v2_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, anak dipangku saat mobil jalan, rem mendadak, pelukan tidak cukup menahannya.",
+   "audio_url": "videos/2026-12-24/vo/v2_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, anak kecil duduk di kursi depan, kantong udara dirancang untuk orang dewasa.",
+   "audio_url": "videos/2026-12-24/vo/v2_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, sabuk dewasa di badan kecil sering melintang di leher, bukan di bahu.",
+   "audio_url": "videos/2026-12-24/vo/v2_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, kepala anak keluar jendela, benda di pinggir jalan bisa menyambar.",
+   "audio_url": "videos/2026-12-24/vo/v2_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar kesalahan parkir di tanjakan.",
+   "audio_url": "videos/2026-12-24/vo/v2_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-24/v2.mp4",
+ "seed": 283,
+ "caption": "Anak dipangku di kursi depan itu BAHAYA ⚠️\nEmpat posisi duduk anak yang sering disepelekan saat liburan.\nTag teman yang mau jalan jauh bawa anak\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #keselamatanberkendara #liburan #medan #infomedan"
+}
