@@ -1,0 +1,85 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "MITOS AC",
+  "hookLines": [
+   "AC bikin boros?",
+   "Salah pakainya",
+   "bikin",
+   "LEBIH BOROS"
+  ],
+  "hookAccent": 3,
+  "intro": "Nomor empat paling gampang, tapi jarang dilakukan.",
+  "points": [
+   {
+    "icon": "ac",
+    "title": "Buka *jendela sebentar dulu",
+    "desc": "Kabin panas? Buang udara panasnya dulu, AC kerja lebih ringan."
+   },
+   {
+    "icon": "ac",
+    "title": "Pakai sirkulasi dalam",
+    "desc": "Setelah kabin dingin, AC tidak perlu terus mendinginkan udara luar."
+   },
+   {
+    "icon": "wrench",
+    "title": "Filter kabin *kotor",
+    "desc": "Hembusan jadi lemah, AC terpaksa bekerja lebih keras."
+   },
+   {
+    "icon": "car",
+    "title": "Parkir di tempat teduh",
+    "desc": "Kabin tidak terlalu panas, AC tidak perlu kerja berat dari awal."
+   }
+  ],
+  "cta": "Besok: mitos ban baru di depan",
+  "people": [
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-2.png"
+  ],
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "AC bikin boros? Salah pakainya yang bikin lebih boros.",
+   "audio_url": "videos/2026-12-25/vo/v1_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Nomor empat paling gampang, tapi jarang dilakukan.",
+   "audio_url": "videos/2026-12-25/vo/v1_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, kabin panas, buka jendela sebentar dulu, buang udara panasnya.",
+   "audio_url": "videos/2026-12-25/vo/v1_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, setelah dingin, pakai sirkulasi dalam, AC jadi kerja lebih ringan.",
+   "audio_url": "videos/2026-12-25/vo/v1_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, filter kabin kotor bikin hembusan lemah, AC terpaksa kerja lebih keras.",
+   "audio_url": "videos/2026-12-25/vo/v1_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, parkir di tempat teduh, kabin tidak terlalu panas.",
+   "audio_url": "videos/2026-12-25/vo/v1_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar mitos ban baru di depan.",
+   "audio_url": "videos/2026-12-25/vo/v1_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-25/v1.mp4",
+ "seed": 412,
+ "caption": "AC bukan satu-satunya biang boros, cara pakainya yang menentukan ❄️\nEmpat kebiasaan kecil supaya AC dingin tanpa kerja berlebihan.\nKetik 1 kalau baru tahu\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #acmobil #mitosmobil #medan #infomedan"
+}

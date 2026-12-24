@@ -1,0 +1,43 @@
+{
+ "comp": "EduLight",
+ "topic": "MITOS AC",
+ "hookLines": [
+  "AC bikin boros?",
+  "Salah pakainya",
+  "bikin",
+  "LEBIH BOROS"
+ ],
+ "hookAccent": 3,
+ "intro": "Nomor empat paling gampang, tapi jarang dilakukan.",
+ "points": [
+  {
+   "icon": "ac",
+   "title": "Buka *jendela sebentar dulu",
+   "desc": "Kabin panas? Buang udara panasnya dulu, AC kerja lebih ringan."
+  },
+  {
+   "icon": "ac",
+   "title": "Pakai sirkulasi dalam",
+   "desc": "Setelah kabin dingin, AC tidak perlu terus mendinginkan udara luar."
+  },
+  {
+   "icon": "wrench",
+   "title": "Filter kabin *kotor",
+   "desc": "Hembusan jadi lemah, AC terpaksa bekerja lebih keras."
+  },
+  {
+   "icon": "car",
+   "title": "Parkir di tempat teduh",
+   "desc": "Kabin tidak terlalu panas, AC tidak perlu kerja berat dari awal."
+  }
+ ],
+ "cta": "Besok: mitos ban baru di depan",
+ "people": [
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-2.png"
+ ],
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png"
+}
