@@ -1,0 +1,85 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "KESALAHAN PARKIR",
+  "hookLines": [
+   "Parkir tanjakan",
+   "begini, mobil",
+   "bisa",
+   "MELUNCUR"
+  ],
+  "hookAccent": 3,
+  "intro": "Yang keempat paling sering salah.",
+  "points": [
+   {
+    "icon": "key",
+    "title": "Rem tangan *penuh",
+    "desc": "Tarik sampai penuh. Setengah tarikan belum tentu kuat menahan mobil."
+   },
+   {
+    "icon": "gauge",
+    "title": "Manual: masuk *gigi",
+    "desc": "Menghadap naik pakai gigi satu, menghadap turun pakai gigi mundur."
+   },
+   {
+    "icon": "tire",
+    "title": "Belokkan *roda depan",
+    "desc": "Kalau sampai meluncur, mobil ke pinggir, bukan ke tengah jalan."
+   },
+   {
+    "icon": "shield",
+    "title": "Matic: rem tangan *dulu",
+    "desc": "Injak rem, tarik rem tangan, baru pindah ke P. Transmisi lebih aman."
+   }
+  ],
+  "cta": "Besok: salah saat mobil mogok",
+  "people": [
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-3.png"
+  ],
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Parkir di tanjakan begini, mobil bisa meluncur.",
+   "audio_url": "videos/2026-12-25/vo/v2_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang keempat paling sering salah.",
+   "audio_url": "videos/2026-12-25/vo/v2_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, tarik rem tangan sampai penuh, jangan cuma setengah.",
+   "audio_url": "videos/2026-12-25/vo/v2_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, mobil manual, masukkan gigi satu kalau menghadap naik, gigi mundur kalau menghadap turun.",
+   "audio_url": "videos/2026-12-25/vo/v2_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, belokkan roda depan, supaya kalau meluncur, mobil ke pinggir, bukan ke tengah jalan.",
+   "audio_url": "videos/2026-12-25/vo/v2_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, mobil matic, tarik rem tangan dulu, baru pindah ke posisi P.",
+   "audio_url": "videos/2026-12-25/vo/v2_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar kesalahan saat mobil mogok di jalan.",
+   "audio_url": "videos/2026-12-25/vo/v2_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-25/v2.mp4",
+ "seed": 587,
+ "caption": "Parkir di tanjakan cuma andalkan satu cara, mobil bisa meluncur ⚠️\nEmpat langkah parkir di tanjakan untuk mobil manual dan matic.\nKomen PARKIR kalau mau part 2\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #parkir #tipsnyetir #medan #infomedan"
+}

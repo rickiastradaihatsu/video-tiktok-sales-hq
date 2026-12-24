@@ -1,0 +1,43 @@
+{
+ "comp": "EduLight",
+ "topic": "RAHASIA DEALER",
+ "hookLines": [
+  "Rahasia dealer:",
+  "unit baru bisa",
+  "produksi",
+  "TAHUN LALU"
+ ],
+ "hookAccent": 3,
+ "intro": "Yang keempat paling sering terlewat.",
+ "points": [
+  {
+   "icon": "key",
+   "title": "Tanya tahun *pembuatan dulu",
+   "desc": "Unit stok bisa buatan tahun lalu. Tanyakan sebelum tanda tangan SPK."
+  },
+  {
+   "icon": "check",
+   "title": "Cocokkan *nomor rangka",
+   "desc": "Nomor rangka di bodi harus sama persis dengan faktur dan dokumen."
+  },
+  {
+   "icon": "tire",
+   "title": "Baca kode *produksi ban",
+   "desc": "Empat angka terakhir kode DOT di ban: minggu dan tahun produksi."
+  },
+  {
+   "icon": "car",
+   "title": "Cek tahun di STNK",
+   "desc": "Tahun pembuatan dan tahun registrasi bisa berbeda. Lihat dua-duanya."
+  }
+ ],
+ "cta": "Besok: Terios cocok buat siapa",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "people": [
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-1.png"
+ ]
+}

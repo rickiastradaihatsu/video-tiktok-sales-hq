@@ -1,0 +1,85 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "topic": "RAHASIA DEALER",
+  "hookLines": [
+   "Rahasia dealer:",
+   "unit baru bisa",
+   "produksi",
+   "TAHUN LALU"
+  ],
+  "hookAccent": 3,
+  "intro": "Yang keempat paling sering terlewat.",
+  "points": [
+   {
+    "icon": "key",
+    "title": "Tanya tahun *pembuatan dulu",
+    "desc": "Unit stok bisa buatan tahun lalu. Tanyakan sebelum tanda tangan SPK."
+   },
+   {
+    "icon": "check",
+    "title": "Cocokkan *nomor rangka",
+    "desc": "Nomor rangka di bodi harus sama persis dengan faktur dan dokumen."
+   },
+   {
+    "icon": "tire",
+    "title": "Baca kode *produksi ban",
+    "desc": "Empat angka terakhir kode DOT di ban: minggu dan tahun produksi."
+   },
+   {
+    "icon": "car",
+    "title": "Cek tahun di STNK",
+    "desc": "Tahun pembuatan dan tahun registrasi bisa berbeda. Lihat dua-duanya."
+   }
+  ],
+  "cta": "Besok: Terios cocok buat siapa",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "people": [
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-1.png"
+  ]
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Rahasia dealer, unit baru bisa produksi tahun lalu.",
+   "audio_url": "videos/2026-12-25/vo/v3_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang keempat paling sering terlewat.",
+   "audio_url": "videos/2026-12-25/vo/v3_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, tanyakan tahun pembuatan unit sebelum tanda tangan surat pesanan.",
+   "audio_url": "videos/2026-12-25/vo/v3_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, cocokkan nomor rangka di bodi dengan faktur, harus sama persis.",
+   "audio_url": "videos/2026-12-25/vo/v3_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, baca kode produksi ban, empat angka terakhir menunjukkan minggu dan tahun pembuatan.",
+   "audio_url": "videos/2026-12-25/vo/v3_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, di surat kendaraan, tahun pembuatan dan tahun registrasi bisa berbeda.",
+   "audio_url": "videos/2026-12-25/vo/v3_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar Terios cocok buat siapa.",
+   "audio_url": "videos/2026-12-25/vo/v3_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-25/v3.mp4",
+ "seed": 971,
+ "caption": "Unit mobil baru bisa saja produksi tahun lalu 🔍\nCek tahun pembuatannya sebelum serah terima, biar tidak kaget belakangan.\nKomen CEK kalau mau part 2\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #belimobil #faktamobil #medan #infomedan"
+}

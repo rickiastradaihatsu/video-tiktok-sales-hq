@@ -1,0 +1,43 @@
+{
+ "comp": "EduLight",
+ "topic": "KESALAHAN PARKIR",
+ "hookLines": [
+  "Parkir tanjakan",
+  "begini, mobil",
+  "bisa",
+  "MELUNCUR"
+ ],
+ "hookAccent": 3,
+ "intro": "Yang keempat paling sering salah.",
+ "points": [
+  {
+   "icon": "key",
+   "title": "Rem tangan *penuh",
+   "desc": "Tarik sampai penuh. Setengah tarikan belum tentu kuat menahan mobil."
+  },
+  {
+   "icon": "gauge",
+   "title": "Manual: masuk *gigi",
+   "desc": "Menghadap naik pakai gigi satu, menghadap turun pakai gigi mundur."
+  },
+  {
+   "icon": "tire",
+   "title": "Belokkan *roda depan",
+   "desc": "Kalau sampai meluncur, mobil ke pinggir, bukan ke tengah jalan."
+  },
+  {
+   "icon": "shield",
+   "title": "Matic: rem tangan *dulu",
+   "desc": "Injak rem, tarik rem tangan, baru pindah ke P. Transmisi lebih aman."
+  }
+ ],
+ "cta": "Besok: salah saat mobil mogok",
+ "people": [
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-3.png"
+ ],
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png"
+}
