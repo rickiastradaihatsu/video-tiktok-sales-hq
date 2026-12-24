@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 34.3,
+ "timing": {
+  "hook": 99,
+  "intro": 89,
+  "points": [
+   208,
+   182,
+   167,
+   151
+  ],
+  "cta": 133
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Anak dipangku di kursi depan? Itu bahaya!",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.83,
+   "kataPerDetik": 2.48,
+   "frame": 99,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang terakhir paling sering disepelekan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.42,
+   "kataPerDetik": 2.06,
+   "frame": 89,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, anak dipangku saat mobil jalan, rem mendadak, pelukan tidak cukup menahannya.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 6.41,
+   "kataPerDetik": 1.87,
+   "frame": 208,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, anak kecil duduk di kursi depan, kantong udara dirancang untuk orang dewasa.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.54,
+   "kataPerDetik": 2.35,
+   "frame": 182,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, sabuk dewasa di badan kecil sering melintang di leher, bukan di bahu.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.04,
+   "kataPerDetik": 2.58,
+   "frame": 167,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, kepala anak keluar jendela, benda di pinggir jalan bisa menyambar.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.51,
+   "kataPerDetik": 2.88,
+   "frame": 151,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar kesalahan parkir di tanjakan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.2,
+   "kataPerDetik": 2.81,
+   "frame": 133,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     3.3
+    ],
+    "narasi": [
+     0.15,
+     2.98
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     3.3,
+     6.27
+    ],
+    "narasi": [
+     3.52,
+     5.94
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     6.27,
+     13.2
+    ],
+    "narasi": [
+     6.49,
+     12.89
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     13.2,
+     19.27
+    ],
+    "narasi": [
+     13.42,
+     18.96
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     19.27,
+     24.83
+    ],
+    "narasi": [
+     19.49,
+     24.53
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     24.83,
+     29.87
+    ],
+    "narasi": [
+     25.05,
+     29.56
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     29.87,
+     34.3
+    ],
+    "narasi": [
+     30.09,
+     33.29
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-24/v2_cek.png",
+  "videoDetik": 34.3,
+  "audioDetik": 34.3
+ },
+ "perluDiulang": []
+}

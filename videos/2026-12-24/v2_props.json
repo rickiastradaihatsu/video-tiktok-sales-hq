@@ -1,0 +1,53 @@
+{
+ "comp": "EduLight",
+ "topic": "KESALAHAN BAWA ANAK",
+ "hookLines": [
+  "Anak dipangku",
+  "di kursi depan?",
+  "BAHAYA"
+ ],
+ "hookAccent": 2,
+ "intro": "Yang terakhir paling sering disepelekan.",
+ "points": [
+  {
+   "icon": "shield",
+   "title": "Dipangku saat *mobil jalan",
+   "desc": "Saat rem mendadak, pelukan tangan tidak cukup menahan anak."
+  },
+  {
+   "icon": "car",
+   "title": "Duduk di kursi depan",
+   "desc": "Kantong udara depan dirancang untuk orang dewasa, bukan anak kecil."
+  },
+  {
+   "icon": "check",
+   "title": "Sabuk melintang di *leher",
+   "desc": "Sabuk dewasa kena leher anak. Pakai kursi anak sesuai ukurannya."
+  },
+  {
+   "icon": "key",
+   "title": "Kepala keluar jendela",
+   "desc": "Ranting, tiang, atau kendaraan lain bisa menyambar dalam sekejap."
+  }
+ ],
+ "cta": "Besok: salah parkir di tanjakan",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "people": [
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-1.png"
+ ],
+ "timing": {
+  "hook": 99,
+  "intro": 89,
+  "points": [
+   208,
+   182,
+   167,
+   151
+  ],
+  "cta": 133
+ }
+}
