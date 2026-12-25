@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 34.0,
+ "timing": {
+  "hook": 139,
+  "intro": 82,
+  "points": [
+   147,
+   165,
+   183,
+   166
+  ],
+  "cta": 138
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Rahasia dealer, unit baru bisa produksi tahun lalu.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.17,
+   "kataPerDetik": 1.92,
+   "frame": 139,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang keempat paling sering terlewat.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.19,
+   "kataPerDetik": 2.28,
+   "frame": 82,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, tanyakan tahun pembuatan unit sebelum tanda tangan surat pesanan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.35,
+   "kataPerDetik": 2.3,
+   "frame": 147,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, cocokkan nomor rangka di bodi dengan faktur, harus sama persis.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.96,
+   "kataPerDetik": 2.22,
+   "frame": 165,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, baca kode produksi ban, empat angka terakhir menunjukkan minggu dan tahun pembuatan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.58,
+   "kataPerDetik": 2.33,
+   "frame": 183,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, di surat kendaraan, tahun pembuatan dan tahun registrasi bisa berbeda.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.98,
+   "kataPerDetik": 2.61,
+   "frame": 166,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar Terios cocok buat siapa.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.36,
+   "kataPerDetik": 2.68,
+   "frame": 138,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     4.63
+    ],
+    "narasi": [
+     0.15,
+     4.32
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     4.63,
+     7.37
+    ],
+    "narasi": [
+     4.85,
+     7.05
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     7.37,
+     12.27
+    ],
+    "narasi": [
+     7.59,
+     11.94
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     12.27,
+     17.77
+    ],
+    "narasi": [
+     12.49,
+     17.44
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     17.77,
+     23.87
+    ],
+    "narasi": [
+     17.99,
+     23.57
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     23.87,
+     29.4
+    ],
+    "narasi": [
+     24.09,
+     29.07
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     29.4,
+     34.0
+    ],
+    "narasi": [
+     29.62,
+     32.98
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-25/v3_cek.png",
+  "videoDetik": 34.0,
+  "audioDetik": 34.0
+ },
+ "perluDiulang": []
+}

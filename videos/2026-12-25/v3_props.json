@@ -39,5 +39,16 @@
   "ref/presenter-tunjuk-2.png",
   "ref/presenter-tunjuk-3.png",
   "ref/presenter-tunjuk-1.png"
- ]
+ ],
+ "timing": {
+  "hook": 139,
+  "intro": 82,
+  "points": [
+   147,
+   165,
+   183,
+   166
+  ],
+  "cta": 138
+ }
 }

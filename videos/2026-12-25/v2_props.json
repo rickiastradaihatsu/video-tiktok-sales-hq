@@ -39,5 +39,16 @@
  ],
  "ctaSub": "Orang dalam Daihatsu Medan",
  "handle": "@daihatsumedan_ricki",
- "ctaPerson": "ref/presenter-jempol.png"
+ "ctaPerson": "ref/presenter-jempol.png",
+ "timing": {
+  "hook": 101,
+  "intro": 85,
+  "points": [
+   132,
+   192,
+   188,
+   162
+  ],
+  "cta": 158
+ }
 }
