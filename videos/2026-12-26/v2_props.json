@@ -1,0 +1,43 @@
+{
+ "comp": "EduLight",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "people": [
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-1.png"
+ ],
+ "ctaPerson": "ref/presenter-jempol.png",
+ "topic": "MOBIL MOGOK",
+ "hookLines": [
+  "Mogok di jalan",
+  "kesalahan ini",
+  "bisa bikin",
+  "CELAKA"
+ ],
+ "hookAccent": 3,
+ "intro": "Yang keempat paling sering dilakukan.",
+ "points": [
+  {
+   "icon": "car",
+   "title": "Lupa nyalakan *hazard",
+   "desc": "Pengendara di belakang telat sadar mobilmu sedang berhenti."
+  },
+  {
+   "icon": "gauge",
+   "title": "Berhenti di *tengah lajur",
+   "desc": "Kalau mobil masih bisa bergerak, tepikan sejauh mungkin dari arus."
+  },
+  {
+   "icon": "shield",
+   "title": "Lupa *segitiga pengaman",
+   "desc": "Pasang cukup jauh di belakang, pengemudi lain sempat melambat."
+  },
+  {
+   "icon": "key",
+   "title": "Menunggu di *dalam mobil",
+   "desc": "Di jalan cepat, keluar lewat sisi aman, tunggu menjauh dari lajur."
+  }
+ ],
+ "cta": "Besok: salah lewat genangan"
+}

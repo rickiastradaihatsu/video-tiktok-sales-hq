@@ -1,0 +1,85 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "people": [
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-1.png"
+  ],
+  "ctaPerson": "ref/presenter-jempol.png",
+  "topic": "MOBIL MOGOK",
+  "hookLines": [
+   "Mogok di jalan",
+   "kesalahan ini",
+   "bisa bikin",
+   "CELAKA"
+  ],
+  "hookAccent": 3,
+  "intro": "Yang keempat paling sering dilakukan.",
+  "points": [
+   {
+    "icon": "car",
+    "title": "Lupa nyalakan *hazard",
+    "desc": "Pengendara di belakang telat sadar mobilmu sedang berhenti."
+   },
+   {
+    "icon": "gauge",
+    "title": "Berhenti di *tengah lajur",
+    "desc": "Kalau mobil masih bisa bergerak, tepikan sejauh mungkin dari arus."
+   },
+   {
+    "icon": "shield",
+    "title": "Lupa *segitiga pengaman",
+    "desc": "Pasang cukup jauh di belakang, pengemudi lain sempat melambat."
+   },
+   {
+    "icon": "key",
+    "title": "Menunggu di *dalam mobil",
+    "desc": "Di jalan cepat, keluar lewat sisi aman, tunggu menjauh dari lajur."
+   }
+  ],
+  "cta": "Besok: salah lewat genangan"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Mogok di jalan, kesalahan ini bisa bikin celaka.",
+   "audio_url": "videos/2026-12-26/vo/v2_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang keempat paling sering dilakukan.",
+   "audio_url": "videos/2026-12-26/vo/v2_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, lupa nyalakan hazard, pengendara di belakang telat sadar mobilmu berhenti.",
+   "audio_url": "videos/2026-12-26/vo/v2_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, berhenti di tengah lajur, padahal mobil masih bisa ditepikan.",
+   "audio_url": "videos/2026-12-26/vo/v2_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, lupa pasang segitiga pengaman cukup jauh di belakang mobil.",
+   "audio_url": "videos/2026-12-26/vo/v2_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, menunggu di dalam mobil, padahal lebih aman menjauh dari lajur.",
+   "audio_url": "videos/2026-12-26/vo/v2_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar kesalahan saat lewat genangan.",
+   "audio_url": "videos/2026-12-26/vo/v2_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-26/v2.mp4",
+ "seed": 685,
+ "caption": "Mobil mogok di jalan, kesalahan kecil bisa berujung celaka ⚠️\nEmpat hal yang bikin kamu tetap aman sambil menunggu bantuan.\nKetik AMAN kalau baru tahu\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #mobilmogok #faktamobil #medan #infomedan"
+}

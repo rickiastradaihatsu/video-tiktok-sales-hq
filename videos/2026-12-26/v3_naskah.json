@@ -1,0 +1,85 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "people": [
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-3.png"
+  ],
+  "ctaPerson": "ref/presenter-jempol.png",
+  "topic": "TERIOS COCOK BUAT SIAPA",
+  "hookLines": [
+   "Orang dealer",
+   "jarang bilang",
+   "ini soal",
+   "TERIOS"
+  ],
+  "hookAccent": 3,
+  "intro": "Yang keempat sering bikin salah sangka.",
+  "points": [
+   {
+    "icon": "tire",
+    "title": "Sering lewat jalan *rusak",
+    "desc": "Jalan berlubang dan genangan, badan Terios yang tinggi lebih pas."
+   },
+   {
+    "icon": "car",
+    "title": "Sering *mudik bareng keluarga",
+    "desc": "Tiga baris kursi, jadi andalan untuk perjalanan jauh sekeluarga."
+   },
+   {
+    "icon": "gauge",
+    "title": "Harian cuma *berdua di kota",
+    "desc": "Kalau begitu, mobil yang lebih ringkas bisa lebih pas buatmu."
+   },
+   {
+    "icon": "check",
+    "title": "Bukan mobil *offroad",
+    "desc": "Penggeraknya roda belakang, bukan empat kali empat. Jangan paksa."
+   }
+  ],
+  "cta": "Besok: rahasia buku garansi"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Orang dealer jarang bilang ini soal Terios.",
+   "audio_url": "videos/2026-12-26/vo/v3_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang keempat sering bikin salah sangka.",
+   "audio_url": "videos/2026-12-26/vo/v3_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, sering lewat jalan rusak dan genangan, badan Terios yang tinggi lebih pas.",
+   "audio_url": "videos/2026-12-26/vo/v3_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, sering mudik bareng keluarga, tiga baris kursinya jadi andalan.",
+   "audio_url": "videos/2026-12-26/vo/v3_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, kalau harian cuma berdua di kota, mobil lebih ringkas bisa lebih pas.",
+   "audio_url": "videos/2026-12-26/vo/v3_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, Terios bukan mobil offroad, penggeraknya roda belakang saja.",
+   "audio_url": "videos/2026-12-26/vo/v3_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar rahasia buku garansi.",
+   "audio_url": "videos/2026-12-26/vo/v3_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-26/v3.mp4",
+ "seed": 852,
+ "caption": "Terios bukan mobil offroad, ini yang jarang dibilang orang dealer 🚙\nCocok atau tidak buatmu, lihat dari jalan dan kebutuhan harianmu.\nKomen TERIOS kalau mau part 2\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #terios #faktamobil #medan #infomedan"
+}

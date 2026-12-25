@@ -1,0 +1,43 @@
+{
+ "comp": "EduLight",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "people": [
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-3.png"
+ ],
+ "ctaPerson": "ref/presenter-jempol.png",
+ "topic": "TERIOS COCOK BUAT SIAPA",
+ "hookLines": [
+  "Orang dealer",
+  "jarang bilang",
+  "ini soal",
+  "TERIOS"
+ ],
+ "hookAccent": 3,
+ "intro": "Yang keempat sering bikin salah sangka.",
+ "points": [
+  {
+   "icon": "tire",
+   "title": "Sering lewat jalan *rusak",
+   "desc": "Jalan berlubang dan genangan, badan Terios yang tinggi lebih pas."
+  },
+  {
+   "icon": "car",
+   "title": "Sering *mudik bareng keluarga",
+   "desc": "Tiga baris kursi, jadi andalan untuk perjalanan jauh sekeluarga."
+  },
+  {
+   "icon": "gauge",
+   "title": "Harian cuma *berdua di kota",
+   "desc": "Kalau begitu, mobil yang lebih ringkas bisa lebih pas buatmu."
+  },
+  {
+   "icon": "check",
+   "title": "Bukan mobil *offroad",
+   "desc": "Penggeraknya roda belakang, bukan empat kali empat. Jangan paksa."
+  }
+ ],
+ "cta": "Besok: rahasia buku garansi"
+}
