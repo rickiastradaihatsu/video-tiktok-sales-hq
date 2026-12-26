@@ -1,0 +1,84 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "topic": "MITOS VS FAKTA",
+  "hookLines": [
+   "Ban baru",
+   "wajib di depan?",
+   "MITOS!"
+  ],
+  "hookAccent": 2,
+  "intro": "Yang keempat jarang orang tahu.",
+  "people": [
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-1.png"
+  ],
+  "points": [
+   {
+    "icon": "tire",
+    "title": "Ban depan *cepat habis",
+    "desc": "Ban depan ikut menyetir, jadi umumnya lebih cepat aus."
+   },
+   {
+    "icon": "shield",
+    "title": "Jalan basah, ban *belakang",
+    "desc": "Ban belakang yang tipis gampang kehilangan cengkeraman."
+   },
+   {
+    "icon": "car",
+    "title": "Mobil *gampang melintir",
+    "desc": "Kalau belakang selip, mobil berputar dan susah dikoreksi."
+   },
+   {
+    "icon": "check",
+    "title": "Ban baru *pasang belakang",
+    "desc": "Banyak produsen ban menyarankan begitu. Cek juga buku manual."
+   }
+  ],
+  "cta": "Besok: mitos oli kental"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Ban baru wajib di depan? Itu mitos.",
+   "audio_url": "videos/2026-12-27/vo/v1_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang keempat jarang orang tahu.",
+   "audio_url": "videos/2026-12-27/vo/v1_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, ban depan memang cepat habis karena ikut menyetir.",
+   "audio_url": "videos/2026-12-27/vo/v1_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, di jalan basah, ban belakang yang tipis gampang kehilangan cengkeraman.",
+   "audio_url": "videos/2026-12-27/vo/v1_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, kalau ban belakang selip, mobil gampang melintir dan susah dikoreksi.",
+   "audio_url": "videos/2026-12-27/vo/v1_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, banyak produsen ban menyarankan ban baru dipasang di belakang.",
+   "audio_url": "videos/2026-12-27/vo/v1_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar mitos oli kental.",
+   "audio_url": "videos/2026-12-27/vo/v1_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-27/v1.mp4",
+ "seed": 417,
+ "caption": "Ganti dua ban baru, pasangnya jangan asal di depan 🛞\nBan belakang yang tipis bikin mobil gampang melintir di jalan basah.\nKetik 1 kalau baru tahu\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #banmobil #mitosmobil #medan #infomedan"
+}
