@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 31.83,
+ "timing": {
+  "hook": 112,
+  "intro": 79,
+  "points": [
+   181,
+   136,
+   140,
+   169
+  ],
+  "cta": 138
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Mogok di jalan, kesalahan ini bisa bikin celaka.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.26,
+   "kataPerDetik": 2.46,
+   "frame": 112,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang keempat paling sering dilakukan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.09,
+   "kataPerDetik": 2.39,
+   "frame": 79,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, lupa nyalakan hazard, pengendara di belakang telat sadar mobilmu berhenti.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.5,
+   "kataPerDetik": 2.0,
+   "frame": 181,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, berhenti di tengah lajur, padahal mobil masih bisa ditepikan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.0,
+   "kataPerDetik": 2.5,
+   "frame": 136,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, lupa pasang segitiga pengaman cukup jauh di belakang mobil.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.12,
+   "kataPerDetik": 2.43,
+   "frame": 140,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, menunggu di dalam mobil, padahal lebih aman menjauh dari lajur.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.11,
+   "kataPerDetik": 2.54,
+   "frame": 169,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar kesalahan saat lewat genangan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.36,
+   "kataPerDetik": 2.68,
+   "frame": 138,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     3.73
+    ],
+    "narasi": [
+     0.15,
+     3.41
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     3.73,
+     6.37
+    ],
+    "narasi": [
+     3.95,
+     6.05
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     6.37,
+     12.4
+    ],
+    "narasi": [
+     6.59,
+     12.09
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     12.4,
+     16.93
+    ],
+    "narasi": [
+     12.62,
+     16.62
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     16.93,
+     21.6
+    ],
+    "narasi": [
+     17.15,
+     21.27
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     21.6,
+     27.23
+    ],
+    "narasi": [
+     21.82,
+     26.93
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     27.23,
+     31.83
+    ],
+    "narasi": [
+     27.45,
+     30.82
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-26/v2_cek.png",
+  "videoDetik": 31.833333333333332,
+  "audioDetik": 31.833
+ },
+ "perluDiulang": []
+}

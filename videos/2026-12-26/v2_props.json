@@ -39,5 +39,16 @@
    "desc": "Di jalan cepat, keluar lewat sisi aman, tunggu menjauh dari lajur."
   }
  ],
- "cta": "Besok: salah lewat genangan"
+ "cta": "Besok: salah lewat genangan",
+ "timing": {
+  "hook": 112,
+  "intro": 79,
+  "points": [
+   181,
+   136,
+   140,
+   169
+  ],
+  "cta": 138
+ }
 }
