@@ -1,0 +1,53 @@
+{
+ "comp": "EduLight",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "topic": "MITOS VS FAKTA",
+ "hookLines": [
+  "Ban baru",
+  "wajib di depan?",
+  "MITOS!"
+ ],
+ "hookAccent": 2,
+ "intro": "Yang keempat jarang orang tahu.",
+ "people": [
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-1.png"
+ ],
+ "points": [
+  {
+   "icon": "tire",
+   "title": "Ban depan *cepat habis",
+   "desc": "Ban depan ikut menyetir, jadi umumnya lebih cepat aus."
+  },
+  {
+   "icon": "shield",
+   "title": "Jalan basah, ban *belakang",
+   "desc": "Ban belakang yang tipis gampang kehilangan cengkeraman."
+  },
+  {
+   "icon": "car",
+   "title": "Mobil *gampang melintir",
+   "desc": "Kalau belakang selip, mobil berputar dan susah dikoreksi."
+  },
+  {
+   "icon": "check",
+   "title": "Ban baru *pasang belakang",
+   "desc": "Banyak produsen ban menyarankan begitu. Cek juga buku manual."
+  }
+ ],
+ "cta": "Besok: mitos oli kental",
+ "timing": {
+  "hook": 94,
+  "intro": 81,
+  "points": [
+   119,
+   157,
+   155,
+   150
+  ],
+  "cta": 132
+ }
+}

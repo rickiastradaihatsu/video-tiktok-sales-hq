@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 29.6,
+ "timing": {
+  "hook": 94,
+  "intro": 81,
+  "points": [
+   119,
+   157,
+   155,
+   150
+  ],
+  "cta": 132
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Ban baru wajib di depan? Itu mitos.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.68,
+   "kataPerDetik": 2.61,
+   "frame": 94,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang keempat jarang orang tahu.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.18,
+   "kataPerDetik": 2.29,
+   "frame": 81,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, ban depan memang cepat habis karena ikut menyetir.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.42,
+   "kataPerDetik": 2.63,
+   "frame": 119,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, di jalan basah, ban belakang yang tipis gampang kehilangan cengkeraman.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.71,
+   "kataPerDetik": 2.33,
+   "frame": 157,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, kalau ban belakang selip, mobil gampang melintir dan susah dikoreksi.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.62,
+   "kataPerDetik": 2.38,
+   "frame": 155,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, banyak produsen ban menyarankan ban baru dipasang di belakang.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.47,
+   "kataPerDetik": 2.68,
+   "frame": 150,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar mitos oli kental.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.17,
+   "kataPerDetik": 2.53,
+   "frame": 132,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     3.13
+    ],
+    "narasi": [
+     0.15,
+     2.83
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     3.13,
+     5.83
+    ],
+    "narasi": [
+     3.35,
+     5.53
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     5.83,
+     9.8
+    ],
+    "narasi": [
+     6.05,
+     9.48
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     9.8,
+     15.03
+    ],
+    "narasi": [
+     10.02,
+     14.73
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     15.03,
+     20.2
+    ],
+    "narasi": [
+     15.25,
+     19.88
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     20.2,
+     25.2
+    ],
+    "narasi": [
+     20.42,
+     24.89
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     25.2,
+     29.6
+    ],
+    "narasi": [
+     25.42,
+     28.59
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-27/v1_cek.png",
+  "videoDetik": 29.6,
+  "audioDetik": 29.6
+ },
+ "perluDiulang": []
+}

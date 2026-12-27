@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 30.33,
+ "timing": {
+  "hook": 80,
+  "intro": 84,
+  "points": [
+   170,
+   148,
+   143,
+   165
+  ],
+  "cta": 120
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Orang dealer jarang bilang ini soal Terios.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.18,
+   "kataPerDetik": 3.21,
+   "frame": 80,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang keempat sering bikin salah sangka.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.27,
+   "kataPerDetik": 2.64,
+   "frame": 84,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, sering lewat jalan rusak dan genangan, badan Terios yang tinggi lebih pas.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.12,
+   "kataPerDetik": 2.54,
+   "frame": 170,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, sering mudik bareng keluarga, tiga baris kursinya jadi andalan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.4,
+   "kataPerDetik": 2.27,
+   "frame": 148,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, kalau harian cuma berdua di kota, mobil lebih ringkas bisa lebih pas.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.24,
+   "kataPerDetik": 3.06,
+   "frame": 143,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, Terios bukan mobil offroad, penggeraknya roda belakang saja.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.97,
+   "kataPerDetik": 2.22,
+   "frame": 165,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar rahasia buku garansi.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.77,
+   "kataPerDetik": 2.89,
+   "frame": 120,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     2.67
+    ],
+    "narasi": [
+     0.15,
+     2.33
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     2.67,
+     5.47
+    ],
+    "narasi": [
+     2.89,
+     5.16
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     5.47,
+     11.13
+    ],
+    "narasi": [
+     5.69,
+     10.81
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     11.13,
+     16.07
+    ],
+    "narasi": [
+     11.35,
+     15.75
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     16.07,
+     20.83
+    ],
+    "narasi": [
+     16.29,
+     20.53
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     20.83,
+     26.33
+    ],
+    "narasi": [
+     21.05,
+     26.02
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     26.33,
+     30.33
+    ],
+    "narasi": [
+     26.55,
+     29.32
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-27/v3_cek.png",
+  "videoDetik": 30.333333333333332,
+  "audioDetik": 30.333
+ },
+ "perluDiulang": []
+}
