@@ -1,0 +1,85 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "topic": "KESALAHAN DI GENANGAN",
+  "hookLines": [
+   "Lewat genangan",
+   "salah cara,",
+   "mesin bisa",
+   "RUSAK BERAT"
+  ],
+  "hookAccent": 3,
+  "intro": "Yang terakhir paling mahal.",
+  "people": [
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-3.png"
+  ],
+  "points": [
+   {
+    "icon": "gauge",
+    "title": "Ngebut masuk *genangan",
+    "desc": "Gelombang air naik dan bisa terhisap ke saluran udara mesin."
+   },
+   {
+    "icon": "car",
+    "title": "Berhenti di tengah *air",
+    "desc": "Pakai gigi rendah, gas stabil, jalan pelan sampai keluar."
+   },
+   {
+    "icon": "shield",
+    "title": "Papasan dengan *mobil besar",
+    "desc": "Gelombang dari truk atau bus bikin air naik lebih tinggi."
+   },
+   {
+    "icon": "key",
+    "title": "Mesin mati, *distarter ulang",
+    "desc": "Air di mesin bisa bikin rusak berat. Minggirkan, panggil bengkel."
+   }
+  ],
+  "cta": "Besok: bahaya nyetir ngantuk"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Lewat genangan salah cara, mesin bisa rusak berat.",
+   "audio_url": "videos/2026-12-28/vo/v2_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang terakhir paling mahal.",
+   "audio_url": "videos/2026-12-28/vo/v2_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, ngebut masuk genangan, gelombang air bisa terhisap ke saluran udara.",
+   "audio_url": "videos/2026-12-28/vo/v2_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, berhenti di tengah air, padahal harus jalan pelan dan stabil.",
+   "audio_url": "videos/2026-12-28/vo/v2_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, papasan dengan mobil besar, gelombangnya bikin air naik lebih tinggi.",
+   "audio_url": "videos/2026-12-28/vo/v2_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, mesin mati lalu distarter ulang, mesin bisa rusak berat.",
+   "audio_url": "videos/2026-12-28/vo/v2_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar bahaya nyetir ngantuk.",
+   "audio_url": "videos/2026-12-28/vo/v2_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-28/v2.mp4",
+ "seed": 677,
+ "caption": "Mesin mati di genangan, jangan langsung distarter ulang ⚠️\nEmpat kesalahan ini yang paling sering bikin mesin kemasukan air.\nKomen BANJIR kalau mau part 2\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #genangan #faktamobil #medan #infomedan"
+}

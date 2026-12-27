@@ -1,0 +1,84 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "topic": "MITOS VS FAKTA",
+  "hookLines": [
+   "Oli kental",
+   "bikin mesin awet?",
+   "SALAH BESAR"
+  ],
+  "hookAccent": 2,
+  "intro": "Yang keempat paling sering diabaikan.",
+  "people": [
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-2.png"
+  ],
+  "points": [
+   {
+    "icon": "oil",
+    "title": "Cek *buku manual",
+    "desc": "Kekentalan oli yang cocok sudah ditentukan pabrik di buku manual."
+   },
+   {
+    "icon": "gauge",
+    "title": "Oli kental *lambat mengalir",
+    "desc": "Saat mesin baru hidup, oli kental lebih lama sampai ke semua bagian."
+   },
+   {
+    "icon": "fuel",
+    "title": "Mesin kerja *lebih berat",
+    "desc": "Oli yang terlalu kental menambah hambatan, bensin bisa lebih boros."
+   },
+   {
+    "icon": "check",
+    "title": "Awet itu *ganti tepat jadwal",
+    "desc": "Ikuti jadwal ganti oli di buku servis, bukan dari warna oli saja."
+   }
+  ],
+  "cta": "Besok: mitos bensin oktan tinggi"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Oli kental bikin mesin awet? Salah besar.",
+   "audio_url": "videos/2026-12-28/vo/v1_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang keempat paling sering diabaikan.",
+   "audio_url": "videos/2026-12-28/vo/v1_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, cek buku manual, kekentalan oli yang cocok sudah ditentukan pabrik.",
+   "audio_url": "videos/2026-12-28/vo/v1_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, oli kental lambat mengalir saat mesin baru dinyalakan.",
+   "audio_url": "videos/2026-12-28/vo/v1_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, mesin kerja lebih berat, bensin bisa jadi lebih boros.",
+   "audio_url": "videos/2026-12-28/vo/v1_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, yang bikin awet itu ganti oli tepat jadwal.",
+   "audio_url": "videos/2026-12-28/vo/v1_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar mitos bensin oktan tinggi.",
+   "audio_url": "videos/2026-12-28/vo/v1_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-28/v1.mp4",
+ "seed": 777,
+ "caption": "Oli makin kental bukan berarti mesin makin awet 🛢️\nKekentalan oli yang pas sudah ditentukan pabrik, bukan soal selera.\nKomen OLI kalau baru tahu\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #olimesin #mitosmobil #medan #infomedan"
+}
