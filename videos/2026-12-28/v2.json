@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 29.33,
+ "timing": {
+  "hook": 98,
+  "intro": 61,
+  "points": [
+   165,
+   132,
+   156,
+   150
+  ],
+  "cta": 118
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Lewat genangan salah cara, mesin bisa rusak berat.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.81,
+   "kataPerDetik": 2.85,
+   "frame": 98,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang terakhir paling mahal.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 1.51,
+   "kataPerDetik": 2.64,
+   "frame": 61,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, ngebut masuk genangan, gelombang air bisa terhisap ke saluran udara.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.95,
+   "kataPerDetik": 2.22,
+   "frame": 165,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, berhenti di tengah air, padahal harus jalan pelan dan stabil.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.87,
+   "kataPerDetik": 2.84,
+   "frame": 132,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, papasan dengan mobil besar, gelombangnya bikin air naik lebih tinggi.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.65,
+   "kataPerDetik": 2.36,
+   "frame": 156,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, mesin mati lalu distarter ulang, mesin bisa rusak berat.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.46,
+   "kataPerDetik": 2.69,
+   "frame": 150,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar bahaya nyetir ngantuk.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.69,
+   "kataPerDetik": 2.97,
+   "frame": 118,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     3.27
+    ],
+    "narasi": [
+     0.15,
+     2.96
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     3.27,
+     5.3
+    ],
+    "narasi": [
+     3.49,
+     5.0
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     5.3,
+     10.8
+    ],
+    "narasi": [
+     5.52,
+     10.47
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     10.8,
+     15.2
+    ],
+    "narasi": [
+     11.02,
+     14.89
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     15.2,
+     20.4
+    ],
+    "narasi": [
+     15.42,
+     20.07
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     20.4,
+     25.4
+    ],
+    "narasi": [
+     20.62,
+     25.08
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     25.4,
+     29.33
+    ],
+    "narasi": [
+     25.62,
+     28.31
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-28/v2_cek.png",
+  "videoDetik": 29.333333333333332,
+  "audioDetik": 29.333
+ },
+ "perluDiulang": []
+}

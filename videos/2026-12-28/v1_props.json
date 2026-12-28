@@ -1,0 +1,53 @@
+{
+ "comp": "EduLight",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "topic": "MITOS VS FAKTA",
+ "hookLines": [
+  "Oli kental",
+  "bikin mesin awet?",
+  "SALAH BESAR"
+ ],
+ "hookAccent": 2,
+ "intro": "Yang keempat paling sering diabaikan.",
+ "people": [
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-2.png"
+ ],
+ "points": [
+  {
+   "icon": "oil",
+   "title": "Cek *buku manual",
+   "desc": "Kekentalan oli yang cocok sudah ditentukan pabrik di buku manual."
+  },
+  {
+   "icon": "gauge",
+   "title": "Oli kental *lambat mengalir",
+   "desc": "Saat mesin baru hidup, oli kental lebih lama sampai ke semua bagian."
+  },
+  {
+   "icon": "fuel",
+   "title": "Mesin kerja *lebih berat",
+   "desc": "Oli yang terlalu kental menambah hambatan, bensin bisa lebih boros."
+  },
+  {
+   "icon": "check",
+   "title": "Awet itu *ganti tepat jadwal",
+   "desc": "Ikuti jadwal ganti oli di buku servis, bukan dari warna oli saja."
+  }
+ ],
+ "cta": "Besok: mitos bensin oktan tinggi",
+ "timing": {
+  "hook": 98,
+  "intro": 86,
+  "points": [
+   153,
+   136,
+   123,
+   136
+  ],
+  "cta": 144
+ }
+}

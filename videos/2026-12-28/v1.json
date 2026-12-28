@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 29.2,
+ "timing": {
+  "hook": 98,
+  "intro": 86,
+  "points": [
+   153,
+   136,
+   123,
+   136
+  ],
+  "cta": 144
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Oli kental bikin mesin awet? Salah besar.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.81,
+   "kataPerDetik": 2.49,
+   "frame": 98,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang keempat paling sering diabaikan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.34,
+   "kataPerDetik": 2.13,
+   "frame": 86,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, cek buku manual, kekentalan oli yang cocok sudah ditentukan pabrik.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.56,
+   "kataPerDetik": 2.41,
+   "frame": 153,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, oli kental lambat mengalir saat mesin baru dinyalakan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.99,
+   "kataPerDetik": 2.25,
+   "frame": 136,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, mesin kerja lebih berat, bensin bisa jadi lebih boros.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.58,
+   "kataPerDetik": 2.79,
+   "frame": 123,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, yang bikin awet itu ganti oli tepat jadwal.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.99,
+   "kataPerDetik": 2.76,
+   "frame": 136,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar mitos bensin oktan tinggi.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.55,
+   "kataPerDetik": 2.53,
+   "frame": 144,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     3.27
+    ],
+    "narasi": [
+     0.15,
+     2.96
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     3.27,
+     6.13
+    ],
+    "narasi": [
+     3.49,
+     5.83
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     6.13,
+     11.23
+    ],
+    "narasi": [
+     6.35,
+     10.91
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     11.23,
+     15.77
+    ],
+    "narasi": [
+     11.45,
+     15.45
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     15.77,
+     19.87
+    ],
+    "narasi": [
+     15.99,
+     19.56
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     19.87,
+     24.4
+    ],
+    "narasi": [
+     20.09,
+     24.07
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     24.4,
+     29.2
+    ],
+    "narasi": [
+     24.62,
+     28.17
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-28/v1_cek.png",
+  "videoDetik": 29.2,
+  "audioDetik": 29.2
+ },
+ "perluDiulang": []
+}

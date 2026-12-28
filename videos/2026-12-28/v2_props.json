@@ -1,0 +1,54 @@
+{
+ "comp": "EduLight",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "topic": "KESALAHAN DI GENANGAN",
+ "hookLines": [
+  "Lewat genangan",
+  "salah cara,",
+  "mesin bisa",
+  "RUSAK BERAT"
+ ],
+ "hookAccent": 3,
+ "intro": "Yang terakhir paling mahal.",
+ "people": [
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-3.png"
+ ],
+ "points": [
+  {
+   "icon": "gauge",
+   "title": "Ngebut masuk *genangan",
+   "desc": "Gelombang air naik dan bisa terhisap ke saluran udara mesin."
+  },
+  {
+   "icon": "car",
+   "title": "Berhenti di tengah *air",
+   "desc": "Pakai gigi rendah, gas stabil, jalan pelan sampai keluar."
+  },
+  {
+   "icon": "shield",
+   "title": "Papasan dengan *mobil besar",
+   "desc": "Gelombang dari truk atau bus bikin air naik lebih tinggi."
+  },
+  {
+   "icon": "key",
+   "title": "Mesin mati, *distarter ulang",
+   "desc": "Air di mesin bisa bikin rusak berat. Minggirkan, panggil bengkel."
+  }
+ ],
+ "cta": "Besok: bahaya nyetir ngantuk",
+ "timing": {
+  "hook": 98,
+  "intro": 61,
+  "points": [
+   165,
+   132,
+   156,
+   150
+  ],
+  "cta": 118
+ }
+}
