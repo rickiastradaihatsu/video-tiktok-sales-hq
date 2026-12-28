@@ -1,0 +1,85 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "topic": "MITOS VS FAKTA",
+  "hookLines": [
+   "Bensin oktan",
+   "tinggi bikin",
+   "mesin kencang?",
+   "MITOS!"
+  ],
+  "hookAccent": 3,
+  "intro": "Nomor empat paling sering disalahpahami.",
+  "people": [
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-1.png"
+  ],
+  "points": [
+   {
+    "icon": "fuel",
+    "title": "Oktan itu *tahan ketukan",
+    "desc": "Angka oktan menunjukkan ketahanan bensin terhadap ketukan, bukan tenaga."
+   },
+   {
+    "icon": "check",
+    "title": "Cek *anjuran pabrik",
+    "desc": "Oktan minimal yang dianjurkan tertulis di buku manual mobilmu."
+   },
+   {
+    "icon": "gauge",
+    "title": "Tak otomatis *lebih kencang",
+    "desc": "Oktan di atas anjuran tidak otomatis menambah tenaga mesin."
+   },
+   {
+    "icon": "wrench",
+    "title": "Oktan kurang, *mesin ngelitik",
+    "desc": "Yang perlu dihindari justru bensin di bawah oktan anjuran pabrik."
+   }
+  ],
+  "cta": "Besok: mitos rem ABS"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Bensin oktan tinggi bikin mesin kencang? Itu mitos.",
+   "audio_url": "videos/2026-12-29/vo/v1_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Nomor empat paling sering disalahpahami.",
+   "audio_url": "videos/2026-12-29/vo/v1_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, oktan itu soal ketahanan bensin terhadap ketukan, bukan tambahan tenaga.",
+   "audio_url": "videos/2026-12-29/vo/v1_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, cek anjuran pabrik, oktan minimal tertulis di buku manual.",
+   "audio_url": "videos/2026-12-29/vo/v1_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, oktan melebihi anjuran tidak otomatis bikin tenaga mesin bertambah.",
+   "audio_url": "videos/2026-12-29/vo/v1_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, oktan di bawah anjuran justru bisa bikin mesin ngelitik.",
+   "audio_url": "videos/2026-12-29/vo/v1_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar mitos rem ABS.",
+   "audio_url": "videos/2026-12-29/vo/v1_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-29/v1.mp4",
+ "seed": 311,
+ "caption": "Bensin oktan tinggi bukan jaminan mesin makin kencang ⛽\nYang penting oktan sesuai anjuran pabrik di buku manual.\nKomen OKTAN kalau baru tahu\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #bensin #mitosmobil #medan #infomedan"
+}

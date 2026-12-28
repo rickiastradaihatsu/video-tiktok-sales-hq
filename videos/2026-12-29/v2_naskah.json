@@ -1,0 +1,84 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "topic": "KESALAHAN YANG BIKIN RUGI",
+  "hookLines": [
+   "Maksa nyetir",
+   "saat ngantuk",
+   "itu BAHAYA"
+  ],
+  "hookAccent": 2,
+  "intro": "Yang terakhir paling sering diremehkan.",
+  "people": [
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-2.png"
+  ],
+  "points": [
+   {
+    "icon": "gauge",
+    "title": "Kenali *tanda ngantuk",
+    "desc": "Sering menguap, mata berat, atau lupa jalan yang baru dilewati."
+   },
+   {
+    "icon": "car",
+    "title": "Mobil mulai *keluar jalur",
+    "desc": "Kalau mobil mulai melenceng dari lajur, itu tanda wajib berhenti."
+   },
+   {
+    "icon": "key",
+    "title": "Berhenti di *tempat aman",
+    "desc": "Menepi di rest area atau SPBU, lalu tidur sebentar sebelum lanjut."
+   },
+   {
+    "icon": "shield",
+    "title": "Kopi dan kaca *bukan solusi",
+    "desc": "Kopi, musik, dan buka kaca cuma menunda. Obat ngantuk cuma tidur."
+   }
+  ],
+  "cta": "Besok: kesalahan saat menyalip"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Maksa nyetir saat ngantuk, itu bahaya besar.",
+   "audio_url": "videos/2026-12-29/vo/v2_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang terakhir paling sering diremehkan.",
+   "audio_url": "videos/2026-12-29/vo/v2_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, kenali tanda ngantuk, sering menguap dan lupa jalan yang baru dilewati.",
+   "audio_url": "videos/2026-12-29/vo/v2_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, kalau mobil mulai keluar jalur, itu tanda wajib berhenti.",
+   "audio_url": "videos/2026-12-29/vo/v2_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, berhenti di tempat aman, lalu tidur sebentar sebelum lanjut.",
+   "audio_url": "videos/2026-12-29/vo/v2_p3.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, kopi dan buka kaca bukan solusi, obat ngantuk cuma tidur.",
+   "audio_url": "videos/2026-12-29/vo/v2_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar kesalahan saat menyalip.",
+   "audio_url": "videos/2026-12-29/vo/v2_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-29/v2.mp4",
+ "seed": 790,
+ "caption": "Maksa nyetir saat ngantuk itu bahaya, bukan soal kuat atau tidak 😴\nKenali tandanya dan tahu kapan harus berhenti.\nTag teman yang suka maksa nyetir pas ngantuk\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #mudik #berkendaraaman #medan #infomedan"
+}
