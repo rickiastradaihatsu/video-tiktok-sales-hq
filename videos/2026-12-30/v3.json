@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 32.37,
+ "timing": {
+  "hook": 92,
+  "intro": 79,
+  "points": [
+   161,
+   155,
+   181,
+   146
+  ],
+  "cta": 157
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Telat servis berkala, klaim garansi bisa ditolak.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.59,
+   "kataPerDetik": 2.7,
+   "frame": 92,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang terakhir sering bikin kaget.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.09,
+   "kataPerDetik": 2.39,
+   "frame": 79,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, simpan buku servis, itu bukti mobil dirawat sesuai jadwal.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.84,
+   "kataPerDetik": 2.07,
+   "frame": 161,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, minta buku servis dicap dan diisi setiap kali selesai servis.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.64,
+   "kataPerDetik": 2.37,
+   "frame": 155,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, patuhi jadwal servis dari kilometer atau waktu, mana yang tercapai lebih dulu.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.49,
+   "kataPerDetik": 2.37,
+   "frame": 181,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, riwayat servis lengkap bikin nilai jual lebih terjaga.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.32,
+   "kataPerDetik": 2.55,
+   "frame": 146,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar salah pilih mobil usaha.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.98,
+   "kataPerDetik": 2.26,
+   "frame": 157,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     3.07
+    ],
+    "narasi": [
+     0.15,
+     2.74
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     3.07,
+     5.7
+    ],
+    "narasi": [
+     3.29,
+     5.38
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     5.7,
+     11.07
+    ],
+    "narasi": [
+     5.92,
+     10.76
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     11.07,
+     16.23
+    ],
+    "narasi": [
+     11.29,
+     15.93
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     16.23,
+     22.27
+    ],
+    "narasi": [
+     16.45,
+     21.95
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     22.27,
+     27.13
+    ],
+    "narasi": [
+     22.49,
+     26.81
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     27.13,
+     32.37
+    ],
+    "narasi": [
+     27.35,
+     31.34
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-30/v3_cek.png",
+  "videoDetik": 32.36666666666667,
+  "audioDetik": 32.367
+ },
+ "perluDiulang": []
+}

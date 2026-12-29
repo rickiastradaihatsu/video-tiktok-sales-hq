@@ -1,0 +1,85 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "topic": "RAHASIA ORANG DEALER",
+  "hookLines": [
+   "Telat servis",
+   "berkala,",
+   "garansi bisa",
+   "DITOLAK"
+  ],
+  "hookAccent": 3,
+  "intro": "Yang terakhir sering bikin kaget.",
+  "people": [
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-3.png"
+  ],
+  "points": [
+   {
+    "icon": "check",
+    "title": "Simpan *buku servis",
+    "desc": "Buku servis dan garansi adalah bukti mobil dirawat sesuai jadwal."
+   },
+   {
+    "icon": "wrench",
+    "title": "Minta *dicap tiap servis",
+    "desc": "Pastikan bengkel mengisi dan mengecap buku servis setiap kali servis."
+   },
+   {
+    "icon": "gauge",
+    "title": "Patuhi *jadwal servis",
+    "desc": "Dihitung dari kilometer atau waktu, mana yang tercapai lebih dulu."
+   },
+   {
+    "icon": "money",
+    "title": "Nilai jual *lebih terjaga",
+    "desc": "Riwayat servis lengkap bikin penaksir tukar tambah lebih yakin."
+   }
+  ],
+  "cta": "Besok: salah pilih mobil usaha"
+ },
+ "segments": [
+  {
+   "key": "hook",
+   "text": "Telat servis berkala, klaim garansi bisa ditolak.",
+   "audio_url": "videos/2026-12-29/vo/v3_hook.mp4"
+  },
+  {
+   "key": "intro",
+   "text": "Yang terakhir sering bikin kaget.",
+   "audio_url": "videos/2026-12-29/vo/v3_intro.mp4"
+  },
+  {
+   "key": "p1",
+   "text": "Satu, simpan buku servis, itu bukti mobil dirawat sesuai jadwal.",
+   "audio_url": "videos/2026-12-29/vo/v3_p1.mp4"
+  },
+  {
+   "key": "p2",
+   "text": "Dua, minta buku servis dicap dan diisi setiap kali selesai servis.",
+   "audio_url": "videos/2026-12-29/vo/v3_p2.mp4"
+  },
+  {
+   "key": "p3",
+   "text": "Tiga, patuhi jadwal servis dari kilometer atau waktu, mana yang tercapai lebih dulu.",
+   "audio_url": "videos/2026-12-30/vo/v3_p3b.mp4"
+  },
+  {
+   "key": "p4",
+   "text": "Dan yang keempat, riwayat servis lengkap bikin nilai jual lebih terjaga.",
+   "audio_url": "videos/2026-12-29/vo/v3_p4.mp4"
+  },
+  {
+   "key": "cta",
+   "text": "Follow Ricki, besok saya bongkar salah pilih mobil usaha.",
+   "audio_url": "videos/2026-12-29/vo/v3_cta.mp4"
+  }
+ ],
+ "out": "videos/2026-12-30/v3.mp4",
+ "seed": 276,
+ "caption": "Telat servis berkala, klaim garansi bisa ditolak ⚠️\nEmpat hal soal buku servis yang jarang dijelaskan saat serah terima mobil.\nKetik 1 kalau buku servismu masih lengkap\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #garansimobil #faktamobil #medan #infomedan"
+}

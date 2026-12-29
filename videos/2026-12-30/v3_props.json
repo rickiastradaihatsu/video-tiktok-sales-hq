@@ -1,0 +1,54 @@
+{
+ "comp": "EduLight",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "topic": "RAHASIA ORANG DEALER",
+ "hookLines": [
+  "Telat servis",
+  "berkala,",
+  "garansi bisa",
+  "DITOLAK"
+ ],
+ "hookAccent": 3,
+ "intro": "Yang terakhir sering bikin kaget.",
+ "people": [
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-3.png"
+ ],
+ "points": [
+  {
+   "icon": "check",
+   "title": "Simpan *buku servis",
+   "desc": "Buku servis dan garansi adalah bukti mobil dirawat sesuai jadwal."
+  },
+  {
+   "icon": "wrench",
+   "title": "Minta *dicap tiap servis",
+   "desc": "Pastikan bengkel mengisi dan mengecap buku servis setiap kali servis."
+  },
+  {
+   "icon": "gauge",
+   "title": "Patuhi *jadwal servis",
+   "desc": "Dihitung dari kilometer atau waktu, mana yang tercapai lebih dulu."
+  },
+  {
+   "icon": "money",
+   "title": "Nilai jual *lebih terjaga",
+   "desc": "Riwayat servis lengkap bikin penaksir tukar tambah lebih yakin."
+  }
+ ],
+ "cta": "Besok: salah pilih mobil usaha",
+ "timing": {
+  "hook": 92,
+  "intro": 79,
+  "points": [
+   161,
+   155,
+   181,
+   146
+  ],
+  "cta": 157
+ }
+}
