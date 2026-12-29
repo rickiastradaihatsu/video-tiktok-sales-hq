@@ -1,0 +1,53 @@
+{
+ "comp": "EduLight",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "topic": "KESALAHAN YANG BIKIN RUGI",
+ "hookLines": [
+  "Maksa nyetir",
+  "saat ngantuk",
+  "itu BAHAYA"
+ ],
+ "hookAccent": 2,
+ "intro": "Yang terakhir paling sering diremehkan.",
+ "people": [
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-2.png"
+ ],
+ "points": [
+  {
+   "icon": "gauge",
+   "title": "Kenali *tanda ngantuk",
+   "desc": "Sering menguap, mata berat, atau lupa jalan yang baru dilewati."
+  },
+  {
+   "icon": "car",
+   "title": "Mobil mulai *keluar jalur",
+   "desc": "Kalau mobil mulai melenceng dari lajur, itu tanda wajib berhenti."
+  },
+  {
+   "icon": "key",
+   "title": "Berhenti di *tempat aman",
+   "desc": "Menepi di rest area atau SPBU, lalu tidur sebentar sebelum lanjut."
+  },
+  {
+   "icon": "shield",
+   "title": "Kopi dan kaca *bukan solusi",
+   "desc": "Kopi, musik, dan buka kaca cuma menunda. Obat ngantuk cuma tidur."
+  }
+ ],
+ "cta": "Besok: kesalahan saat menyalip",
+ "timing": {
+  "hook": 93,
+  "intro": 97,
+  "points": [
+   188,
+   139,
+   137,
+   169
+  ],
+  "cta": 125
+ }
+}

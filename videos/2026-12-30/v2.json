@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 31.6,
+ "timing": {
+  "hook": 93,
+  "intro": 97,
+  "points": [
+   188,
+   139,
+   137,
+   169
+  ],
+  "cta": 125
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Maksa nyetir saat ngantuk, itu bahaya besar.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.65,
+   "kataPerDetik": 2.64,
+   "frame": 93,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang terakhir paling sering diremehkan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.71,
+   "kataPerDetik": 1.84,
+   "frame": 97,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, kenali tanda ngantuk, sering menguap dan lupa jalan yang baru dilewati.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.73,
+   "kataPerDetik": 2.09,
+   "frame": 188,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, kalau mobil mulai keluar jalur, itu tanda wajib berhenti.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.1,
+   "kataPerDetik": 2.44,
+   "frame": 139,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, berhenti di tempat aman, lalu tidur sebentar sebelum lanjut.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.01,
+   "kataPerDetik": 2.49,
+   "frame": 137,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, kopi dan buka kaca bukan solusi, obat ngantuk cuma tidur.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.1,
+   "kataPerDetik": 2.55,
+   "frame": 169,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar kesalahan saat menyalip.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.93,
+   "kataPerDetik": 2.73,
+   "frame": 125,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     3.1
+    ],
+    "narasi": [
+     0.15,
+     2.8
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     3.1,
+     6.33
+    ],
+    "narasi": [
+     3.32,
+     6.03
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     6.33,
+     12.6
+    ],
+    "narasi": [
+     6.55,
+     12.28
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     12.6,
+     17.23
+    ],
+    "narasi": [
+     12.82,
+     16.92
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     17.23,
+     21.8
+    ],
+    "narasi": [
+     17.45,
+     21.47
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     21.8,
+     27.43
+    ],
+    "narasi": [
+     22.02,
+     27.12
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     27.43,
+     31.6
+    ],
+    "narasi": [
+     27.65,
+     30.58
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-30/v2_cek.png",
+  "videoDetik": 31.6,
+  "audioDetik": 31.6
+ },
+ "perluDiulang": []
+}
