@@ -1,0 +1,42 @@
+{
+ "comp": "EduLight",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "topic": "KESALAHAN YANG BIKIN RUGI",
+ "hookLines": [
+  "Nyalip begini",
+  "bisa berujung",
+  "TABRAKAN"
+ ],
+ "hookAccent": 2,
+ "intro": "Yang terakhir paling sering diremehkan.",
+ "people": [
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-3.png"
+ ],
+ "points": [
+  {
+   "icon": "car",
+   "title": "Nyalip *dari kiri",
+   "desc": "Pengemudi di depan sering tidak melihatmu datang dari sisi kiri."
+  },
+  {
+   "icon": "shield",
+   "title": "Nyalip di *garis utuh",
+   "desc": "Marka garis utuh artinya dilarang menyalip. Jangan dilanggar."
+  },
+  {
+   "icon": "gauge",
+   "title": "Nempel *di belakang truk",
+   "desc": "Terlalu dekat, pandangan ke depan tertutup badan truk."
+  },
+  {
+   "icon": "key",
+   "title": "Ikut *nyalip beruntun",
+   "desc": "Membuntuti mobil yang menyalip, padahal jalur depan belum terlihat."
+  }
+ ],
+ "cta": "Besok: barang di dasbor bahaya"
+}

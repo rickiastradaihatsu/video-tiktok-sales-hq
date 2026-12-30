@@ -1,0 +1,54 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "topic": "MITOS VS FAKTA",
+  "hookLines": [
+   "Punya ABS,",
+   "rem pasti",
+   "lebih pendek?",
+   "MITOS!"
+  ],
+  "hookAccent": 3,
+  "intro": "Yang keempat paling sering salah dipraktikkan.",
+  "people": [
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-2.png"
+  ],
+  "points": [
+   {
+    "icon": "shield",
+    "title": "ABS cegah *roda terkunci",
+    "desc": "Saat rem mendadak, ABS menjaga roda tidak terkunci dan selip."
+   },
+   {
+    "icon": "car",
+    "title": "Mobil tetap *bisa dibelokkan",
+    "desc": "Karena roda tidak terkunci, setir masih bisa dipakai menghindar."
+   },
+   {
+    "icon": "gauge",
+    "title": "Jarak rem *tidak selalu pendek",
+    "desc": "Di jalan berpasir atau berkerikil, jarak berhenti bisa tetap panjang."
+   },
+   {
+    "icon": "wrench",
+    "title": "Injak penuh, *jangan dipompa",
+    "desc": "Tekan rem kuat dan tahan. Getaran di pedal tanda ABS sedang bekerja."
+   }
+  ],
+  "cta": "Besok: mitos tubeless kebal paku"
+ },
+ "naskah": {
+  "hook": "Punya ABS, rem pasti lebih pendek? Itu mitos.",
+  "intro": "Yang keempat paling sering salah dipraktikkan.",
+  "p1": "Satu, ABS mencegah roda terkunci saat kamu mengerem mendadak.",
+  "p2": "Dua, karena roda tidak terkunci, mobil tetap bisa dibelokkan untuk menghindar.",
+  "p3": "Tiga, jarak rem tidak selalu pendek, apalagi di jalan berpasir atau berkerikil.",
+  "p4": "Dan yang keempat, injak rem penuh dan tahan, jangan dipompa, getarannya normal.",
+  "cta": "Follow Ricki, besok saya bongkar mitos ban tubeless kebal paku."
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "comp": "EduLight",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "topic": "KEGUNAAN MODEL",
+ "hookLines": [
+  "JANGAN",
+  "beli mobil usaha",
+  "sebelum cek ini"
+ ],
+ "hookAccent": 0,
+ "intro": "Yang keempat paling sering bikin rugi.",
+ "people": [
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-1.png"
+ ],
+ "points": [
+  {
+   "icon": "car",
+   "title": "Usaha antar *jemput",
+   "desc": "Travel atau antar jemput karyawan butuh kabin penumpang seperti Luxio."
+  },
+  {
+   "icon": "shield",
+   "title": "Barang harus *tetap kering",
+   "desc": "Katering, laundry, paket: boks tertutup seperti Gran Max Blind Van."
+  },
+  {
+   "icon": "check",
+   "title": "Cek *pintu bongkar muat",
+   "desc": "Bayangkan cara barang masuk dan keluar setiap hari sebelum memilih."
+  },
+  {
+   "icon": "money",
+   "title": "Kebesaran *justru rugi",
+   "desc": "Mobil terlalu besar bikin repot masuk gang sempit dan susah parkir."
+  }
+ ],
+ "cta": "Besok: beda tipe satu model"
+}

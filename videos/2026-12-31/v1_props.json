@@ -1,0 +1,43 @@
+{
+ "comp": "EduLight",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "topic": "MITOS VS FAKTA",
+ "hookLines": [
+  "Punya ABS,",
+  "rem pasti",
+  "lebih pendek?",
+  "MITOS!"
+ ],
+ "hookAccent": 3,
+ "intro": "Yang keempat paling sering salah dipraktikkan.",
+ "people": [
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-2.png"
+ ],
+ "points": [
+  {
+   "icon": "shield",
+   "title": "ABS cegah *roda terkunci",
+   "desc": "Saat rem mendadak, ABS menjaga roda tidak terkunci dan selip."
+  },
+  {
+   "icon": "car",
+   "title": "Mobil tetap *bisa dibelokkan",
+   "desc": "Karena roda tidak terkunci, setir masih bisa dipakai menghindar."
+  },
+  {
+   "icon": "gauge",
+   "title": "Jarak rem *tidak selalu pendek",
+   "desc": "Di jalan berpasir atau berkerikil, jarak berhenti bisa tetap panjang."
+  },
+  {
+   "icon": "wrench",
+   "title": "Injak penuh, *jangan dipompa",
+   "desc": "Tekan rem kuat dan tahan. Getaran di pedal tanda ABS sedang bekerja."
+  }
+ ],
+ "cta": "Besok: mitos tubeless kebal paku"
+}
