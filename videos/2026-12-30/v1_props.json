@@ -1,0 +1,54 @@
+{
+ "comp": "EduLight",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "topic": "MITOS VS FAKTA",
+ "hookLines": [
+  "Bensin oktan",
+  "tinggi bikin",
+  "mesin kencang?",
+  "MITOS!"
+ ],
+ "hookAccent": 3,
+ "intro": "Nomor empat paling sering disalahpahami.",
+ "people": [
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-1.png"
+ ],
+ "points": [
+  {
+   "icon": "fuel",
+   "title": "Oktan itu *tahan ketukan",
+   "desc": "Angka oktan menunjukkan ketahanan bensin terhadap ketukan, bukan tenaga."
+  },
+  {
+   "icon": "check",
+   "title": "Cek *anjuran pabrik",
+   "desc": "Oktan minimal yang dianjurkan tertulis di buku manual mobilmu."
+  },
+  {
+   "icon": "gauge",
+   "title": "Tak otomatis *lebih kencang",
+   "desc": "Oktan di atas anjuran tidak otomatis menambah tenaga mesin."
+  },
+  {
+   "icon": "wrench",
+   "title": "Oktan kurang, *mesin ngelitik",
+   "desc": "Yang perlu dihindari justru bensin di bawah oktan anjuran pabrik."
+  }
+ ],
+ "cta": "Besok: mitos rem ABS",
+ "timing": {
+  "hook": 141,
+  "intro": 92,
+  "points": [
+   173,
+   129,
+   144,
+   133
+  ],
+  "cta": 152
+ }
+}

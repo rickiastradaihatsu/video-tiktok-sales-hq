@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 32.13,
+ "timing": {
+  "hook": 141,
+  "intro": 92,
+  "points": [
+   173,
+   129,
+   144,
+   133
+  ],
+  "cta": 152
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Bensin oktan tinggi bikin mesin kencang? Itu mitos.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.23,
+   "kataPerDetik": 1.89,
+   "frame": 141,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Nomor empat paling sering disalahpahami.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.53,
+   "kataPerDetik": 1.97,
+   "frame": 92,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, oktan itu soal ketahanan bensin terhadap ketukan, bukan tambahan tenaga.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.23,
+   "kataPerDetik": 2.1,
+   "frame": 173,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, cek anjuran pabrik, oktan minimal tertulis di buku manual.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.78,
+   "kataPerDetik": 2.65,
+   "frame": 129,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, oktan melebihi anjuran tidak otomatis bikin tenaga mesin bertambah.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.27,
+   "kataPerDetik": 2.34,
+   "frame": 144,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, oktan di bawah anjuran justru bisa bikin mesin ngelitik.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.89,
+   "kataPerDetik": 3.09,
+   "frame": 133,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar mitos rem ABS.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.85,
+   "kataPerDetik": 2.08,
+   "frame": 152,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     4.7
+    ],
+    "narasi": [
+     0.15,
+     4.38
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     4.7,
+     7.77
+    ],
+    "narasi": [
+     4.92,
+     7.45
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     7.77,
+     13.53
+    ],
+    "narasi": [
+     7.99,
+     13.22
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     13.53,
+     17.83
+    ],
+    "narasi": [
+     13.75,
+     17.53
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     17.83,
+     22.63
+    ],
+    "narasi": [
+     18.05,
+     22.33
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     22.63,
+     27.07
+    ],
+    "narasi": [
+     22.85,
+     26.74
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     27.07,
+     32.13
+    ],
+    "narasi": [
+     27.29,
+     31.13
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-30/v1_cek.png",
+  "videoDetik": 32.13333333333333,
+  "audioDetik": 32.133
+ },
+ "perluDiulang": []
+}
