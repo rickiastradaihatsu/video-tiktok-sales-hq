@@ -1,0 +1,54 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "topic": "MITOS VS FAKTA",
+  "hookLines": [
+   "Pakai tubeless,",
+   "kebal paku?",
+   "MITOS!"
+  ],
+  "hookAccent": 2,
+  "intro": "Yang keempat paling sering bikin kaget.",
+  "people": [
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-3.png"
+  ],
+  "points": [
+   {
+    "icon": "tire",
+    "title": "Paku tetap *bisa tembus",
+    "desc": "Tubeless bukan anti bocor, hanya anginnya keluar lebih pelan."
+   },
+   {
+    "icon": "wrench",
+    "title": "Jangan *cabut paku sendiri",
+    "desc": "Biarkan menancap sampai tukang tambal, supaya angin tidak cepat habis."
+   },
+   {
+    "icon": "gauge",
+    "title": "Cek *tekanan angin rutin",
+    "desc": "Bocor halus sering tidak terasa. Ban kurang angin cepat rusak."
+   },
+   {
+    "icon": "shield",
+    "title": "Tusukan di *dinding samping",
+    "desc": "Bocor di dinding samping tidak aman ditambal, ban harus diganti."
+   }
+  ],
+  "cta": "Besok: mitos mobil jarang dipakai"
+ },
+ "naskah": {
+  "hook": "Pakai tubeless, kebal paku? Itu mitos.",
+  "intro": "Yang keempat paling sering bikin kaget.",
+  "p1": "Satu, paku tetap bisa tembus, tubeless cuma bikin angin keluar lebih pelan.",
+  "p2": "Dua, jangan cabut paku sendiri, biarkan menancap sampai ke tukang tambal.",
+  "p3": "Tiga, cek tekanan angin rutin, karena bocor halus sering tidak terasa.",
+  "p4": "Dan yang keempat, tusukan di dinding samping ban tidak aman ditambal, harus diganti.",
+  "cta": "Follow Ricki, besok saya bongkar mitos mobil jarang dipakai."
+ },
+ "caption": "Ban tubeless kebal paku? Itu mitos 🛞\nTubeless cuma bikin angin keluar lebih pelan, bocornya tetap harus diurus.\nKetik 1 kalau baru tahu\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #bantubeless #mitosmobil #medan #infomedan"
+}

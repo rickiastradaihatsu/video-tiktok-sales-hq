@@ -1,0 +1,54 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "topic": "KESALAHAN YANG BIKIN RUGI",
+  "hookLines": [
+   "Rem mendadak,",
+   "barang di dasbor",
+   "TERLEMPAR!"
+  ],
+  "hookAccent": 2,
+  "intro": "Yang keempat jarang orang sadar.",
+  "people": [
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-1.png"
+  ],
+  "points": [
+   {
+    "icon": "car",
+    "title": "Barang lepas *meluncur",
+    "desc": "Ponsel, botol, dan kotak tisu bisa meluncur ke arah penumpang."
+   },
+   {
+    "icon": "check",
+    "title": "Pantulan di *kaca depan",
+    "desc": "Barang terang di dasbor memantul ke kaca dan mengganggu pandangan."
+   },
+   {
+    "icon": "battery",
+    "title": "Power bank *kepanasan",
+    "desc": "Power bank, korek api, dan parfum jangan dijemur di dasbor saat terik."
+   },
+   {
+    "icon": "shield",
+    "title": "Menghalangi *airbag penumpang",
+    "desc": "Airbag mengembang dari dasbor, barang di atasnya ikut terlempar."
+   }
+  ],
+  "cta": "Besok: salah isi angin ban"
+ },
+ "naskah": {
+  "hook": "Rem mendadak, barang di dasbor bisa terlempar!",
+  "intro": "Yang keempat jarang orang sadar.",
+  "p1": "Satu, barang lepas seperti ponsel dan botol bisa meluncur ke arah penumpang.",
+  "p2": "Dua, barang terang di dasbor memantul ke kaca depan dan mengganggu pandangan.",
+  "p3": "Tiga, power bank, korek api, dan parfum jangan dijemur di dasbor saat terik.",
+  "p4": "Dan yang keempat, airbag penumpang mengembang dari dasbor, barang di atasnya ikut terlempar.",
+  "cta": "Follow Ricki, besok saya bongkar kesalahan isi angin ban."
+ },
+ "caption": "Barang di dasbor bisa terlempar saat rem mendadak ⚠️\nDasbor bukan rak, kosongkan supaya perjalanan lebih aman.\nTag teman yang dasbornya penuh barang\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #amanberkendara #faktamobil #medan #infomedan"
+}
