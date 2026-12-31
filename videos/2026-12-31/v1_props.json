@@ -39,5 +39,16 @@
    "desc": "Tekan rem kuat dan tahan. Getaran di pedal tanda ABS sedang bekerja."
   }
  ],
- "cta": "Besok: mitos tubeless kebal paku"
+ "cta": "Besok: mitos tubeless kebal paku",
+ "timing": {
+  "hook": 108,
+  "intro": 87,
+  "points": [
+   148,
+   167,
+   180,
+   176
+  ],
+  "cta": 166
+ }
 }
