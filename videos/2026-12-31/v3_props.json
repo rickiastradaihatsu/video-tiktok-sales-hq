@@ -38,5 +38,16 @@
    "desc": "Mobil terlalu besar bikin repot masuk gang sempit dan susah parkir."
   }
  ],
- "cta": "Besok: beda tipe satu model"
+ "cta": "Besok: beda tipe satu model",
+ "timing": {
+  "hook": 101,
+  "intro": 83,
+  "points": [
+   175,
+   180,
+   154,
+   183
+  ],
+  "cta": 145
+ }
 }

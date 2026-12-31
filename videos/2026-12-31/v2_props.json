@@ -38,5 +38,16 @@
    "desc": "Membuntuti mobil yang menyalip, padahal jalur depan belum terlihat."
   }
  ],
- "cta": "Besok: barang di dasbor bahaya"
+ "cta": "Besok: barang di dasbor bahaya",
+ "timing": {
+  "hook": 79,
+  "intro": 76,
+  "points": [
+   168,
+   162,
+   147,
+   148
+  ],
+  "cta": 136
+ }
 }

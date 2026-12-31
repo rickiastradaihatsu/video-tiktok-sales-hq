@@ -1,0 +1,190 @@
+{
+ "ok": true,
+ "durasi": 30.53,
+ "timing": {
+  "hook": 79,
+  "intro": 76,
+  "points": [
+   168,
+   162,
+   147,
+   148
+  ],
+  "cta": 136
+ },
+ "segmen": [
+  {
+   "key": "hook",
+   "naskah": "Nyalip begini, bisa berujung tabrakan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.18,
+   "kataPerDetik": 2.3,
+   "frame": 79,
+   "ok": true
+  },
+  {
+   "key": "intro",
+   "naskah": "Yang terakhir paling sering diremehkan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 2.01,
+   "kataPerDetik": 2.49,
+   "frame": 76,
+   "ok": true
+  },
+  {
+   "key": "p1",
+   "naskah": "Satu, nyalip dari kiri, pengemudi di depan sering tidak melihat kamu.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 5.05,
+   "kataPerDetik": 2.18,
+   "frame": 168,
+   "ok": true
+  },
+  {
+   "key": "p2",
+   "naskah": "Dua, nyalip di marka garis utuh, padahal itu tanda dilarang menyalip.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.87,
+   "kataPerDetik": 2.26,
+   "frame": 162,
+   "ok": true
+  },
+  {
+   "key": "p3",
+   "naskah": "Tiga, nempel di belakang truk, pandangan ke depan tertutup badan truk.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.37,
+   "kataPerDetik": 2.52,
+   "frame": 147,
+   "ok": true
+  },
+  {
+   "key": "p4",
+   "naskah": "Dan yang keempat, ikut nyalip beruntun, padahal jalur depan belum kelihatan.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 4.41,
+   "kataPerDetik": 2.5,
+   "frame": 148,
+   "ok": true
+  },
+  {
+   "key": "cta",
+   "naskah": "Follow Ricki, besok saya bongkar bahaya barang di dasbor.",
+   "transkrip": null,
+   "kemiripan": null,
+   "dipotongDepan": 0.0,
+   "detik": 3.31,
+   "kataPerDetik": 2.72,
+   "frame": 136,
+   "ok": true
+  }
+ ],
+ "cekAkhir": {
+  "ok": true,
+  "adeganBermasalah": [],
+  "catatan": [],
+  "posisi": [
+   {
+    "key": "hook",
+    "adegan": [
+     0.0,
+     2.63
+    ],
+    "narasi": [
+     0.15,
+     2.33
+    ],
+    "ok": true
+   },
+   {
+    "key": "intro",
+    "adegan": [
+     2.63,
+     5.17
+    ],
+    "narasi": [
+     2.85,
+     4.86
+    ],
+    "ok": true
+   },
+   {
+    "key": "p1",
+    "adegan": [
+     5.17,
+     10.77
+    ],
+    "narasi": [
+     5.39,
+     10.44
+    ],
+    "ok": true
+   },
+   {
+    "key": "p2",
+    "adegan": [
+     10.77,
+     16.17
+    ],
+    "narasi": [
+     10.99,
+     15.86
+    ],
+    "ok": true
+   },
+   {
+    "key": "p3",
+    "adegan": [
+     16.17,
+     21.07
+    ],
+    "narasi": [
+     16.39,
+     20.75
+    ],
+    "ok": true
+   },
+   {
+    "key": "p4",
+    "adegan": [
+     21.07,
+     26.0
+    ],
+    "narasi": [
+     21.29,
+     25.69
+    ],
+    "ok": true
+   },
+   {
+    "key": "cta",
+    "adegan": [
+     26.0,
+     30.53
+    ],
+    "narasi": [
+     26.22,
+     29.53
+    ],
+    "ok": true
+   }
+  ],
+  "terdengarPerAdegan": null,
+  "lembarCek": "videos/2026-12-31/v2_cek.png",
+  "videoDetik": 30.533333333333335,
+  "audioDetik": 30.533
+ },
+ "perluDiulang": []
+}
