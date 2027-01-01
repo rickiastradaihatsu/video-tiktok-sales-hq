@@ -1,0 +1,53 @@
+{
+ "comp": "EduLight",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "topic": "KESALAHAN YANG BIKIN RUGI",
+ "hookLines": [
+  "Rem mendadak,",
+  "barang di dasbor",
+  "TERLEMPAR!"
+ ],
+ "hookAccent": 2,
+ "intro": "Yang keempat jarang orang sadar.",
+ "people": [
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-1.png"
+ ],
+ "points": [
+  {
+   "icon": "car",
+   "title": "Barang lepas *meluncur",
+   "desc": "Ponsel, botol, dan kotak tisu bisa meluncur ke arah penumpang."
+  },
+  {
+   "icon": "check",
+   "title": "Pantulan di *kaca depan",
+   "desc": "Barang terang di dasbor memantul ke kaca dan mengganggu pandangan."
+  },
+  {
+   "icon": "battery",
+   "title": "Power bank *kepanasan",
+   "desc": "Power bank, korek api, dan parfum jangan dijemur di dasbor saat terik."
+  },
+  {
+   "icon": "shield",
+   "title": "Menghalangi *airbag penumpang",
+   "desc": "Airbag mengembang dari dasbor, barang di atasnya ikut terlempar."
+  }
+ ],
+ "cta": "Besok: salah isi angin ban",
+ "timing": {
+  "hook": 88,
+  "intro": 66,
+  "points": [
+   155,
+   169,
+   187,
+   173
+  ],
+  "cta": 138
+ }
+}
