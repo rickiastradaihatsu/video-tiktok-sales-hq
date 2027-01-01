@@ -1,0 +1,55 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "topic": "MITOS VS FAKTA",
+  "hookLines": [
+   "Jarang dipakai,",
+   "tidak perlu",
+   "servis?",
+   "MITOS!"
+  ],
+  "hookAccent": 3,
+  "intro": "Yang keempat paling sering bikin rugi.",
+  "people": [
+   "ref/presenter-tunjuk-2.png",
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-1.png"
+  ],
+  "points": [
+   {
+    "icon": "battery",
+    "title": "Aki tetap *terkuras",
+    "desc": "Walau mobil diam, aki pelan-pelan tekor. Pagi-pagi susah distarter."
+   },
+   {
+    "icon": "tire",
+    "title": "Angin ban *berkurang",
+    "desc": "Tekanan ban turun pelan walau mobil cuma parkir. Cek sebelum jalan."
+   },
+   {
+    "icon": "shield",
+    "title": "Minyak rem *menyerap air",
+    "desc": "Minyak rem menua karena waktu, bukan jarak. Rem bisa kurang pakem."
+   },
+   {
+    "icon": "wrench",
+    "title": "Servis ikut *waktu juga",
+    "desc": "Jadwal servis ikut kilometer atau bulan, mana yang lebih dulu."
+   }
+  ],
+  "cta": "Besok: mitos isi bensin pagi"
+ },
+ "naskah": {
+  "hook": "Jarang dipakai, tidak perlu servis? Itu mitos!",
+  "intro": "Yang keempat paling sering bikin rugi.",
+  "p1": "Satu, aki tetap terkuras walau mobil diam, pagi-pagi susah distarter.",
+  "p2": "Dua, angin ban tetap berkurang walau mobil cuma parkir di garasi.",
+  "p3": "Tiga, minyak rem menyerap uap air seiring waktu, bukan karena jarak.",
+  "p4": "Dan yang keempat, jadwal servis ikut kilometer atau bulan, mana yang lebih dulu.",
+  "cta": "Follow Ricki, besok saya bongkar mitos isi bensin pagi."
+ },
+ "caption": "Mobil jarang dipakai tetap wajib servis, itu bukan mitos 🔧\nMobil yang diam tetap menua: aki, ban, minyak rem, dan oli ikut termakan waktu.\nKetik 1 kalau baru tahu\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #servismobil #mitosmobil #medan #infomedan"
+}

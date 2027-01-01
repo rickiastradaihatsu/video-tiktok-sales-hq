@@ -1,0 +1,55 @@
+{
+ "props": {
+  "comp": "EduLight",
+  "ctaSub": "Orang dalam Daihatsu Medan",
+  "handle": "@daihatsumedan_ricki",
+  "ctaPerson": "ref/presenter-jempol.png",
+  "topic": "RAHASIA ORANG DEALER",
+  "hookLines": [
+   "Sales jarang",
+   "jelasin",
+   "beda tipe",
+   "INI!"
+  ],
+  "hookAccent": 3,
+  "intro": "Yang keempat paling sering bikin kecewa.",
+  "people": [
+   "ref/presenter-tunjuk-1.png",
+   "ref/presenter-tunjuk-3.png",
+   "ref/presenter-tunjuk-2.png"
+  ],
+  "points": [
+   {
+    "icon": "car",
+    "title": "Satu model, *banyak tipe",
+    "desc": "Nama mobilnya sama, tapi fitur tiap tipe bisa berbeda."
+   },
+   {
+    "icon": "money",
+    "title": "Harga *mulai dari",
+    "desc": "Angka mulai dari di iklan biasanya untuk tipe paling dasar."
+   },
+   {
+    "icon": "key",
+    "title": "Pajangan *tipe tertinggi",
+    "desc": "Mobil di brosur dan ruang pamer bisa jadi tipe tertinggi. Tanyakan."
+   },
+   {
+    "icon": "check",
+    "title": "Tulis tipe di *surat pesanan",
+    "desc": "Pastikan nama tipe dan transmisi tertulis lengkap, bukan cuma model."
+   }
+  ],
+  "cta": "Besok: salah pilih mobil pertama"
+ },
+ "naskah": {
+  "hook": "Sales jarang jelasin soal beda tipe ini.",
+  "intro": "Yang keempat paling sering bikin kecewa.",
+  "p1": "Satu, satu model punya beberapa tipe, dan fiturnya bisa berbeda.",
+  "p2": "Dua, harga mulai dari di iklan biasanya untuk tipe paling dasar.",
+  "p3": "Tiga, mobil di brosur dan ruang pamer bisa jadi tipe tertinggi.",
+  "p4": "Dan yang keempat, tulis tipe lengkap di surat pesanan, bukan cuma nama model.",
+  "cta": "Follow Ricki, besok saya bongkar salah pilih mobil pertama."
+ },
+ "caption": "Satu model mobil, beda tipe bisa beda isi 🔑\nCek tipe yang kamu bayar, bukan cuma nama modelnya.\nKomen TIPE kalau mau dibongkar lebih dalam\nFollow untuk fakta mobil dari orang dalam dealer Daihatsu Medan.\n#fyp #otomotif #tipsmobil #daihatsu #belimobil #faktamobil #medan #infomedan"
+}
