@@ -1,0 +1,53 @@
+{
+ "comp": "EduLight",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "topic": "MITOS VS FAKTA",
+ "hookLines": [
+  "Pakai tubeless,",
+  "kebal paku?",
+  "MITOS!"
+ ],
+ "hookAccent": 2,
+ "intro": "Yang keempat paling sering bikin kaget.",
+ "people": [
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-3.png"
+ ],
+ "points": [
+  {
+   "icon": "tire",
+   "title": "Paku tetap *bisa tembus",
+   "desc": "Tubeless bukan anti bocor, hanya anginnya keluar lebih pelan."
+  },
+  {
+   "icon": "wrench",
+   "title": "Jangan *cabut paku sendiri",
+   "desc": "Biarkan menancap sampai tukang tambal, supaya angin tidak cepat habis."
+  },
+  {
+   "icon": "gauge",
+   "title": "Cek *tekanan angin rutin",
+   "desc": "Bocor halus sering tidak terasa. Ban kurang angin cepat rusak."
+  },
+  {
+   "icon": "shield",
+   "title": "Tusukan di *dinding samping",
+   "desc": "Bocor di dinding samping tidak aman ditambal, ban harus diganti."
+  }
+ ],
+ "cta": "Besok: mitos mobil jarang dipakai",
+ "timing": {
+  "hook": 94,
+  "intro": 94,
+  "points": [
+   176,
+   182,
+   195,
+   161
+  ],
+  "cta": 139
+ }
+}
