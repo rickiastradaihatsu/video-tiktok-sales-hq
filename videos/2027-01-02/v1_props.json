@@ -1,0 +1,54 @@
+{
+ "comp": "EduLight",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "topic": "MITOS VS FAKTA",
+ "hookLines": [
+  "Jarang dipakai,",
+  "tidak perlu",
+  "servis?",
+  "MITOS!"
+ ],
+ "hookAccent": 3,
+ "intro": "Yang keempat paling sering bikin rugi.",
+ "people": [
+  "ref/presenter-tunjuk-2.png",
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-1.png"
+ ],
+ "points": [
+  {
+   "icon": "battery",
+   "title": "Aki tetap *terkuras",
+   "desc": "Walau mobil diam, aki pelan-pelan tekor. Pagi-pagi susah distarter."
+  },
+  {
+   "icon": "tire",
+   "title": "Angin ban *berkurang",
+   "desc": "Tekanan ban turun pelan walau mobil cuma parkir. Cek sebelum jalan."
+  },
+  {
+   "icon": "shield",
+   "title": "Minyak rem *menyerap air",
+   "desc": "Minyak rem menua karena waktu, bukan jarak. Rem bisa kurang pakem."
+  },
+  {
+   "icon": "wrench",
+   "title": "Servis ikut *waktu juga",
+   "desc": "Jadwal servis ikut kilometer atau bulan, mana yang lebih dulu."
+  }
+ ],
+ "cta": "Besok: mitos isi bensin pagi",
+ "timing": {
+  "hook": 110,
+  "intro": 90,
+  "points": [
+   180,
+   148,
+   135,
+   172
+  ],
+  "cta": 126
+ }
+}
