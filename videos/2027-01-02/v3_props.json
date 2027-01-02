@@ -1,0 +1,54 @@
+{
+ "comp": "EduLight",
+ "ctaSub": "Orang dalam Daihatsu Medan",
+ "handle": "@daihatsumedan_ricki",
+ "ctaPerson": "ref/presenter-jempol.png",
+ "topic": "RAHASIA ORANG DEALER",
+ "hookLines": [
+  "Sales jarang",
+  "jelasin",
+  "beda tipe",
+  "INI!"
+ ],
+ "hookAccent": 3,
+ "intro": "Yang keempat paling sering bikin kecewa.",
+ "people": [
+  "ref/presenter-tunjuk-1.png",
+  "ref/presenter-tunjuk-3.png",
+  "ref/presenter-tunjuk-2.png"
+ ],
+ "points": [
+  {
+   "icon": "car",
+   "title": "Satu model, *banyak tipe",
+   "desc": "Nama mobilnya sama, tapi fitur tiap tipe bisa berbeda."
+  },
+  {
+   "icon": "money",
+   "title": "Harga *mulai dari",
+   "desc": "Angka mulai dari di iklan biasanya untuk tipe paling dasar."
+  },
+  {
+   "icon": "key",
+   "title": "Pajangan *tipe tertinggi",
+   "desc": "Mobil di brosur dan ruang pamer bisa jadi tipe tertinggi. Tanyakan."
+  },
+  {
+   "icon": "check",
+   "title": "Tulis tipe di *surat pesanan",
+   "desc": "Pastikan nama tipe dan transmisi tertulis lengkap, bukan cuma model."
+  }
+ ],
+ "cta": "Besok: salah pilih mobil pertama",
+ "timing": {
+  "hook": 92,
+  "intro": 103,
+  "points": [
+   179,
+   147,
+   145,
+   157
+  ],
+  "cta": 147
+ }
+}
